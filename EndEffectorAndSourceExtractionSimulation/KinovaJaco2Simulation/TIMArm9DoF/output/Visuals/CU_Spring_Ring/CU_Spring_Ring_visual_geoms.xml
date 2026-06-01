@@ -1,0 +1,4 @@
+<?xml version="1.0" ?>
+<root>
+  <geom name="CU_Spring_Ring_0_visual" type="mesh" mesh="CU_Spring_Ring_Visual" mass="0.0" class="CU_Spring_Ring_visual_class" material="Opaque(221,124,15)"/>
+</root>

@@ -1,0 +1,4 @@
+<?xml version="1.0" ?>
+<root>
+  <geom name="EE_Cylinderbased_Gripper_0_visual" type="mesh" mesh="EE_Cylinderbased_Gripper_Visual" mass="0.0" class="EE_Cylinderbased_Gripper_visual_class" material="Opaque(178,0,0)"/>
+</root>

@@ -1,0 +1,375 @@
+<mujoco model="kinovaGen2BaseLink">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="228,233,237" specular="1.0" shininess="0.2" rgba="0.894118 0.913725 0.929412 1.000000"/>
+    <material name="232,113,8" specular="1.0" shininess="0.2" rgba="0.909804 0.443137 0.031373 1.000000"/>
+    <material name="10,10,10" specular="0.039216" shininess="1.0" rgba="0.039216 0.039216 0.039216 1.000000"/>
+    <material name="221,221,227" specular="1.0" shininess="0.2" rgba="0.866667 0.866667 0.890196 1.000000"/>
+    <material name="255,255,255" specular="1.0" shininess="0.2" rgba="1.000000 1.000000 1.000000 1.000000"/>
+    <material name="15,172,255" specular="1.0" shininess="0.2" rgba="0.058824 0.674510 1.000000 1.000000"/>
+    <material name="192,192,192" specular="1.0" shininess="0.2" rgba="0.752941 0.752941 0.752941 1.000000"/>
+    <material name="0,128,0" specular="1.0" shininess="0.2" rgba="0.000000 0.501961 0.000000 1.000000"/>
+    <material name="202,209,238" specular="1.0" shininess="0.2" rgba="0.792157 0.819608 0.933333 1.000000"/>
+    <material name="64,64,64" specular="1.0" shininess="0.2" rgba="0.250980 0.250980 0.250980 1.000000"/>
+    <material name="255,204,71" specular="1.0" shininess="0.2" rgba="1.000000 0.800000 0.278431 1.000000"/>
+    <material name="163,170,173" specular="1.0" shininess="0.2" rgba="0.639216 0.666667 0.678431 1.000000"/>
+    <material name="37,36,39" specular="1.0" shininess="0.2" rgba="0.145098 0.141176 0.152941 1.000000"/>
+    <material name="217,217,217" specular="1.0" shininess="0.2" rgba="0.850980 0.850980 0.850980 1.000000"/>
+    <material name="153,153,153" specular="1.0" shininess="0.2" rgba="0.600000 0.600000 0.600000 1.000000"/>
+    <material name="68,68,68" specular="1.0" shininess="0.2" rgba="0.266667 0.266667 0.266667 1.000000"/>
+    <material name="255,0,0" specular="1.0" shininess="0.2" rgba="1.000000 0.000000 0.000000 1.000000"/>
+    <mesh file="kinovaGen2BaseLink_0.obj"/>
+    <mesh file="kinovaGen2BaseLink_1.obj"/>
+    <mesh file="kinovaGen2BaseLink_2.obj"/>
+    <mesh file="kinovaGen2BaseLink_3.obj"/>
+    <mesh file="kinovaGen2BaseLink_4.obj"/>
+    <mesh file="kinovaGen2BaseLink_5.obj"/>
+    <mesh file="kinovaGen2BaseLink_6.obj"/>
+    <mesh file="kinovaGen2BaseLink_7.obj"/>
+    <mesh file="kinovaGen2BaseLink_8.obj"/>
+    <mesh file="kinovaGen2BaseLink_9.obj"/>
+    <mesh file="kinovaGen2BaseLink_10.obj"/>
+    <mesh file="kinovaGen2BaseLink_11.obj"/>
+    <mesh file="kinovaGen2BaseLink_12.obj"/>
+    <mesh file="kinovaGen2BaseLink_13.obj"/>
+    <mesh file="kinovaGen2BaseLink_14.obj"/>
+    <mesh file="kinovaGen2BaseLink_15.obj"/>
+    <mesh file="kinovaGen2BaseLink_16.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_0.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_1.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_2.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_3.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_4.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_5.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_6.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_7.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_8.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_9.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_10.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_11.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_12.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_13.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_14.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_15.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_16.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_17.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_18.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_19.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_20.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_21.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_22.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_23.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_24.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_25.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_26.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_27.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_28.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_29.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_30.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_31.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_32.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_33.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_34.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_35.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_36.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_37.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_38.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_39.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_40.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_41.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_42.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_43.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_44.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_45.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_46.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_47.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_48.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_49.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_50.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_51.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_52.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_53.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_54.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_55.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_56.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_57.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_58.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_59.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_60.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_61.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_62.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_63.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_64.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_65.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_66.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_67.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_68.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_69.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_70.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_71.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_72.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_73.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_74.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_75.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_76.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_77.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_78.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_79.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_80.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_81.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_82.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_83.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_84.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_85.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_86.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_87.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_88.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_89.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_90.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_91.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_92.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_93.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_94.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_95.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_96.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_97.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_98.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_99.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_100.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_101.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_102.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_103.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_104.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_105.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_106.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_107.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_108.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_109.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_110.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_111.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_112.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_113.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_114.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_115.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_116.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_117.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_118.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_119.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_120.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_121.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_122.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_123.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_124.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_125.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_126.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_127.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_128.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_129.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_130.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_131.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_132.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_133.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_134.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_135.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_136.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_137.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_138.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_139.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_140.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_141.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_142.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_143.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_144.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_145.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_146.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_147.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_148.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_149.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_150.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_151.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_152.obj"/>
+    <mesh file="kinovaGen2BaseLink_collision_153.obj"/>
+  </asset>
+  <worldbody>
+    <body name="kinovaGen2BaseLink">
+      <geom mesh="kinovaGen2BaseLink_0" material="255,0,0" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_1" material="68,68,68" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_2" material="153,153,153" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_3" material="217,217,217" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_4" material="37,36,39" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_5" material="163,170,173" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_6" material="255,204,71" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_7" material="64,64,64" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_8" material="202,209,238" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_9" material="0,128,0" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_10" material="192,192,192" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_11" material="15,172,255" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_12" material="255,255,255" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_13" material="221,221,227" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_14" material="10,10,10" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_15" material="232,113,8" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_16" material="228,233,237" class="visual"/>
+      <geom mesh="kinovaGen2BaseLink_collision_0" rgba="0.5514922682771781 0.553826484725304 0.9433043478468773 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_1" rgba="0.2501425260915682 0.0973587647659172 0.2822451234029233 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_2" rgba="0.039953914812703384 0.976610023663421 0.4250271855175626 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_3" rgba="0.5260802577572237 0.6105628569868177 0.9118689729606749 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_4" rgba="0.30246994035019603 0.1431670919488076 0.6280746678884004 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_5" rgba="0.4897222874048952 0.8103839474159251 0.5208706101971341 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_6" rgba="0.5348370972741491 0.4930603070141276 0.7347613210462544 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_7" rgba="0.10190901930935148 0.705391399431646 0.21271455222842128 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_8" rgba="0.6817396974415241 0.3388547571096726 0.323634367783629 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_9" rgba="0.4485453492112139 0.8761251841512201 0.49070221741687337 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_10" rgba="0.642193485595117 0.8432741655179479 0.025043601670376003 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_11" rgba="0.5396118012672072 0.36308914086981925 0.1039577205807296 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_12" rgba="0.7346159945876333 0.6409621300555599 0.9957369730878031 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_13" rgba="0.7832837297942277 0.6128971303607186 0.9858063900833185 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_14" rgba="0.20258871213694185 0.9310627063562671 0.9380108655505661 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_15" rgba="0.7091175830748885 0.5763394305712118 0.09004913939503423 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_16" rgba="0.48707024255167064 0.06495734184805435 0.7142323477355039 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_17" rgba="0.6217618105453737 0.7118048362419336 0.7026809037021148 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_18" rgba="0.9385605064367621 0.2661771339608664 0.5933180845895192 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_19" rgba="0.6518938068575527 0.8853349774313007 0.15192161467840792 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_20" rgba="0.6476018695846381 0.44166629162433024 0.79180901787545 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_21" rgba="0.3900847399293903 0.09907207369657645 0.010667376372970327 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_22" rgba="0.11653320220352803 0.43388821264373867 0.5842381788604124 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_23" rgba="0.04695787208002178 0.04508368697074805 0.5142062563765378 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_24" rgba="0.6256777043930852 0.6359778504513833 0.7049623113653086 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_25" rgba="0.09627930191932876 0.9349526990489985 0.4272028334394501 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_26" rgba="0.7589625670414366 0.036589888451188934 0.4900142184756867 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_27" rgba="0.035812993974410956 0.2698805701394855 0.4031088344600745 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_28" rgba="0.8502944937383038 0.9527742740518306 0.2962203760026073 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_29" rgba="0.17903261106010415 0.9435998346735458 0.9943080444717772 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_30" rgba="0.6594795000135258 0.3262357966193308 0.7954319006823337 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_31" rgba="0.9624156245898942 0.6099292563714636 0.22575148008852108 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_32" rgba="0.6108936837382983 0.3340726456232229 0.3634568411586043 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_33" rgba="0.29505283791532866 0.2785512736231618 0.9779027842639013 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_34" rgba="0.39742724155291986 0.3234567831404399 0.6120569883562338 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_35" rgba="0.2392330900341395 0.7268909123814585 0.10133184507720672 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_36" rgba="0.9632096389683811 0.6617456014788823 0.7097864442355774 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_37" rgba="0.20081880480411507 0.5056199672653527 0.6233360860111303 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_38" rgba="0.079216040800001 0.4381499116316634 0.9563587060754364 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_39" rgba="0.4024938091800624 0.4236673134671084 0.11589217619673164 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_40" rgba="0.36888415352621806 0.3556468405532669 0.6601805220377083 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_41" rgba="0.19912355044533725 0.6798439043547561 0.09162160848102374 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_42" rgba="0.20368013177837685 0.3312062408369364 0.4896937697211845 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_43" rgba="0.6642503472441716 0.6932404822732496 0.8652080846620839 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_44" rgba="0.6263276169283607 0.9920655301884481 0.6580252238266034 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_45" rgba="0.06078962394228793 0.5264018704313722 0.9737102747987483 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_46" rgba="0.9372689219044339 0.4433026997536952 0.009710927399579461 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_47" rgba="0.7358838069998009 0.4430003512349404 0.3265822618982147 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_48" rgba="0.8182336333093182 0.34578789030198553 0.6967951184046086 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_49" rgba="0.15992477359798474 0.3901768057753797 0.42661913676875174 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_50" rgba="0.3770914338391643 0.637892208354671 0.5765780534284444 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_51" rgba="0.40850748285520644 0.6235917235122057 0.7489526104224388 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_52" rgba="0.1682634593900023 0.463103313025528 0.20958765273840008 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_53" rgba="0.8045941419469922 0.753047645240999 0.7064034084227931 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_54" rgba="0.4624139719916526 0.08284557336689369 0.6386273704021568 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_55" rgba="0.5607109606558327 0.30571622250039154 0.07895491437415192 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_56" rgba="0.9670662063253085 0.9257445760250899 0.24360414497645788 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_57" rgba="0.8210689481585317 0.4362435879398071 0.9192411445789533 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_58" rgba="0.18539581148947515 0.43793214435847627 0.22644759305404216 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_59" rgba="0.4427275892983431 0.8163591902162706 0.1634472884248761 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_60" rgba="0.6603687371144603 0.6496106239378259 0.7157685445189659 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_61" rgba="0.37165786310284177 0.42892019862147435 0.01944886975453486 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_62" rgba="0.1581041032253383 0.9836328899495483 0.41999510436490695 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_63" rgba="0.012412626409044392 0.9331695334688034 0.9374789116525359 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_64" rgba="0.10178101337780854 0.3856684380080645 0.20183107674652878 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_65" rgba="0.34206055461609175 0.5034043164173607 0.057913408736346095 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_66" rgba="0.7217405445873515 0.03255896315572626 0.053271801206364544 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_67" rgba="0.19095616569156548 0.6887369529882582 0.07255185252689245 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_68" rgba="0.164699168244115 0.5310643957228797 0.7109917824926142 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_69" rgba="0.4222433699186695 0.9631368122245878 0.09562976679041502 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_70" rgba="0.05739810868753281 0.40090703967995445 0.5659998598073795 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_71" rgba="0.9362493654204789 0.7492895776313719 0.7531904884813677 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_72" rgba="0.38999432233503295 0.4334265366136616 0.6418001067588799 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_73" rgba="0.7842752375600488 0.38531699087382654 0.23879343536960418 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_74" rgba="0.9919201653905927 0.07541748430953055 0.6267417629932416 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_75" rgba="0.08676137272283668 0.9724701607179045 0.6974100901335127 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_76" rgba="0.271748573196102 0.7863338824189875 0.05456385835527744 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_77" rgba="0.5032509951196503 0.24311384619781584 0.7752388274918183 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_78" rgba="0.883527346578066 0.6626724065151621 0.9944584572435844 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_79" rgba="0.6550869403497167 0.6159306849126114 0.09902365649645994 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_80" rgba="0.15138676200218182 0.9157435229349433 0.6869601952517163 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_81" rgba="0.8123088939440986 0.3656303688805437 0.9915281463912794 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_82" rgba="0.6290297495572172 0.07252414063394674 0.2526308282032257 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_83" rgba="0.36233944795917494 0.03802928896710778 0.42967099119024255 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_84" rgba="0.18942066689043668 0.7686388208901538 0.01745551738393425 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_85" rgba="0.24206544566206922 0.06232001573771917 0.5303172978921425 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_86" rgba="0.0890148092879095 0.3897766942319918 0.5854388140256034 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_87" rgba="0.3444550630932446 0.2806099923238181 0.9411489919016789 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_88" rgba="0.4138867521305142 0.7210780617433848 0.5473294539676481 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_89" rgba="0.15062345467494176 0.7130216519695307 0.758160575397112 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_90" rgba="0.22152234349377187 0.09218208941549078 0.26952578245574677 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_91" rgba="0.705607708124359 0.16366181068549912 0.19928663400869318 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_92" rgba="0.08566167737653407 0.7516263495472127 0.5611568819502236 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_93" rgba="0.4912687313104056 0.9122204953082089 0.743883139508221 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_94" rgba="0.19777432044913856 0.4349075704085772 0.7508993105964534 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_95" rgba="0.4673037351131598 0.5411808480586235 0.6290194942002157 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_96" rgba="0.49364943234793834 0.9268527307631207 0.3031128436654601 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_97" rgba="0.05144987333910034 0.6932636004185342 0.32900987671494075 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_98" rgba="0.5100200757135326 0.820047080673562 0.03919702128706737 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_99" rgba="0.6318054720666543 0.13465456150132293 0.17131551997654704 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_100" rgba="0.13324338573171612 0.5703255247062792 0.05852513597824793 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_101" rgba="0.4215382511663258 0.6069139673887309 0.80849141947947 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_102" rgba="0.7830878111568844 0.6407046402051679 0.8633872088196279 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_103" rgba="0.42519094760492504 0.3680185894553569 0.017774114357065995 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_104" rgba="0.04743649572336106 0.7805264322495371 0.304978941646629 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_105" rgba="0.8305312763510362 0.9172918123768893 0.7556207978374387 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_106" rgba="0.037599682541552215 0.1250911145161515 0.4830453888324482 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_107" rgba="0.7327024903695024 0.04604097346530067 0.6352852942148014 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_108" rgba="0.5753867903061566 0.9690799873906492 0.1208833354680211 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_109" rgba="0.6603251808169595 0.9011535715747606 0.9486452308290614 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_110" rgba="0.6855742726720152 0.24228510391681657 0.7927295279555914 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_111" rgba="0.42264121537181054 0.9235730684974361 0.08859533106683237 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_112" rgba="0.5228160875161894 0.8970981030765546 0.707245940548871 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_113" rgba="0.09517531809688728 0.7801131888679909 0.43582570105847296 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_114" rgba="0.6215721066714425 0.0492213087068788 0.13690912863678972 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_115" rgba="0.7590694457161685 0.2469856263183987 0.6068757277133692 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_116" rgba="0.3424251913058265 0.9292353923875443 0.9011265592262704 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_117" rgba="0.21995206700603898 0.5229646404971191 0.9114383052729832 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_118" rgba="0.08116524667805469 0.5441675476176645 0.9113322824268055 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_119" rgba="0.569619383723436 0.24671113237938924 0.033947535639180404 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_120" rgba="0.7258327179331356 0.7824197066307793 0.8087421727207016 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_121" rgba="0.6685201288971987 0.5448856224995537 0.2657312757928728 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_122" rgba="0.27802462057395927 0.16988061250438447 0.7000015776290773 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_123" rgba="0.044734321295961665 0.043969154872663396 0.8882285221612057 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_124" rgba="0.7783656136570073 0.8787939691430455 0.14668426765011455 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_125" rgba="0.7609573458009742 0.49691319669037315 0.1734866812687721 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_126" rgba="0.8978708318149566 0.30208426663657606 0.9399857031603901 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_127" rgba="0.9392817240063669 0.2892747281563205 0.13211587805108516 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_128" rgba="0.3002400186429406 0.8147280577228659 0.8506406415375077 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_129" rgba="0.12646576070858595 0.6684954746303161 0.47075686641093206 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_130" rgba="0.9121355305812054 0.7010522315684434 0.16786259241083779 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_131" rgba="0.06471007743249779 0.1346824114849785 0.7514353503809017 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_132" rgba="0.14918064831385713 0.9746670887462832 0.10253753879465122 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_133" rgba="0.34243516694286913 0.04663252375603133 0.22496517943579641 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_134" rgba="0.8830265693003235 0.9473032000617353 0.37325405826971236 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_135" rgba="0.04039225622895748 0.9887740195905441 0.026156193594334187 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_136" rgba="0.5026041503857465 0.1698455907917319 0.7549860330384255 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_137" rgba="0.760946944219369 0.3212995321055552 0.21695207251791615 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_138" rgba="0.31582344536049445 0.4155511152238176 0.35611741895209237 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_139" rgba="0.773807651513725 0.41701990017099966 0.42940202588618914 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_140" rgba="0.6819253784416357 0.23764498957111302 0.6181295559704092 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_141" rgba="0.33925887230315155 0.35493033122756945 0.9300154569739657 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_142" rgba="0.6366823003152975 0.9182527215161326 0.8982064945507131 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_143" rgba="0.8870035331340576 0.8766862014949287 0.9081548997688127 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_144" rgba="0.7571776594039947 0.6779569520174759 0.07976144602744883 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_145" rgba="0.5486747215511334 0.28645453186360115 0.2916193605106775 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_146" rgba="0.7287691472777353 0.9617948319057423 0.308504320865301 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_147" rgba="0.5631295894069656 0.342123107127583 0.870882319898574 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_148" rgba="0.1286571732015951 0.7760898211304115 0.6328860101952763 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_149" rgba="0.6722624010668049 0.786347385739963 0.9004411855096157 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_150" rgba="0.5589210321146113 0.7111906548600329 0.2826879371561789 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_151" rgba="0.6201696886167379 0.5450761046087768 0.4443289638374338 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_152" rgba="0.7081242659241802 0.6069317927979497 0.23460002887726417 1" class="collision"/>
+      <geom mesh="kinovaGen2BaseLink_collision_153" rgba="0.8324956212345639 0.18176989102183227 0.764665951478791 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

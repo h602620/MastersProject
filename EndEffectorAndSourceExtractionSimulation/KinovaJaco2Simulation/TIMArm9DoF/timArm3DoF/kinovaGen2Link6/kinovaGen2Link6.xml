@@ -1,0 +1,21 @@
+<mujoco model="kinovaGen2Link6">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="245,245,245" specular="1.0" shininess="1.0" rgba="0.960784 0.960784 0.960784 1.000000"/>
+    <mesh file="kinovaGen2Link6.obj"/>
+    <mesh file="kinovaGen2Link6_collision_0.obj"/>
+  </asset>
+  <worldbody>
+    <body name="kinovaGen2Link6">
+      <geom material="245,245,245" mesh="kinovaGen2Link6" class="visual"/>
+      <geom mesh="kinovaGen2Link6_collision_0" rgba="0.8626543319634137 0.5620408930465887 0.48947168420371656 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

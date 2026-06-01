@@ -1,0 +1,6 @@
+<?xml version="1.0" ?>
+<root>
+  <geom name="Source_0_visual" type="mesh" mesh="Source_Visual_1" mass="0.0" class="Source_visual_class" material="Opaque(254,254,255)"/>
+  <geom name="Source_1_visual" type="mesh" mesh="Source_Visual_0" mass="0.0" class="Source_visual_class" material="Opaque(175,175,175)"/>
+  <geom name="Source_2_visual" type="mesh" mesh="Source_Visual_2" mass="0.0" class="Source_visual_class" material="Opaque(191,191,191)"/>
+</root>

@@ -1,0 +1,36 @@
+<mujoco model="CU_Source_Holder_Visual">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="Opaque(176,176,176)" specular="0.5" shininess="0.5" rgba="0.690196 0.690196 0.690196 1.0"/>
+    <material name="Opaque(191,191,191)" specular="0.5" shininess="0.5" rgba="0.749020 0.749020 0.749020 1.0"/>
+    <material name="Opaque(48,135,227)" specular="0.5" shininess="0.5" rgba="0.188235 0.529412 0.890196 1.0"/>
+    <material name="Opaque(179,141,1)" specular="0.5" shininess="0.5" rgba="0.701961 0.552941 0.003922 1.0"/>
+    <material name="Opaque(235,235,235)" specular="0.5" shininess="0.5" rgba="0.921569 0.921569 0.921569 1.0"/>
+    <mesh file="CU_Source_Holder_Visual_0.obj"/>
+    <mesh file="CU_Source_Holder_Visual_1.obj"/>
+    <mesh file="CU_Source_Holder_Visual_2.obj"/>
+    <mesh file="CU_Source_Holder_Visual_3.obj"/>
+    <mesh file="CU_Source_Holder_Visual_4.obj"/>
+  </asset>
+  <worldbody>
+    <body name="CU_Source_Holder_Visual">
+      <geom mesh="CU_Source_Holder_Visual_0" material="Opaque(235,235,235)" class="visual"/>
+      <geom mesh="CU_Source_Holder_Visual_1" material="Opaque(179,141,1)" class="visual"/>
+      <geom mesh="CU_Source_Holder_Visual_2" material="Opaque(48,135,227)" class="visual"/>
+      <geom mesh="CU_Source_Holder_Visual_3" material="Opaque(191,191,191)" class="visual"/>
+      <geom mesh="CU_Source_Holder_Visual_4" material="Opaque(176,176,176)" class="visual"/>
+      <geom mesh="CU_Source_Holder_Visual_0" class="collision"/>
+      <geom mesh="CU_Source_Holder_Visual_1" class="collision"/>
+      <geom mesh="CU_Source_Holder_Visual_2" class="collision"/>
+      <geom mesh="CU_Source_Holder_Visual_3" class="collision"/>
+      <geom mesh="CU_Source_Holder_Visual_4" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,4 @@
+<?xml version="1.0" ?>
+<asset>
+  <mesh name="CU_In_Visual" file="Assemblyfiles/Visuals/CU_In/CU_In_Visual/CU_In_Visual.obj" scale="1.0 1.0 1.0"/>
+</asset>

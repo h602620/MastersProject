@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<asset>
+  <mesh name="CU_Out_Visual_0" file="Assemblyfiles/Visuals/CU_Out/CU_Out_Visual/CU_Out_Visual_0.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Out_Visual_1" file="Assemblyfiles/Visuals/CU_Out/CU_Out_Visual/CU_Out_Visual_1.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Out_Visual_10" file="Assemblyfiles/Visuals/CU_Out/CU_Out_Visual/CU_Out_Visual_10.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Out_Visual_2" file="Assemblyfiles/Visuals/CU_Out/CU_Out_Visual/CU_Out_Visual_2.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Out_Visual_3" file="Assemblyfiles/Visuals/CU_Out/CU_Out_Visual/CU_Out_Visual_3.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Out_Visual_4" file="Assemblyfiles/Visuals/CU_Out/CU_Out_Visual/CU_Out_Visual_4.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Out_Visual_5" file="Assemblyfiles/Visuals/CU_Out/CU_Out_Visual/CU_Out_Visual_5.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Out_Visual_6" file="Assemblyfiles/Visuals/CU_Out/CU_Out_Visual/CU_Out_Visual_6.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Out_Visual_7" file="Assemblyfiles/Visuals/CU_Out/CU_Out_Visual/CU_Out_Visual_7.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Out_Visual_8" file="Assemblyfiles/Visuals/CU_Out/CU_Out_Visual/CU_Out_Visual_8.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Out_Visual_9" file="Assemblyfiles/Visuals/CU_Out/CU_Out_Visual/CU_Out_Visual_9.obj" scale="1.0 1.0 1.0"/>
+</asset>

@@ -1,0 +1,14 @@
+<body name="kinovaGen2BaseLink">
+<geom mass="0.0" density="0.0" mesh="kinovaGen2BaseLink_6" material="255,204,71" class="visual" />
+  <geom mass="0.0" density="0.0" mesh="kinovaGen2BaseLink_7" material="64,64,64" class="visual" />
+  <geom mass="0.0" density="0.0" mesh="kinovaGen2BaseLink_8" material="202,209,238" class="visual" />
+  <geom mass="0.0" density="0.0" mesh="kinovaGen2BaseLink_9" material="0,128,0" class="visual" />
+  <geom mass="0.0" density="0.0" mesh="kinovaGen2BaseLink_10" material="192,192,192" class="visual" />
+  <geom mass="0.0" density="0.0" mesh="kinovaGen2BaseLink_11" material="15,172,255" class="visual" />
+  <geom mass="0.0" density="0.0" mesh="kinovaGen2BaseLink_12" material="255,255,255" class="visual" />
+  <geom mass="0.0" density="0.0" mesh="kinovaGen2BaseLink_13" material="221,221,227" class="visual" />
+  <geom mass="0.0" density="0.0" mesh="kinovaGen2BaseLink_14" material="10,10,10" class="visual" />
+  <geom mass="0.0" density="0.0" mesh="kinovaGen2BaseLink_15" material="232,113,8" class="visual" />
+  <geom mass="0.0" density="0.0" mesh="kinovaGen2BaseLink_16" material="228,233,237" class="visual" />
+ 
+</body>

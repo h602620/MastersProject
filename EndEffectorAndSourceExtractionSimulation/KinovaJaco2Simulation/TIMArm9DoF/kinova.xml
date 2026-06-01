@@ -1,0 +1,105 @@
+<mujoco model="kinova">
+
+  <compiler coordinate="local" angle="radian" meshdir="" eulerseq="zyx" autolimits="false" />
+
+  <option gravity="0 0 -9.81"/>
+
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.1 0.1 0.1" specular="0 0 0"/>
+    <rgba haze="0.15 0.25 0.35 1"/>
+    <global azimuth="120" elevation="-20"/>
+  </visual>
+
+  <default>
+    <joint limited="false" damping="5" armature="0.1" frictionloss="0.1" />
+    <motor ctrllimited="true" />
+    <equality solref="0.001 2" />
+    <default class="visual">
+      <geom type="mesh" condim="1" contype="0" conaffinity="0" group="2" />
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072"/>
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3"
+      markrgb="0.8 0.8 0.8" width="300" height="300"/>
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.2"/>
+    <material name="default_material" rgba="0.7 0.7 0.7 1" />
+    <include file="timCombinedAssets.xml"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0 0 1.5" dir="0 0 -1" directional="true" castshadow="true"/>
+    <geom name="floor" size="0 0 0.05" pos="0 0 -0.5" type="plane" material="groundplane"/>
+
+    <body name="root" pos="0 0 0" quat="1 0 0 0">
+      <inertial mass="1.0" pos="0 0 0" diaginertia="0.001 0.001 0.001"/>
+      <site name="root_site" pos="0 0 0" quat="1 0 0 0" />
+      <body name="rootLink" pos="0 0 0" quat="1 0 0 0">
+        <body name="firstflangeLink" pos="0.0965 0.0005 0.0" quat="0.70710678 0 0 -0.70710678">
+          <body name="secondkinovaGen2BaseLink" pos="0.0 0 0" quat="9.381886365338442e-07 0.7071090180421744 -0.7071045443225997 -9.381827008255434e-07">
+            <inertial pos="-0.000648 -0.000166 -0.10" quat="0.999294 0.00139618 -0.0118387 0.035636" mass="1.697" diaginertia="0.00462407 0.00449437 0.00207755"/>
+            <include file="combined_bodies/kinovaGen2BaseLink.xml"/>
+
+            <body name="secondkinovaGen2Link1" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+              <joint name="secondkinovaGen2Joint1" axis="0 0 1" range="-10 10" limited="true"/>
+              <inertial pos="-2.3e-05 0.01 -0.22" quat="0.707051 0.0451246 -0.0453544 0.704263" mass="1.3773" diaginertia="0.004 0.004 0.001"/>
+              <include file="combined_bodies/kinovaGen2Link1.xml"/>
+
+              <body name="secondkinovaGen2Link2" pos="0 0 -0.2755" quat="-3.673205103346574e-06 0.9999999999932537 0.0 -0.0">
+                <joint name="secondkinovaGen2Joint2" axis="1 0 0" range="0.75 5.54" limited="true"/>
+                <inertial pos="-4.4e-05 0.0 -0.2" quat="0.482348 0.516286 -0.516862 0.483366" mass="1.1636" diaginertia="0.00102532 0.0113017 0.011088"/>
+                <include file="combined_bodies/kinovaGen2Link2.xml"/>
+
+                <body name="secondkinovaGen2Link3" pos="0 0 -0.410" quat="-3.673205103346574e-06 -0.0 0.9999999999932537 -0.0">
+                  <joint name="secondkinovaGen2Joint3" axis="1 0 0" range="0.3 5.98" limited="true"/>
+                  <include file="combined_bodies/kinovaGen2Link3.xml"/>
+
+                  <body name="secondkinovaGen2Link4" pos="-0.0115 0 -0.2073" quat="-3.673205103346574e-06 -0.0 0.0 0.9999999999932537">
+                    <joint name="secondkinovaGen2Joint4" axis="0 0 1" range="-10 10" limited="true"/>
+                    <include file="combined_bodies/kinovaGen2Link4.xml"/>
+
+                    <body name="secondkinovaGen2Link5" pos="0.0 0.0 -0.1038" quat="1.3492435731251315e-11 -0.9999999999865075 -3.6732051033217936e-06 -3.6732051033217936e-06">
+                      <joint name="secondkinovaGen2Joint5" axis="1 0 0" range="1.2 5.09" limited="true"/>
+                      <include file="combined_bodies/kinovaGen2Link5.xml"/>
+
+                      <body name="secondkinovaGen2Link6" pos="0.0 0.0 -0.1038" quat="1.0 0.0 0.0 0.0">
+                        <joint name="secondkinovaGen2Joint6" axis="0 0 1" range="-10 10" limited="true"/>
+                        <include file="combined_bodies/kinovaGen2Link6.xml"/>
+                        <site name="attachment_site" pos="0 0 0" quat="1 0 0 0"/>
+
+                        <body name="secondflangeLink" pos="0 0 0" quat="1.0 0.0 0.0 0.0">
+                          <body name="tcpLink" pos="0 0 0" quat="-3.673205103346574e-06 0.9999999999932537 0.0 -0.0"/>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <intvelocity name="secondkinovaGen2Joint1_ctrl" joint="secondkinovaGen2Joint1" ctrllimited="false" actrange="-100 100" kp="40" kv="5" />
+    <intvelocity name="secondkinovaGen2Joint2_ctrl" joint="secondkinovaGen2Joint2" ctrllimited="false" actrange="0.75 5.54" kp="100" kv="40" />
+    <intvelocity name="secondkinovaGen2Joint3_ctrl" joint="secondkinovaGen2Joint3" ctrllimited="false" actrange="0.3 5.98" kp="100" kv="20" />
+    <intvelocity name="secondkinovaGen2Joint4_ctrl" joint="secondkinovaGen2Joint4" ctrllimited="false" actrange="-100 100" kp="20" kv="0" />
+    <intvelocity name="secondkinovaGen2Joint5_ctrl" joint="secondkinovaGen2Joint5" ctrllimited="false" actrange="1.2 5.09" kp="20" kv="0" />
+    <intvelocity name="secondkinovaGen2Joint6_ctrl" joint="secondkinovaGen2Joint6" ctrllimited="false" actrange="-100 100" kp="40" kv="0" />
+  </actuator>
+
+  <keyframe>
+    <key name="home"
+      qpos="1.57 3.14 3.14 3.14 3.14 0.0"
+      qvel="0 0 0 0 0 0"
+      ctrl="0 0 0 0 0 0"/>
+  </keyframe>
+
+</mujoco>

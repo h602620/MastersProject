@@ -1,0 +1,104 @@
+<mujoco model="CU_Out_Visual">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="Opaque(191,191,191)" specular="0.5" shininess="0.5" rgba="0.749020 0.749020 0.749020 1.0"/>
+    <material name="Opaque(115,148,64)" specular="0.5" shininess="0.5" rgba="0.450980 0.580392 0.250980 1.0"/>
+    <material name="Opaque(115,130,63)" specular="0.5" shininess="0.5" rgba="0.450980 0.509804 0.247059 1.0"/>
+    <material name="Opaque(110,120,80)" specular="0.5" shininess="0.5" rgba="0.431373 0.470588 0.313725 1.0"/>
+    <material name="Opaque(203,154,59)" specular="0.5" shininess="0.5" rgba="0.796078 0.603922 0.231373 1.0"/>
+    <material name="Opaque(48,135,227)" specular="0.5" shininess="0.5" rgba="0.188235 0.529412 0.890196 1.0"/>
+    <material name="Opaque(204,87,28)" specular="0.5" shininess="0.5" rgba="0.800000 0.341176 0.109804 1.0"/>
+    <material name="Opaque(175,175,175)" specular="0.5" shininess="0.5" rgba="0.686275 0.686275 0.686275 1.0"/>
+    <material name="Opaque(192,192,192)" specular="0.5" shininess="0.5" rgba="0.752941 0.752941 0.752941 1.0"/>
+    <material name="Opaque(30,120,80)" specular="0.5" shininess="0.5" rgba="0.117647 0.470588 0.313725 1.0"/>
+    <material name="Opaque(46,138,87)" specular="0.5" shininess="0.5" rgba="0.180392 0.541176 0.341176 1.0"/>
+    <material name="Opaque(229,31,31)" specular="0.5" shininess="0.5" rgba="0.898039 0.121569 0.121569 1.0"/>
+    <material name="Opaque(209,171,10)" specular="0.5" shininess="0.5" rgba="0.819608 0.670588 0.039216 1.0"/>
+    <material name="Opaque(231,206,154)" specular="0.5" shininess="0.5" rgba="0.905882 0.807843 0.603922 1.0"/>
+    <material name="Opaque(172,135,23)" specular="0.5" shininess="0.5" rgba="0.674510 0.529412 0.090196 1.0"/>
+    <material name="Opaque(247,246,234)" specular="0.5" shininess="0.5" rgba="0.968627 0.964706 0.917647 1.0"/>
+    <material name="Opaque(199,199,199)" specular="0.5" shininess="0.5" rgba="0.780392 0.780392 0.780392 1.0"/>
+    <material name="Opaque(135,17,17)" specular="0.5" shininess="0.5" rgba="0.529412 0.066667 0.066667 1.0"/>
+    <material name="Opaque(27,124,124)" specular="0.5" shininess="0.5" rgba="0.105882 0.486275 0.486275 1.0"/>
+    <material name="Opaque(20,137,86)" specular="0.5" shininess="0.5" rgba="0.078431 0.537255 0.337255 1.0"/>
+    <material name="Opaque(188,80,47)" specular="0.5" shininess="0.5" rgba="0.737255 0.313725 0.184314 1.0"/>
+    <material name="Opaque(33,138,33)" specular="0.5" shininess="0.5" rgba="0.129412 0.541176 0.129412 1.0"/>
+    <mesh file="CU_Out_Visual_0.obj"/>
+    <mesh file="CU_Out_Visual_1.obj"/>
+    <mesh file="CU_Out_Visual_2.obj"/>
+    <mesh file="CU_Out_Visual_3.obj"/>
+    <mesh file="CU_Out_Visual_4.obj"/>
+    <mesh file="CU_Out_Visual_5.obj"/>
+    <mesh file="CU_Out_Visual_6.obj"/>
+    <mesh file="CU_Out_Visual_7.obj"/>
+    <mesh file="CU_Out_Visual_8.obj"/>
+    <mesh file="CU_Out_Visual_9.obj"/>
+    <mesh file="CU_Out_Visual_10.obj"/>
+    <mesh file="CU_Out_Visual_11.obj"/>
+    <mesh file="CU_Out_Visual_12.obj"/>
+    <mesh file="CU_Out_Visual_13.obj"/>
+    <mesh file="CU_Out_Visual_14.obj"/>
+    <mesh file="CU_Out_Visual_15.obj"/>
+    <mesh file="CU_Out_Visual_16.obj"/>
+    <mesh file="CU_Out_Visual_17.obj"/>
+    <mesh file="CU_Out_Visual_18.obj"/>
+    <mesh file="CU_Out_Visual_19.obj"/>
+    <mesh file="CU_Out_Visual_20.obj"/>
+    <mesh file="CU_Out_Visual_21.obj"/>
+  </asset>
+  <worldbody>
+    <body name="CU_Out_Visual">
+      <geom mesh="CU_Out_Visual_0" material="Opaque(33,138,33)" class="visual"/>
+      <geom mesh="CU_Out_Visual_1" material="Opaque(188,80,47)" class="visual"/>
+      <geom mesh="CU_Out_Visual_2" material="Opaque(20,137,86)" class="visual"/>
+      <geom mesh="CU_Out_Visual_3" material="Opaque(27,124,124)" class="visual"/>
+      <geom mesh="CU_Out_Visual_4" material="Opaque(135,17,17)" class="visual"/>
+      <geom mesh="CU_Out_Visual_5" material="Opaque(199,199,199)" class="visual"/>
+      <geom mesh="CU_Out_Visual_6" material="Opaque(247,246,234)" class="visual"/>
+      <geom mesh="CU_Out_Visual_7" material="Opaque(172,135,23)" class="visual"/>
+      <geom mesh="CU_Out_Visual_8" material="Opaque(231,206,154)" class="visual"/>
+      <geom mesh="CU_Out_Visual_9" material="Opaque(209,171,10)" class="visual"/>
+      <geom mesh="CU_Out_Visual_10" material="Opaque(229,31,31)" class="visual"/>
+      <geom mesh="CU_Out_Visual_11" material="Opaque(46,138,87)" class="visual"/>
+      <geom mesh="CU_Out_Visual_12" material="Opaque(30,120,80)" class="visual"/>
+      <geom mesh="CU_Out_Visual_13" material="Opaque(192,192,192)" class="visual"/>
+      <geom mesh="CU_Out_Visual_14" material="Opaque(175,175,175)" class="visual"/>
+      <geom mesh="CU_Out_Visual_15" material="Opaque(204,87,28)" class="visual"/>
+      <geom mesh="CU_Out_Visual_16" material="Opaque(48,135,227)" class="visual"/>
+      <geom mesh="CU_Out_Visual_17" material="Opaque(203,154,59)" class="visual"/>
+      <geom mesh="CU_Out_Visual_18" material="Opaque(110,120,80)" class="visual"/>
+      <geom mesh="CU_Out_Visual_19" material="Opaque(115,130,63)" class="visual"/>
+      <geom mesh="CU_Out_Visual_20" material="Opaque(115,148,64)" class="visual"/>
+      <geom mesh="CU_Out_Visual_21" material="Opaque(191,191,191)" class="visual"/>
+      <geom mesh="CU_Out_Visual_0" class="collision"/>
+      <geom mesh="CU_Out_Visual_1" class="collision"/>
+      <geom mesh="CU_Out_Visual_2" class="collision"/>
+      <geom mesh="CU_Out_Visual_3" class="collision"/>
+      <geom mesh="CU_Out_Visual_4" class="collision"/>
+      <geom mesh="CU_Out_Visual_5" class="collision"/>
+      <geom mesh="CU_Out_Visual_6" class="collision"/>
+      <geom mesh="CU_Out_Visual_7" class="collision"/>
+      <geom mesh="CU_Out_Visual_8" class="collision"/>
+      <geom mesh="CU_Out_Visual_9" class="collision"/>
+      <geom mesh="CU_Out_Visual_10" class="collision"/>
+      <geom mesh="CU_Out_Visual_11" class="collision"/>
+      <geom mesh="CU_Out_Visual_12" class="collision"/>
+      <geom mesh="CU_Out_Visual_13" class="collision"/>
+      <geom mesh="CU_Out_Visual_14" class="collision"/>
+      <geom mesh="CU_Out_Visual_15" class="collision"/>
+      <geom mesh="CU_Out_Visual_16" class="collision"/>
+      <geom mesh="CU_Out_Visual_17" class="collision"/>
+      <geom mesh="CU_Out_Visual_18" class="collision"/>
+      <geom mesh="CU_Out_Visual_19" class="collision"/>
+      <geom mesh="CU_Out_Visual_20" class="collision"/>
+      <geom mesh="CU_Out_Visual_21" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

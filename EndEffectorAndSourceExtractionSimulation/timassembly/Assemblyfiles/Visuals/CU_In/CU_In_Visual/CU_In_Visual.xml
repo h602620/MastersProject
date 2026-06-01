@@ -1,0 +1,20 @@
+<mujoco model="CU_In_Visual">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="Opaque(33,138,33)" specular="0.5" shininess="0.5" rgba="0.129412 0.541176 0.129412 1.0"/>
+    <mesh file="CU_In_Visual.obj"/>
+  </asset>
+  <worldbody>
+    <body name="CU_In_Visual">
+      <geom material="Opaque(33,138,33)" mesh="CU_In_Visual" class="visual"/>
+      <geom mesh="CU_In_Visual" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

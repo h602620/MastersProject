@@ -1,0 +1,1 @@
+python magnitude_calc.py "..\Data\FTSensorAndMotionControllerData_2026-03-26_09-37-09-SourceExtraction.json" 33

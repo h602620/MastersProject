@@ -1,0 +1,276 @@
+<mujoco model="timArm9DoF">
+
+  <compiler angle="radian" meshdir="" eulerseq="zyx" autolimits="false" />
+
+  <default>
+   <default class="visual_class">
+      <geom group="2" type="mesh" contype="0" conaffinity="0" margin="0.0"/>
+    </default>
+    <default class="CU_In_visual_class">
+      <geom group="2" type="mesh" contype="0" conaffinity="0" margin="0.0"/>
+    </default>
+    <default class="CU_Out_visual_class">
+      <geom group="2" type="mesh" contype="0" conaffinity="0" margin="0.0"/>
+    </default>
+    <default class="Source_visual_class">
+      <geom group="2" type="mesh" contype="0" conaffinity="0" margin="0.0"/>
+    </default>
+    <default class="collision_class">
+      <geom group="3" type="mesh" friction="0.1 0.05 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001 0.5 2" margin="0.0"/>
+    </default>
+    <default class="cylinder_class">
+      <geom group="3" type="cylinder" friction="0.1 0.05 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001 0.5 2" margin="0.0"/>
+    </default>
+    <default class="CU_Source_Holder_visual_class">
+      <geom group="2" type="mesh" contype="0" conaffinity="0" margin="0.0"/>
+    </default>
+    <default class="CU_Source_Holder_collision_class">
+      <geom group="3" type="mesh" contype="4" conaffinity="36" friction="0.1 0.05 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001 0.5 2" margin="0.0"/>
+    </default>
+    <default class="CU_Spring_Ring_visual_class">
+      <geom group="2" type="mesh" contype="0" conaffinity="0" margin="0.0"/>
+    </default>
+    <default class="CU_Spring_Ring_collision_class">
+      <geom group="3" type="mesh" contype="8" conaffinity="1" friction="1.35 0.3 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001 0.5 2" margin="0.0"/>
+    </default>
+    <default class="CU_Spring_Ring_cylinder_class">
+      <geom group="3" type="cylinder" contype="8" conaffinity="1" friction="1.35 0.3 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001" margin="0.0"/>
+    </default>
+    <default class="Aluminum_6062_collision_class">
+      <geom group="3" type="mesh" friction="1.35 0.3 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001 0.5 2" margin="0.0"/>
+    </default>
+    <default class="Aluminum_6062_cylinder_class">
+      <geom group="3" type="cylinder" friction="1.35 0.3 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001" margin="0.0"/>
+    </default>
+    <default class="CU_In_collision_class">
+      <geom group="3" type="mesh" contype="2" conaffinity="5" friction="0.1 0.05 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001 0.5 2" margin="0.0"/>
+    </default>
+    <default class="CU_Out_collision_class">
+      <geom group="3" type="mesh" contype="2" conaffinity="5" friction="0.1 0.05 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001 0.5 2" margin="0.0"/>
+    </default>
+    <default class="Source_collision_class">
+      <geom group="3" type="mesh" conaffinity="13" friction="1.35 0.3 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001 0.5 2" margin="0.0"/>
+    </default>
+    <default class="Source_cylinder_class">
+      <geom group="3" type="cylinder" conaffinity="13" friction="1.35 0.3 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001" margin="0.0"/>
+    </default>
+    <default class="EE_Gripper_visual_class">
+      <geom group="2" type="mesh" contype="0" conaffinity="0" rgba="0.698039 0.000000 0.000000 0.1" margin="0.0"/>
+    </default>
+    <default class="EE_Gripper_collision_class">
+      <geom group="3" type="mesh" contype="1" conaffinity="15" friction="1.35 0.3 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001 0.5 2" margin="0.0"/>
+    </default>
+    <default class="EE_Cylinderbased_Gripper_visual_class">
+      <geom group="2" type="mesh" contype="0" conaffinity="0" rgba="0.698039 0.000000 0.000000 0.05" margin="0.0"/>
+    </default>
+    <default class="EE_Cylinderbased_Gripper_collision_class">
+      <geom group="3" type="mesh" contype="32" conaffinity="46" friction="1.35 0.3 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001 0.5 2" margin="0.0"/>
+    </default>
+    <default class="EE_Cylinderbased_Gripper_cylinder_class">
+      <geom group="2" type="cylinder" contype="32" conaffinity="47" friction="1.35 0.3 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001" rgba="0 0 1 1" margin="0.0"/>
+    </default>
+    <default class="EE_Outer_Spring_Ring_collision_class">
+      <geom group="6" type="mesh" contype="1" conaffinity="11" friction="0.1 0.05 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001 0.5 2" margin="0.0"/>
+    </default>
+    <default class="EE_Inner_Spring_Ring_cylinder_class">
+      <geom group="6" type="cylinder" contype="1" conaffinity="10" friction="1.35 0.3 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001" margin="0.0"/>
+    </default>
+    <default class="EE_Cylinders_cylinder_class">
+      <geom group="4" type="cylinder" contype="1" conaffinity="15" friction="1.35 0.3 0.05" solref="0.0002 1" solimp="0.95 0.99 0.0001" margin="0.0"/>
+    </default>
+    <joint limited="false" damping="5" armature="0.1" frictionloss="0.1" />
+    <!-- <geom condim="4" contype="1" conaffinity="1" friction="0.9 0.2 0.2" solref="0.001 2" /> -->
+    <motor ctrllimited="true" />
+    <equality solref="0.001 2" />
+    <default class="visual">
+      <geom type="mesh"  material="visualgeom" condim="1" contype="0" conaffinity="0" group="2" />
+    </default>
+    <default class="collision">
+    <!-- There are problem with the collision meshes relevant for the actuator of joint 1 so we are ignoring collisions
+    between the wagon and the first tim joint for the moment (contype="0" conaffinity="0") has been added to the corresponding
+    geoms in ./combined_bodies/timRoboticWagon.xml and ./combined_bodies/timArmLink1.xml-->
+      <geom material="collision_transparent" group="3" type="mesh"/>
+    </default>
+
+  </default>
+
+  <asset>
+ 
+    <!--<texture name="texplane" type="2d" builtin="checker" rgb1=".0 .0 .0" rgb2=".8 .8 .8" width="100" height="100" />-->
+    <!-- <material name="matplane" reflectance="0." texture="texplane" texrepeat="1 1" texuniform="true" />-->
+    <material name="default_material" rgba="0.7 0.7 0.7 1" />
+    <material name="collision_transparent" rgba="0.2 0.2 0.7 0.4" />
+        <material name="Opaque(191,191,191)" rgba="0.749020 0.749020 0.749020 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(254,254,255)" rgba="0.996078 0.996078 1.000000 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(175,175,175)" rgba="0.686275 0.686275 0.686275 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(33,138,33)" rgba="0.129412 0.541176 0.129412 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(115,148,64)" rgba="0.450980 0.580392 0.250980 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(115,130,63)" rgba="0.450980 0.509804 0.247059 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(110,120,80)" rgba="0.431373 0.470588 0.313725 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(203,154,59)" rgba="0.796078 0.603922 0.231373 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(48,135,227)" rgba="0.188235 0.529412 0.890196 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(204,87,28)" rgba="0.800000 0.341176 0.109804 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(192,192,192)" rgba="0.752941 0.752941 0.752941 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(30,120,80)" rgba="0.117647 0.470588 0.313725 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(46,138,87)" rgba="0.180392 0.541176 0.341176 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(229,31,31)" rgba="0.898039 0.121569 0.121569 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(209,171,10)" rgba="0.819608 0.670588 0.039216 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(231,206,154)" rgba="0.905882 0.807843 0.603922 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(172,135,23)" rgba="0.674510 0.529412 0.090196 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(247,246,234)" rgba="0.968627 0.964706 0.917647 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(199,199,199)" rgba="0.780392 0.780392 0.780392 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(135,17,17)" rgba="0.529412 0.066667 0.066667 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(27,124,124)" rgba="0.105882 0.486275 0.486275 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(20,137,86)" rgba="0.078431 0.537255 0.337255 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(188,80,47)" rgba="0.737255 0.313725 0.184314 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(0,125,168)" rgba="0.000000 0.490196 0.658824 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(179,141,1)" rgba="0.701961 0.552941 0.003922 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(176,176,176)" rgba="0.690196 0.690196 0.690196 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(221,124,15)" rgba="0.866667 0.486275 0.058824 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(178,0,0)" rgba="0.698039 0.000000 0.000000 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(244,244,244)" rgba="0.956863 0.956863 0.956863 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(255,128,128)" rgba="1.000000 0.501961 0.501961 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(255,255,255)" rgba="1.000000 1.000000 1.000000 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(229,234,237)" rgba="0.898039 0.917647 0.929412 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(199,194,189)" rgba="0.780392 0.760784 0.741176 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(63,63,63)" rgba="0.250980 0.250980 0.250980 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(198,193,188)" rgba="0.776471 0.756863 0.737255 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(255,0,0)" rgba="1.000000 0.000000 0.000000 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(0,255,0)" rgba="0.000000 1.000000 0.000000 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(202,209,238)" rgba="0.792157 0.819608 0.933333 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(176,156,135)" rgba="0.690196 0.611765 0.529412 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(228,233,237)" rgba="0.894118 0.913725 0.929412 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(80,179,194)" rgba="0.313725 0.701961 0.760784 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(255,120,80)" rgba="1.000000 0.470588 0.313725 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(27,37,135)" rgba="0.105882 0.145098 0.529412 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(192,204,20)" rgba="0.752941 0.800000 0.078431 1.0" specular="0.5" shininess="0.5"/>
+    <material name="Opaque(158,165,229)" rgba="0.619608 0.647059 0.898039 1.0" specular="0.5" shininess="0.5"/>
+    <include file="timCombinedAssets.xml"/>
+  </asset>
+
+  <worldbody>
+    <light directional="true" diffuse="0.4 0.4 0.4" specular="0.1 0.1 0.1" pos="0 0 5.0" dir="0 0 -1" castshadow="true" />
+    <light directional="true" diffuse="0.6 0.6 0.6" specular="0.2 0.2 0.2" pos="0 0 4" dir="0 0 -1" />
+    <body name="root" pos="0 0 0" quat="1 0 0 0">
+    <!-- Use this pose to put the robot in the tunnel (and rotate the sensors accordingly)  -->
+    <!-- <body name="root" pos="3 0.7 2" quat="0 0 0 1">-->
+      <inertial mass="1.0" pos="0 0 0" diaginertia="0.001 0.001 0.001"/>
+      <site name="root_site" pos="0 0 0" quat="1 0 0 0" />
+      <body name="rootLink" pos="0 0 0" quat="1 0 0 0">
+
+        <body name="firsttimBaseLink" pos="0 0 0" quat="1.0 0.0 0.0 0.0">
+          <include file="combined_bodies/timRoboticWagon.xml"/>
+
+          <body name="firsttimLink1" pos="0 0 0" quat="2.3107961839248038e-07 0.707109018042759 0.7071045443231844 2.3107815640375483e-07">
+            <joint name="firsttimJoint1" range="-1.57 0.01" axis="0 0 -1" limited="true" />
+            <inertial pos="-0.018062 0.002763 0.094926" mass="3.586" fullinertia="0.045556849 0.054862117 0.021405981 0.000799617 0.007795156 -0.001096899" />
+            <include file="combined_bodies/timArmLink1.xml"/>
+
+            <body name="firsttimLink2" pos="0.0745 0 0.109" quat="0.499997000001007 -0.49999983659251795 0.5000033267938362 -0.49999983659251795">
+              <joint name="firsttimJoint2" axis="0 0 1" range="-1.57 0.008" limited="true"/>
+              <inertial pos="0.646820 -0.038437 0.023031" mass="9.050" fullinertia="0.031300617 5.185404760 5.196802384 0.2586000989 -0.130507176 0.007809909" />
+              <include file="combined_bodies/timArmLink2.xml"/>
+
+              <body name="firsttimLink3" pos="0.504213 -0.0267 0.022125 " quat="0.7071090180427968 0.0 0.7071045443232221 0.0">
+                <joint name="firsttimJoint3" range="-0.01 0.75" axis="0 0 1" type="slide" limited="true"/>
+                <inertial pos="0.030248 0.017170 -0.016152" mass="0.933" fullinertia="0.002486790 0.004350208 0.003037179 -0.000353473 0.000073687 -0.000236151" />
+                <include file="combined_bodies/timArmLink3.xml"/>
+
+                <body name="firstflangeLink" pos="0.0965 0.0005 0.0" quat="1.0 0.0 0.0 0.0">
+
+                  <body name="secondkinovaGen2BaseLink" pos="0.0 0 0" quat="9.381886365338442e-07 0.7071090180421744 -0.7071045443225997 -9.381827008255434e-07">
+                    <inertial pos="-0.000648 -0.000166 -0.10" quat="0.999294 0.00139618 -0.0118387 0.035636" mass="1.697" diaginertia="0.00462407 0.00449437 0.00207755"/>
+                    <include file="combined_bodies/kinovaGen2BaseLink.xml"/>
+
+                    <body name="secondkinovaGen2Link1" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+                      <joint name="secondkinovaGen2Joint1" axis="0 0 1" range="-10 10" limited="true"/>
+                      <inertial pos="-2.3e-05 0.01 -0.22" quat="0.707051 0.0451246 -0.0453544 0.704263" mass="1.3773" diaginertia="0.004 0.004 0.001"/>
+                      <include file="combined_bodies/kinovaGen2Link1.xml"/>
+
+                      <body name="secondkinovaGen2Link2" pos="0 0 -0.2755" quat="-3.673205103346574e-06 0.9999999999932537 0.0 -0.0">
+                        <joint name="secondkinovaGen2Joint2" axis="1 0 0" range="0.75 5.54" limited="true"/>
+                        <inertial pos="-4.4e-05 0.0 -0.2" quat="0.482348 0.516286 -0.516862 0.483366" mass="1.1636" diaginertia="0.00102532 0.0113017 0.011088"/>
+                        <include file="combined_bodies/kinovaGen2Link2.xml"/>
+
+                        <body name="secondkinovaGen2Link3" pos="0 0 -0.410" quat="-3.673205103346574e-06 -0.0 0.9999999999932537 -0.0">
+                          <joint name="secondkinovaGen2Joint3" axis="1 0 0" range="0.3 5.98" limited="true"/>
+                          <!-- <inertial pos="-4.4e-05 -0.006641 -0.117892" quat="0.706144 0.0213722 -0.0209128 0.707437" mass="1.1636" diaginertia="0.0111633 0.010932 0.00100671"/> -->
+                          <include file="combined_bodies/kinovaGen2Link3.xml"/>
+
+                          <body name="secondkinovaGen2Link4" pos="-0.0115 0 -0.2073" quat="-3.673205103346574e-06 -0.0 0.0 0.9999999999932537">
+                            <joint name="secondkinovaGen2Joint4" axis="0 0 1" range="-10 10" limited="true"/>
+                            <!-- <inertial pos="-1.8e-05 -0.075478 -0.15006" quat="0.483678 0.515961 -0.515859 0.483455" mass="0.9302" diaginertia="0.000598606 0.002 0.002"/> -->
+                            <include file="combined_bodies/kinovaGen2Link4.xml"/>
+
+                            <body name="secondkinovaGen2Link5" pos="0.0 0.0 -0.1038" quat="1.3492435731251315e-11 -0.9999999999865075 -3.6732051033217936e-06 -3.6732051033217936e-06">
+                              <joint name="secondkinovaGen2Joint5" axis="1 0 0" range="1.2 5.09" limited="true"/>
+                              <!-- <inertial pos="1e-06 -0.009432 -0.063883" quat="0.703558 0.0707492 -0.0707492 0.703558" mass="0.6781" diaginertia="0.00165901 0.001596 0.000346988"/> -->
+                              <include file="combined_bodies/kinovaGen2Link5.xml"/>
+
+                              <body name="secondkinovaGen2Link6" pos="0.0 0.0 -0.1038" quat="1.0 0.0 0.0 0.0">
+                                <joint name="secondkinovaGen2Joint6" axis="0 0 1" range="-10 10" limited="true"/>
+                                <!-- <inertial pos="1e-06 -0.045483 -0.00965" quat="0.44426 0.550121 -0.550121 0.44426" mass="0.6781" diaginertia="0.00170087 0.001641 0.00035013"/> -->
+                                <include file="combined_bodies/kinovaGen2Link6.xml"/>
+                                <site name="attachment_site" pos="0 0 0" quat="1 0 0 0"/>
+
+                                <body name="secondflangeLink" pos="0 0 0" quat="1.0 0.0 0.0 0.0">
+                                  <body name="tcpLink" pos="0 0 0" quat="-3.673205103346574e-06 0.9999999999932537 0.0 -0.0"> 
+                                    <include file="combined_bodies/sourceGripper.xml"/>
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+
+  <include file="combined_bodies/source.xml"/>
+  <include file="combined_bodies/containmentUnit.xml"/>
+
+  </worldbody>
+
+  <actuator>
+    <intvelocity name="firsttimJoint1_ctrl"          joint="firsttimJoint1"          ctrllimited="false"   actrange="-1.57 0.01" kp="300" kv="200" />
+    <intvelocity name="firsttimJoint2_ctrl"          joint="firsttimJoint2"          ctrllimited="false"   actrange="-1.57 0.08" kp="800" kv="200" />
+    <intvelocity name="firsttimJoint3_ctrl"          joint="firsttimJoint3"          ctrllimited="false"   actrange="-0.01 0.75" kp="2000" kv="500" />
+    <intvelocity name="secondkinovaGen2Joint1_ctrl"  joint="secondkinovaGen2Joint1"  ctrllimited="false"   actrange="-100 100" kp="40" kv="5" />
+    <intvelocity name="secondkinovaGen2Joint2_ctrl"  joint="secondkinovaGen2Joint2"  ctrllimited="false"   actrange="0.75 5.54" kp="100" kv="40" />
+    <intvelocity name="secondkinovaGen2Joint3_ctrl"  joint="secondkinovaGen2Joint3"  ctrllimited="false"   actrange="0.3 5.98" kp="100" kv="20" />
+    <intvelocity name="secondkinovaGen2Joint4_ctrl"  joint="secondkinovaGen2Joint4"  ctrllimited="false"   actrange="-100 100" kp="20" kv="0" />
+    <intvelocity name="secondkinovaGen2Joint5_ctrl"  joint="secondkinovaGen2Joint5"  ctrllimited="false"   actrange="1.2 5.09" kp="20" kv="0" />
+    <intvelocity name="secondkinovaGen2Joint6_ctrl"  joint="secondkinovaGen2Joint6"  ctrllimited="false"   actrange="-100 100" kp="40" kv="0" />
+  </actuator>
+
+  <keyframe>
+    <key name="home"
+      qpos="-0.3 -0.5 0.3 1.57 3.14 3.14 3.14 3.14 0.0
+      0 0
+      0 0 0.015 -0.004363 0 0 0.999990 0"
+      qvel="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+      ctrl="0 0 0 0 0 0 0 0 0"/>  <!-- first 9 qpos values are for the joints 10 - 11 is for the springs in the gripper,   -->
+  </keyframe> 
+
+  <!-- <sensor>
+    <framepos name="base_link_pos" objtype="site" objname="root_site" />
+    <framequat name="base_link_quat" objtype="site" objname="root_site" />
+    <framelinvel name="base_link_vel" objtype="site" objname="root_site" />
+    <frameangvel name="base_link_ang_vel" objtype="site" objname="root_site" />
+  </sensor> -->
+  <sensor>
+    <!-- <velocimeter name="tip_vel" site="attachment_site"/> -->
+    <framelinvel objtype="site" objname="attachment_site"/>
+    <!-- <gyro name="tip_gyro" site="attachment_site"/> -->
+    <frameangvel name="tip_angvel_world" objtype="site" objname="attachment_site"/>
+  </sensor>
+  
+
+</mujoco>

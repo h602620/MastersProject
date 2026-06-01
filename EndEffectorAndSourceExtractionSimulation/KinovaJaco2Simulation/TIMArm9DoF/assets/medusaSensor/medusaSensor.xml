@@ -1,0 +1,136 @@
+<mujoco model="medusaSensor">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="57,57,57" specular="0.5" shininess="0.5" rgba="0.223529 0.223529 0.223529 1.0"/>
+    <material name="255,255,255" specular="0.5" shininess="0.5" rgba="1.000000 1.000000 1.000000 1.0"/>
+    <material name="164,156,148" specular="0.5" shininess="0.5" rgba="0.643137 0.611765 0.580392 1.0"/>
+    <material name="189,189,189" specular="0.5" shininess="0.5" rgba="0.741176 0.741176 0.741176 1.0"/>
+    <material name="197,189,180" specular="0.5" shininess="0.5" rgba="0.772549 0.741176 0.705882 1.0"/>
+    <material name="0,0,0" specular="0.5" shininess="0.5" rgba="0.000000 0.000000 0.000000 1.0"/>
+    <material name="164,172,189" specular="0.5" shininess="0.5" rgba="0.643137 0.674510 0.741176 1.0"/>
+    <material name="246,164,0" specular="0.5" shininess="0.5" rgba="0.964706 0.643137 0.000000 1.0"/>
+    <material name="74,74,74" specular="0.5" shininess="0.5" rgba="0.290196 0.290196 0.290196 1.0"/>
+    <material name="246,246,205" specular="0.5" shininess="0.5" rgba="0.964706 0.964706 0.803922 1.0"/>
+    <material name="32,255,32" specular="0.5" shininess="0.5" rgba="0.125490 1.000000 0.125490 1.0"/>
+    <material name="222,230,230" specular="0.5" shininess="0.5" rgba="0.870588 0.901961 0.901961 1.0"/>
+    <material name="189,115,0" specular="0.5" shininess="0.5" rgba="0.741176 0.450980 0.000000 1.0"/>
+    <material name="255,222,164" specular="0.5" shininess="0.5" rgba="1.000000 0.870588 0.643137 1.0"/>
+    <material name="230,106,0" specular="0.5" shininess="0.5" rgba="0.901961 0.415686 0.000000 1.0"/>
+    <material name="156,197,255" specular="0.5" shininess="0.5" rgba="0.611765 0.772549 1.000000 1.0"/>
+    <material name="0,0,255" specular="0.5" shininess="0.5" rgba="0.000000 0.000000 1.000000 1.0"/>
+    <material name="189,255,189" specular="0.5" shininess="0.5" rgba="0.741176 1.000000 0.741176 1.0"/>
+    <material name="246,213,189" specular="0.5" shininess="0.5" rgba="0.964706 0.835294 0.741176 1.0"/>
+    <material name="0,189,0" specular="0.5" shininess="0.5" rgba="0.000000 0.741176 0.000000 1.0"/>
+    <material name="246,246,230" specular="0.5" shininess="0.5" rgba="0.964706 0.964706 0.901961 1.0"/>
+    <material name="255,41,41" specular="0.5" shininess="0.5" rgba="1.000000 0.160784 0.160784 1.0"/>
+    <material name="255,213,0" specular="0.5" shininess="0.5" rgba="1.000000 0.835294 0.000000 1.0"/>
+    <material name="213,156,8" specular="0.5" shininess="0.5" rgba="0.835294 0.611765 0.031373 1.0"/>
+    <material name="0,213,0" specular="0.5" shininess="0.5" rgba="0.000000 0.835294 0.000000 1.0"/>
+    <material name="0,164,0" specular="0.5" shininess="0.5" rgba="0.000000 0.643137 0.000000 1.0"/>
+    <material name="0,255,57" specular="0.5" shininess="0.5" rgba="0.000000 1.000000 0.223529 1.0"/>
+    <material name="197,205,230" specular="0.5" shininess="0.5" rgba="0.772549 0.803922 0.901961 1.0"/>
+    <material name="32,32,32" specular="0.5" shininess="0.5" rgba="0.125490 0.125490 0.125490 1.0"/>
+    <material name="255,230,156" specular="0.5" shininess="0.5" rgba="1.000000 0.901961 0.611765 1.0"/>
+    <mesh file="medusaSensor_0.obj"/>
+    <mesh file="medusaSensor_1.obj"/>
+    <mesh file="medusaSensor_2.obj"/>
+    <mesh file="medusaSensor_3.obj"/>
+    <!-- <mesh file="medusaSensor_4.obj"/> -->
+    <mesh file="medusaSensor_5.obj"/>
+    <mesh file="medusaSensor_6.obj"/>
+    <mesh file="medusaSensor_7.obj"/>
+    <mesh file="medusaSensor_8.obj"/>
+    <mesh file="medusaSensor_9.obj"/>
+    <mesh file="medusaSensor_10.obj"/>
+    <mesh file="medusaSensor_11.obj"/>
+    <mesh file="medusaSensor_12.obj"/>
+    <mesh file="medusaSensor_13.obj"/>
+    <mesh file="medusaSensor_14.obj"/>
+    <mesh file="medusaSensor_15.obj"/>
+    <mesh file="medusaSensor_16.obj"/>
+    <mesh file="medusaSensor_17.obj"/>
+    <mesh file="medusaSensor_18.obj"/>
+    <mesh file="medusaSensor_19.obj"/>
+    <mesh file="medusaSensor_20.obj"/>
+    <mesh file="medusaSensor_21.obj"/>
+    <mesh file="medusaSensor_22.obj"/>
+    <mesh file="medusaSensor_23.obj"/>
+    <mesh file="medusaSensor_24.obj"/>
+    <mesh file="medusaSensor_25.obj"/>
+    <mesh file="medusaSensor_26.obj"/>
+    <mesh file="medusaSensor_27.obj"/>
+    <mesh file="medusaSensor_28.obj"/>
+    <mesh file="medusaSensor_29.obj"/>
+  </asset>
+  <worldbody>
+    <body name="medusaSensor">
+      <geom mesh="medusaSensor_0" material="255,230,156" class="visual"/>
+      <geom mesh="medusaSensor_1" material="32,32,32" class="visual"/>
+      <geom mesh="medusaSensor_2" material="197,205,230" class="visual"/>
+      <geom mesh="medusaSensor_3" material="0,255,57" class="visual"/>
+      <!-- <geom mesh="medusaSensor_4" material="0,164,0" class="visual"/> -->
+      <geom mesh="medusaSensor_5" material="0,213,0" class="visual"/>
+      <geom mesh="medusaSensor_6" material="213,156,8" class="visual"/>
+      <geom mesh="medusaSensor_7" material="255,213,0" class="visual"/>
+      <geom mesh="medusaSensor_8" material="255,41,41" class="visual"/>
+      <geom mesh="medusaSensor_9" material="246,246,230" class="visual"/>
+      <geom mesh="medusaSensor_10" material="0,189,0" class="visual"/>
+      <geom mesh="medusaSensor_11" material="246,213,189" class="visual"/>
+      <geom mesh="medusaSensor_12" material="189,255,189" class="visual"/>
+      <geom mesh="medusaSensor_13" material="0,0,255" class="visual"/>
+      <geom mesh="medusaSensor_14" material="156,197,255" class="visual"/>
+      <geom mesh="medusaSensor_15" material="230,106,0" class="visual"/>
+      <geom mesh="medusaSensor_16" material="255,222,164" class="visual"/>
+      <geom mesh="medusaSensor_17" material="189,115,0" class="visual"/>
+      <geom mesh="medusaSensor_18" material="222,230,230" class="visual"/>
+      <geom mesh="medusaSensor_19" material="32,255,32" class="visual"/>
+      <geom mesh="medusaSensor_20" material="246,246,205" class="visual"/>
+      <geom mesh="medusaSensor_21" material="74,74,74" class="visual"/>
+      <geom mesh="medusaSensor_22" material="246,164,0" class="visual"/>
+      <geom mesh="medusaSensor_23" material="164,172,189" class="visual"/>
+      <geom mesh="medusaSensor_24" material="0,0,0" class="visual"/>
+      <geom mesh="medusaSensor_25" material="197,189,180" class="visual"/>
+      <geom mesh="medusaSensor_26" material="189,189,189" class="visual"/>
+      <geom mesh="medusaSensor_27" material="164,156,148" class="visual"/>
+      <geom mesh="medusaSensor_28" material="255,255,255" class="visual"/>
+      <geom mesh="medusaSensor_29" material="57,57,57" class="visual"/>
+      <geom mesh="medusaSensor_0" class="collision"/>
+      <geom mesh="medusaSensor_1" class="collision"/>
+      <geom mesh="medusaSensor_2" class="collision"/>
+      <geom mesh="medusaSensor_3" class="collision"/>
+      <!-- <geom mesh="medusaSensor_4" class="collision"/> -->
+      <geom mesh="medusaSensor_5" class="collision"/>
+      <geom mesh="medusaSensor_6" class="collision"/>
+      <geom mesh="medusaSensor_7" class="collision"/>
+      <geom mesh="medusaSensor_8" class="collision"/>
+      <geom mesh="medusaSensor_9" class="collision"/>
+      <geom mesh="medusaSensor_10" class="collision"/>
+      <geom mesh="medusaSensor_11" class="collision"/>
+      <geom mesh="medusaSensor_12" class="collision"/>
+      <geom mesh="medusaSensor_13" class="collision"/>
+      <geom mesh="medusaSensor_14" class="collision"/>
+      <geom mesh="medusaSensor_15" class="collision"/>
+      <geom mesh="medusaSensor_16" class="collision"/>
+      <geom mesh="medusaSensor_17" class="collision"/>
+      <geom mesh="medusaSensor_18" class="collision"/>
+      <geom mesh="medusaSensor_19" class="collision"/>
+      <geom mesh="medusaSensor_20" class="collision"/>
+      <geom mesh="medusaSensor_21" class="collision"/>
+      <geom mesh="medusaSensor_22" class="collision"/>
+      <geom mesh="medusaSensor_23" class="collision"/>
+      <geom mesh="medusaSensor_24" class="collision"/>
+      <geom mesh="medusaSensor_25" class="collision"/>
+      <!-- <geom mesh="medusaSensor_26" class="collision"/> -->
+      <geom mesh="medusaSensor_27" class="collision"/>
+      <geom mesh="medusaSensor_28" class="collision"/>
+      <geom mesh="medusaSensor_29" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

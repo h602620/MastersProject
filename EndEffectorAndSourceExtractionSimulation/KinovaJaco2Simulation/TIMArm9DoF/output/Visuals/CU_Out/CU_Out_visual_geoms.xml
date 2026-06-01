@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<root>
+  <geom name="CU_Out_0_visual" type="mesh" mesh="CU_Out_Visual_7" mass="0.0" class="CU_Out_visual_class" material="Opaque(172,135,23)"/>
+  <geom name="CU_Out_1_visual" type="mesh" mesh="CU_Out_Visual_14" mass="0.0" class="CU_Out_visual_class" material="Opaque(175,175,175)"/>
+  <geom name="CU_Out_2_visual" type="mesh" mesh="CU_Out_Visual_5" mass="0.0" class="CU_Out_visual_class" material="Opaque(199,199,199)"/>
+  <geom name="CU_Out_3_visual" type="mesh" mesh="CU_Out_Visual_19" mass="0.0" class="CU_Out_visual_class" material="Opaque(115,130,63)"/>
+  <geom name="CU_Out_4_visual" type="mesh" mesh="CU_Out_Visual_0" mass="0.0" class="CU_Out_visual_class" material="Opaque(33,138,33)"/>
+  <geom name="CU_Out_5_visual" type="mesh" mesh="CU_Out_Visual_3" mass="0.0" class="CU_Out_visual_class" material="Opaque(27,124,124)"/>
+  <geom name="CU_Out_6_visual" type="mesh" mesh="CU_Out_Visual_16" mass="0.0" class="CU_Out_visual_class" material="Opaque(48,135,227)"/>
+  <geom name="CU_Out_7_visual" type="mesh" mesh="CU_Out_Visual_2" mass="0.0" class="CU_Out_visual_class" material="Opaque(20,137,86)"/>
+  <geom name="CU_Out_8_visual" type="mesh" mesh="CU_Out_Visual_4" mass="0.0" class="CU_Out_visual_class" material="Opaque(135,17,17)"/>
+  <geom name="CU_Out_9_visual" type="mesh" mesh="CU_Out_Visual_10" mass="0.0" class="CU_Out_visual_class" material="Opaque(229,31,31)"/>
+  <geom name="CU_Out_10_visual" type="mesh" mesh="CU_Out_Visual_21" mass="0.0" class="CU_Out_visual_class" material="Opaque(191,191,191)"/>
+  <geom name="CU_Out_11_visual" type="mesh" mesh="CU_Out_Visual_11" mass="0.0" class="CU_Out_visual_class" material="Opaque(46,138,87)"/>
+  <geom name="CU_Out_12_visual" type="mesh" mesh="CU_Out_Visual_1" mass="0.0" class="CU_Out_visual_class" material="Opaque(188,80,47)"/>
+  <geom name="CU_Out_13_visual" type="mesh" mesh="CU_Out_Visual_15" mass="0.0" class="CU_Out_visual_class" material="Opaque(204,87,28)"/>
+  <geom name="CU_Out_14_visual" type="mesh" mesh="CU_Out_Visual_13" mass="0.0" class="CU_Out_visual_class" material="Opaque(192,192,192)"/>
+  <geom name="CU_Out_15_visual" type="mesh" mesh="CU_Out_Visual_20" mass="0.0" class="CU_Out_visual_class" material="Opaque(115,148,64)"/>
+  <geom name="CU_Out_16_visual" type="mesh" mesh="CU_Out_Visual_6" mass="0.0" class="CU_Out_visual_class" material="Opaque(247,246,234)"/>
+  <geom name="CU_Out_17_visual" type="mesh" mesh="CU_Out_Visual_8" mass="0.0" class="CU_Out_visual_class" material="Opaque(231,206,154)"/>
+  <geom name="CU_Out_18_visual" type="mesh" mesh="CU_Out_Visual_17" mass="0.0" class="CU_Out_visual_class" material="Opaque(203,154,59)"/>
+  <geom name="CU_Out_19_visual" type="mesh" mesh="CU_Out_Visual_9" mass="0.0" class="CU_Out_visual_class" material="Opaque(209,171,10)"/>
+  <geom name="CU_Out_20_visual" type="mesh" mesh="CU_Out_Visual_12" mass="0.0" class="CU_Out_visual_class" material="Opaque(30,120,80)"/>
+  <geom name="CU_Out_21_visual" type="mesh" mesh="CU_Out_Visual_18" mass="0.0" class="CU_Out_visual_class" material="Opaque(110,120,80)"/>
+</root>

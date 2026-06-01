@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<asset>
+  <mesh name="CU_Source_Holder_Visual_0" file="Assemblyfiles/Visuals/CU_Source_Holder/CU_Source_Holder_Visual/CU_Source_Holder_Visual_0.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Source_Holder_Visual_1" file="Assemblyfiles/Visuals/CU_Source_Holder/CU_Source_Holder_Visual/CU_Source_Holder_Visual_1.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Source_Holder_Visual_2" file="Assemblyfiles/Visuals/CU_Source_Holder/CU_Source_Holder_Visual/CU_Source_Holder_Visual_2.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Source_Holder_Visual_3" file="Assemblyfiles/Visuals/CU_Source_Holder/CU_Source_Holder_Visual/CU_Source_Holder_Visual_3.obj" scale="1.0 1.0 1.0"/>
+  <mesh name="CU_Source_Holder_Visual_4" file="Assemblyfiles/Visuals/CU_Source_Holder/CU_Source_Holder_Visual/CU_Source_Holder_Visual_4.obj" scale="1.0 1.0 1.0"/>
+</asset>

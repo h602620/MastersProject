@@ -1,0 +1,316 @@
+<mujoco model="CU_In">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <mesh file="CU_In.obj"/>
+    <mesh file="CU_In_collision_0.obj"/>
+    <mesh file="CU_In_collision_1.obj"/>
+    <mesh file="CU_In_collision_2.obj"/>
+    <mesh file="CU_In_collision_3.obj"/>
+    <mesh file="CU_In_collision_4.obj"/>
+    <mesh file="CU_In_collision_5.obj"/>
+    <mesh file="CU_In_collision_6.obj"/>
+    <mesh file="CU_In_collision_7.obj"/>
+    <mesh file="CU_In_collision_8.obj"/>
+    <mesh file="CU_In_collision_9.obj"/>
+    <mesh file="CU_In_collision_10.obj"/>
+    <mesh file="CU_In_collision_11.obj"/>
+    <mesh file="CU_In_collision_12.obj"/>
+    <mesh file="CU_In_collision_13.obj"/>
+    <mesh file="CU_In_collision_14.obj"/>
+    <mesh file="CU_In_collision_15.obj"/>
+    <mesh file="CU_In_collision_16.obj"/>
+    <mesh file="CU_In_collision_17.obj"/>
+    <mesh file="CU_In_collision_18.obj"/>
+    <mesh file="CU_In_collision_19.obj"/>
+    <mesh file="CU_In_collision_20.obj"/>
+    <mesh file="CU_In_collision_21.obj"/>
+    <mesh file="CU_In_collision_22.obj"/>
+    <mesh file="CU_In_collision_23.obj"/>
+    <mesh file="CU_In_collision_24.obj"/>
+    <mesh file="CU_In_collision_25.obj"/>
+    <mesh file="CU_In_collision_26.obj"/>
+    <mesh file="CU_In_collision_27.obj"/>
+    <mesh file="CU_In_collision_28.obj"/>
+    <mesh file="CU_In_collision_29.obj"/>
+    <mesh file="CU_In_collision_30.obj"/>
+    <mesh file="CU_In_collision_31.obj"/>
+    <mesh file="CU_In_collision_32.obj"/>
+    <mesh file="CU_In_collision_33.obj"/>
+    <mesh file="CU_In_collision_34.obj"/>
+    <mesh file="CU_In_collision_35.obj"/>
+    <mesh file="CU_In_collision_36.obj"/>
+    <mesh file="CU_In_collision_37.obj"/>
+    <mesh file="CU_In_collision_38.obj"/>
+    <mesh file="CU_In_collision_39.obj"/>
+    <mesh file="CU_In_collision_40.obj"/>
+    <mesh file="CU_In_collision_41.obj"/>
+    <mesh file="CU_In_collision_42.obj"/>
+    <mesh file="CU_In_collision_43.obj"/>
+    <mesh file="CU_In_collision_44.obj"/>
+    <mesh file="CU_In_collision_45.obj"/>
+    <mesh file="CU_In_collision_46.obj"/>
+    <mesh file="CU_In_collision_47.obj"/>
+    <mesh file="CU_In_collision_48.obj"/>
+    <mesh file="CU_In_collision_49.obj"/>
+    <mesh file="CU_In_collision_50.obj"/>
+    <mesh file="CU_In_collision_51.obj"/>
+    <mesh file="CU_In_collision_52.obj"/>
+    <mesh file="CU_In_collision_53.obj"/>
+    <mesh file="CU_In_collision_54.obj"/>
+    <mesh file="CU_In_collision_55.obj"/>
+    <mesh file="CU_In_collision_56.obj"/>
+    <mesh file="CU_In_collision_57.obj"/>
+    <mesh file="CU_In_collision_58.obj"/>
+    <mesh file="CU_In_collision_59.obj"/>
+    <mesh file="CU_In_collision_60.obj"/>
+    <mesh file="CU_In_collision_61.obj"/>
+    <mesh file="CU_In_collision_62.obj"/>
+    <mesh file="CU_In_collision_63.obj"/>
+    <mesh file="CU_In_collision_64.obj"/>
+    <mesh file="CU_In_collision_65.obj"/>
+    <mesh file="CU_In_collision_66.obj"/>
+    <mesh file="CU_In_collision_67.obj"/>
+    <mesh file="CU_In_collision_68.obj"/>
+    <mesh file="CU_In_collision_69.obj"/>
+    <mesh file="CU_In_collision_70.obj"/>
+    <mesh file="CU_In_collision_71.obj"/>
+    <mesh file="CU_In_collision_72.obj"/>
+    <mesh file="CU_In_collision_73.obj"/>
+    <mesh file="CU_In_collision_74.obj"/>
+    <mesh file="CU_In_collision_75.obj"/>
+    <mesh file="CU_In_collision_76.obj"/>
+    <mesh file="CU_In_collision_77.obj"/>
+    <mesh file="CU_In_collision_78.obj"/>
+    <mesh file="CU_In_collision_79.obj"/>
+    <mesh file="CU_In_collision_80.obj"/>
+    <mesh file="CU_In_collision_81.obj"/>
+    <mesh file="CU_In_collision_82.obj"/>
+    <mesh file="CU_In_collision_83.obj"/>
+    <mesh file="CU_In_collision_84.obj"/>
+    <mesh file="CU_In_collision_85.obj"/>
+    <mesh file="CU_In_collision_86.obj"/>
+    <mesh file="CU_In_collision_87.obj"/>
+    <mesh file="CU_In_collision_88.obj"/>
+    <mesh file="CU_In_collision_89.obj"/>
+    <mesh file="CU_In_collision_90.obj"/>
+    <mesh file="CU_In_collision_91.obj"/>
+    <mesh file="CU_In_collision_92.obj"/>
+    <mesh file="CU_In_collision_93.obj"/>
+    <mesh file="CU_In_collision_94.obj"/>
+    <mesh file="CU_In_collision_95.obj"/>
+    <mesh file="CU_In_collision_96.obj"/>
+    <mesh file="CU_In_collision_97.obj"/>
+    <mesh file="CU_In_collision_98.obj"/>
+    <mesh file="CU_In_collision_99.obj"/>
+    <mesh file="CU_In_collision_100.obj"/>
+    <mesh file="CU_In_collision_101.obj"/>
+    <mesh file="CU_In_collision_102.obj"/>
+    <mesh file="CU_In_collision_103.obj"/>
+    <mesh file="CU_In_collision_104.obj"/>
+    <mesh file="CU_In_collision_105.obj"/>
+    <mesh file="CU_In_collision_106.obj"/>
+    <mesh file="CU_In_collision_107.obj"/>
+    <mesh file="CU_In_collision_108.obj"/>
+    <mesh file="CU_In_collision_109.obj"/>
+    <mesh file="CU_In_collision_110.obj"/>
+    <mesh file="CU_In_collision_111.obj"/>
+    <mesh file="CU_In_collision_112.obj"/>
+    <mesh file="CU_In_collision_113.obj"/>
+    <mesh file="CU_In_collision_114.obj"/>
+    <mesh file="CU_In_collision_115.obj"/>
+    <mesh file="CU_In_collision_116.obj"/>
+    <mesh file="CU_In_collision_117.obj"/>
+    <mesh file="CU_In_collision_118.obj"/>
+    <mesh file="CU_In_collision_119.obj"/>
+    <mesh file="CU_In_collision_120.obj"/>
+    <mesh file="CU_In_collision_121.obj"/>
+    <mesh file="CU_In_collision_122.obj"/>
+    <mesh file="CU_In_collision_123.obj"/>
+    <mesh file="CU_In_collision_124.obj"/>
+    <mesh file="CU_In_collision_125.obj"/>
+    <mesh file="CU_In_collision_126.obj"/>
+    <mesh file="CU_In_collision_127.obj"/>
+    <mesh file="CU_In_collision_128.obj"/>
+    <mesh file="CU_In_collision_129.obj"/>
+    <mesh file="CU_In_collision_130.obj"/>
+    <mesh file="CU_In_collision_131.obj"/>
+    <mesh file="CU_In_collision_132.obj"/>
+    <mesh file="CU_In_collision_133.obj"/>
+    <mesh file="CU_In_collision_134.obj"/>
+    <mesh file="CU_In_collision_135.obj"/>
+    <mesh file="CU_In_collision_136.obj"/>
+    <mesh file="CU_In_collision_137.obj"/>
+    <mesh file="CU_In_collision_138.obj"/>
+    <mesh file="CU_In_collision_139.obj"/>
+    <mesh file="CU_In_collision_140.obj"/>
+    <mesh file="CU_In_collision_141.obj"/>
+    <mesh file="CU_In_collision_142.obj"/>
+    <mesh file="CU_In_collision_143.obj"/>
+    <mesh file="CU_In_collision_144.obj"/>
+    <mesh file="CU_In_collision_145.obj"/>
+    <mesh file="CU_In_collision_146.obj"/>
+    <mesh file="CU_In_collision_147.obj"/>
+    <mesh file="CU_In_collision_148.obj"/>
+  </asset>
+  <worldbody>
+    <body name="CU_In">
+      <geom mesh="CU_In" class="visual"/>
+      <geom mesh="CU_In_collision_0" rgba="0.06769219372475932 0.3587025769755017 0.07841306456762209 1" class="collision"/>
+      <geom mesh="CU_In_collision_1" rgba="0.5859294182754781 0.6468114156738206 0.7508697017203737 1" class="collision"/>
+      <geom mesh="CU_In_collision_2" rgba="0.6187661881140777 0.7197017992331114 0.8649927024359824 1" class="collision"/>
+      <geom mesh="CU_In_collision_3" rgba="0.6754449063159513 0.17581257349424861 0.17219538957076563 1" class="collision"/>
+      <geom mesh="CU_In_collision_4" rgba="0.4769865608582342 0.3022269527548507 0.024830623344279212 1" class="collision"/>
+      <geom mesh="CU_In_collision_5" rgba="0.5327144058215929 0.029136485753312402 0.15516071849804147 1" class="collision"/>
+      <geom mesh="CU_In_collision_6" rgba="0.5532448326296255 0.8162631176326821 0.019732516047040294 1" class="collision"/>
+      <geom mesh="CU_In_collision_7" rgba="0.07899588484874687 0.5065957183423632 0.23080241498332799 1" class="collision"/>
+      <geom mesh="CU_In_collision_8" rgba="0.14487277558592704 0.39320657537706416 0.5274672971637582 1" class="collision"/>
+      <geom mesh="CU_In_collision_9" rgba="0.8343023220805639 0.33456373664653805 0.7069042295471057 1" class="collision"/>
+      <geom mesh="CU_In_collision_10" rgba="0.787382822527778 0.8044997046699359 0.36840892425859584 1" class="collision"/>
+      <geom mesh="CU_In_collision_11" rgba="0.6522491360892796 0.17708176899962613 0.6950784287957603 1" class="collision"/>
+      <geom mesh="CU_In_collision_12" rgba="0.32243483885659585 0.9352260619848997 0.6764530355276653 1" class="collision"/>
+      <geom mesh="CU_In_collision_13" rgba="0.7744707955826406 0.8577435815795995 0.03263468378536771 1" class="collision"/>
+      <geom mesh="CU_In_collision_14" rgba="0.830449567504473 0.664278781703298 0.002106028194543197 1" class="collision"/>
+      <geom mesh="CU_In_collision_15" rgba="0.0904500080282793 0.2889999131372353 0.8796491170271583 1" class="collision"/>
+      <geom mesh="CU_In_collision_16" rgba="0.2777697355175147 0.8275847295596749 0.7069366174850361 1" class="collision"/>
+      <geom mesh="CU_In_collision_17" rgba="0.31435046647189335 0.2991681360964571 0.8560044413534706 1" class="collision"/>
+      <geom mesh="CU_In_collision_18" rgba="0.8749653172941293 0.4619847301256821 0.03750559575229262 1" class="collision"/>
+      <geom mesh="CU_In_collision_19" rgba="0.44758149376411527 0.6009189989059764 0.1309380085205638 1" class="collision"/>
+      <geom mesh="CU_In_collision_20" rgba="0.16992013824802754 0.35313384326478436 0.7214994814180508 1" class="collision"/>
+      <geom mesh="CU_In_collision_21" rgba="0.6147329478447591 0.2759010673608181 0.7799570297453068 1" class="collision"/>
+      <geom mesh="CU_In_collision_22" rgba="0.2102990733651252 0.9190411723881615 0.5600175291919719 1" class="collision"/>
+      <geom mesh="CU_In_collision_23" rgba="0.7362292617340557 0.7924988167066271 0.2594730108505007 1" class="collision"/>
+      <geom mesh="CU_In_collision_24" rgba="0.7762986268187556 0.2612139022604111 0.006218136928121454 1" class="collision"/>
+      <geom mesh="CU_In_collision_25" rgba="0.5937834096566745 0.08489070714889058 0.5428890837200581 1" class="collision"/>
+      <geom mesh="CU_In_collision_26" rgba="0.7216084449471573 0.5113387675941016 0.9245924692084538 1" class="collision"/>
+      <geom mesh="CU_In_collision_27" rgba="0.7329638582071566 0.3058197768221823 0.9064138576147636 1" class="collision"/>
+      <geom mesh="CU_In_collision_28" rgba="0.004497349680832818 0.9163004542129013 0.7702482285461181 1" class="collision"/>
+      <geom mesh="CU_In_collision_29" rgba="0.7868608574469023 0.9982377212619258 0.6499133657144802 1" class="collision"/>
+      <geom mesh="CU_In_collision_30" rgba="0.6349397603995569 0.3010847887121383 0.9544023096150033 1" class="collision"/>
+      <geom mesh="CU_In_collision_31" rgba="0.06938062581611482 0.36151620949127605 0.06587337376086266 1" class="collision"/>
+      <geom mesh="CU_In_collision_32" rgba="0.42854017823049007 0.18395011926141658 0.4165344827634587 1" class="collision"/>
+      <geom mesh="CU_In_collision_33" rgba="0.9349948640134931 0.10139727089958794 0.3609501520293118 1" class="collision"/>
+      <geom mesh="CU_In_collision_34" rgba="0.6826537270021145 0.8315557573788307 0.6202329922195049 1" class="collision"/>
+      <geom mesh="CU_In_collision_35" rgba="0.17740872791586226 0.45116693499149063 0.743773403929334 1" class="collision"/>
+      <geom mesh="CU_In_collision_36" rgba="0.3787998240393111 0.2787186731162994 0.6202944237092258 1" class="collision"/>
+      <geom mesh="CU_In_collision_37" rgba="0.8682519319964088 0.7348744486030115 0.657883897909689 1" class="collision"/>
+      <geom mesh="CU_In_collision_38" rgba="0.2816711782233413 0.0733244222475018 0.6878770485523348 1" class="collision"/>
+      <geom mesh="CU_In_collision_39" rgba="0.6540177635372451 0.12076784116928707 0.7408750456746545 1" class="collision"/>
+      <geom mesh="CU_In_collision_40" rgba="0.774255580098136 0.9418733883831769 0.7430106344079946 1" class="collision"/>
+      <geom mesh="CU_In_collision_41" rgba="0.30462260154247367 0.5963018252423558 0.9162465316129182 1" class="collision"/>
+      <geom mesh="CU_In_collision_42" rgba="0.2810699921446417 0.16840933412507486 0.1928613085485873 1" class="collision"/>
+      <geom mesh="CU_In_collision_43" rgba="0.1058313574791867 0.8041376165072965 0.787780024503094 1" class="collision"/>
+      <geom mesh="CU_In_collision_44" rgba="0.706951846980445 0.3140997035265155 0.8007940671226771 1" class="collision"/>
+      <geom mesh="CU_In_collision_45" rgba="0.14526134773264077 0.9089485025097597 0.08799178902219507 1" class="collision"/>
+      <geom mesh="CU_In_collision_46" rgba="0.5531875955305745 0.007197803742268305 0.9467635238117631 1" class="collision"/>
+      <geom mesh="CU_In_collision_47" rgba="0.4289930033112159 0.9967485139573381 0.6070728160875273 1" class="collision"/>
+      <geom mesh="CU_In_collision_48" rgba="0.47066952348274016 0.7509437113027114 0.9476152705622966 1" class="collision"/>
+      <geom mesh="CU_In_collision_49" rgba="0.8262459513563433 0.20435944553442797 0.4887243881734813 1" class="collision"/>
+      <geom mesh="CU_In_collision_50" rgba="0.08884208272615357 0.7560403221675883 0.878699824813285 1" class="collision"/>
+      <geom mesh="CU_In_collision_51" rgba="0.2686837597751046 0.2908118718340994 0.3511709603827714 1" class="collision"/>
+      <geom mesh="CU_In_collision_52" rgba="0.24371119266261176 0.8470770143025322 0.01993436300005369 1" class="collision"/>
+      <geom mesh="CU_In_collision_53" rgba="0.8664638740122121 0.2962612726015815 0.30397915511700746 1" class="collision"/>
+      <geom mesh="CU_In_collision_54" rgba="0.6274280638991482 0.07899622087025293 0.1613147371063398 1" class="collision"/>
+      <geom mesh="CU_In_collision_55" rgba="0.43713474450043077 0.2843105387888133 0.048170584527501004 1" class="collision"/>
+      <geom mesh="CU_In_collision_56" rgba="0.06992782763494887 0.7518395567822829 0.14861464084727227 1" class="collision"/>
+      <geom mesh="CU_In_collision_57" rgba="0.2509354405951031 0.48094822982356833 0.6342011225357587 1" class="collision"/>
+      <geom mesh="CU_In_collision_58" rgba="0.12337514677036332 0.8946236746086346 0.1583218597341255 1" class="collision"/>
+      <geom mesh="CU_In_collision_59" rgba="0.7978285386480036 0.2633634577700862 0.9618453217548643 1" class="collision"/>
+      <geom mesh="CU_In_collision_60" rgba="0.9571500681010693 0.22882662826117528 0.5484789309897395 1" class="collision"/>
+      <geom mesh="CU_In_collision_61" rgba="0.7091140813047047 0.6728912265898265 0.8346742714206191 1" class="collision"/>
+      <geom mesh="CU_In_collision_62" rgba="0.8204306646455249 0.12263281938830284 0.3791257637573431 1" class="collision"/>
+      <geom mesh="CU_In_collision_63" rgba="0.0009414735396119367 0.3996173183546541 0.16736729088191238 1" class="collision"/>
+      <geom mesh="CU_In_collision_64" rgba="0.5969995759257566 0.6522601636375388 0.6439367194917812 1" class="collision"/>
+      <geom mesh="CU_In_collision_65" rgba="0.9651099299390057 0.7967536891600826 0.2814063848758487 1" class="collision"/>
+      <geom mesh="CU_In_collision_66" rgba="0.7184944538676303 0.45200187206096265 0.9280842604010993 1" class="collision"/>
+      <geom mesh="CU_In_collision_67" rgba="0.19480573742169793 0.32682904613612773 0.138896004420348 1" class="collision"/>
+      <geom mesh="CU_In_collision_68" rgba="0.3040689517628594 0.832081994231289 0.8666935251408552 1" class="collision"/>
+      <geom mesh="CU_In_collision_69" rgba="0.8226905846299161 0.7988657003400799 0.7906622107130037 1" class="collision"/>
+      <geom mesh="CU_In_collision_70" rgba="0.7696433730689157 0.5472798526961222 0.5284667723105586 1" class="collision"/>
+      <geom mesh="CU_In_collision_71" rgba="0.7937275987935104 0.2534157388183429 0.43617309592514286 1" class="collision"/>
+      <geom mesh="CU_In_collision_72" rgba="0.7603857271726331 0.7328773290500514 0.7686427581112495 1" class="collision"/>
+      <geom mesh="CU_In_collision_73" rgba="0.6952094978744742 0.845630866447041 0.2910859980915076 1" class="collision"/>
+      <geom mesh="CU_In_collision_74" rgba="0.8552055993413568 0.8461684481546013 0.05486033244931754 1" class="collision"/>
+      <geom mesh="CU_In_collision_75" rgba="0.6763433374020699 0.9241086398493031 0.11987465676320042 1" class="collision"/>
+      <geom mesh="CU_In_collision_76" rgba="0.6401813387827082 0.6959483109544499 0.5364155585855601 1" class="collision"/>
+      <geom mesh="CU_In_collision_77" rgba="0.5301694643576945 0.4902037757111124 0.1789725344423284 1" class="collision"/>
+      <geom mesh="CU_In_collision_78" rgba="0.6403806119721419 0.13960957559882892 0.9132808709042087 1" class="collision"/>
+      <geom mesh="CU_In_collision_79" rgba="0.986660287706188 0.9634316199540199 0.9816601256086998 1" class="collision"/>
+      <geom mesh="CU_In_collision_80" rgba="0.012140633954843882 0.5470422133258975 0.45089322264300224 1" class="collision"/>
+      <geom mesh="CU_In_collision_81" rgba="0.44137722016366354 0.6997264175371375 0.35548351710068615 1" class="collision"/>
+      <geom mesh="CU_In_collision_82" rgba="0.5629266584386563 0.08079705572433127 0.27625941550261757 1" class="collision"/>
+      <geom mesh="CU_In_collision_83" rgba="0.35082880000783334 0.11643297210705295 0.7163183625956628 1" class="collision"/>
+      <geom mesh="CU_In_collision_84" rgba="0.9806954706582491 0.5233085900648192 0.7936170030962325 1" class="collision"/>
+      <geom mesh="CU_In_collision_85" rgba="0.335376715845328 0.32101724579009605 0.626840535788383 1" class="collision"/>
+      <geom mesh="CU_In_collision_86" rgba="0.875593879228489 0.5752205016731001 0.385535626748989 1" class="collision"/>
+      <geom mesh="CU_In_collision_87" rgba="0.9192182077285281 0.8759332865269377 0.9437557946125672 1" class="collision"/>
+      <geom mesh="CU_In_collision_88" rgba="0.6615883090394798 0.27883018279835814 0.7454479630657316 1" class="collision"/>
+      <geom mesh="CU_In_collision_89" rgba="0.60426696254549 0.07755915566197391 0.042022373778230815 1" class="collision"/>
+      <geom mesh="CU_In_collision_90" rgba="0.7295379077719539 0.9170867548851527 0.4628555245601046 1" class="collision"/>
+      <geom mesh="CU_In_collision_91" rgba="0.21459327384708604 0.8134701183421396 0.6827193710588771 1" class="collision"/>
+      <geom mesh="CU_In_collision_92" rgba="0.5507695895384067 0.586058953267064 0.026434498646039972 1" class="collision"/>
+      <geom mesh="CU_In_collision_93" rgba="0.02006479073677714 0.8642561056948437 0.5691574638619036 1" class="collision"/>
+      <geom mesh="CU_In_collision_94" rgba="0.8626215362191675 0.48502428707023515 0.2849011081227445 1" class="collision"/>
+      <geom mesh="CU_In_collision_95" rgba="0.05008804143075507 0.8934475998625612 0.49660465328814973 1" class="collision"/>
+      <geom mesh="CU_In_collision_96" rgba="0.11983759082512935 0.33963234405325116 0.47747377399974633 1" class="collision"/>
+      <geom mesh="CU_In_collision_97" rgba="0.8825884510957466 0.8823914835148419 0.8175281300221628 1" class="collision"/>
+      <geom mesh="CU_In_collision_98" rgba="0.6306870911751418 0.6930237072474014 0.6596763762274811 1" class="collision"/>
+      <geom mesh="CU_In_collision_99" rgba="0.23794690095569637 0.8012953696905304 0.3882386977706237 1" class="collision"/>
+      <geom mesh="CU_In_collision_100" rgba="0.13581210078419714 0.5333671657076505 0.9659199393690123 1" class="collision"/>
+      <geom mesh="CU_In_collision_101" rgba="0.6270620241978345 0.2813101691140395 0.3041592764823786 1" class="collision"/>
+      <geom mesh="CU_In_collision_102" rgba="0.6673771279142913 0.5121022523327797 0.26698695973266384 1" class="collision"/>
+      <geom mesh="CU_In_collision_103" rgba="0.595870385128881 0.7266438935668924 0.6345237966932706 1" class="collision"/>
+      <geom mesh="CU_In_collision_104" rgba="0.49155997746510827 0.41757122261467305 0.8399193222137277 1" class="collision"/>
+      <geom mesh="CU_In_collision_105" rgba="0.443769822677727 0.8060327176421279 0.9878377073304332 1" class="collision"/>
+      <geom mesh="CU_In_collision_106" rgba="0.8988390057767897 0.42660546022469525 0.4788287205250019 1" class="collision"/>
+      <geom mesh="CU_In_collision_107" rgba="0.09763676864966597 0.8747339679129748 0.4617829057304579 1" class="collision"/>
+      <geom mesh="CU_In_collision_108" rgba="0.1544316317301062 0.8537591202464575 0.9599985267357831 1" class="collision"/>
+      <geom mesh="CU_In_collision_109" rgba="0.21671886132680895 0.5813463583071948 0.8748513220252384 1" class="collision"/>
+      <geom mesh="CU_In_collision_110" rgba="0.6010579268959972 0.5044926084282348 0.6801769229616157 1" class="collision"/>
+      <geom mesh="CU_In_collision_111" rgba="0.09855440778700664 0.6221731165491218 0.5955602488553549 1" class="collision"/>
+      <geom mesh="CU_In_collision_112" rgba="0.04732188538490811 0.3262373477723479 0.7016727663462768 1" class="collision"/>
+      <geom mesh="CU_In_collision_113" rgba="0.7273576908673929 0.7462689974591156 0.7578769338767121 1" class="collision"/>
+      <geom mesh="CU_In_collision_114" rgba="0.856101626490564 0.2444593104758146 0.18666532284706838 1" class="collision"/>
+      <geom mesh="CU_In_collision_115" rgba="0.381696520329841 0.3458066398956844 0.954005582407541 1" class="collision"/>
+      <geom mesh="CU_In_collision_116" rgba="0.47346358852278847 0.7487268636875466 0.31470841742716826 1" class="collision"/>
+      <geom mesh="CU_In_collision_117" rgba="0.04217086462594355 0.11428292643675975 0.05341890760332513 1" class="collision"/>
+      <geom mesh="CU_In_collision_118" rgba="0.7372582992180569 0.3578680519983415 0.33844861107185775 1" class="collision"/>
+      <geom mesh="CU_In_collision_119" rgba="0.5760917707773564 0.7442348374886731 0.6023729718566063 1" class="collision"/>
+      <geom mesh="CU_In_collision_120" rgba="0.908298732712735 0.7322133295283098 0.5423242169524406 1" class="collision"/>
+      <geom mesh="CU_In_collision_121" rgba="0.21746012763500844 0.9040597294734554 0.21085256534543273 1" class="collision"/>
+      <geom mesh="CU_In_collision_122" rgba="0.34757951161692346 0.5398984256639786 0.4512684095026127 1" class="collision"/>
+      <geom mesh="CU_In_collision_123" rgba="0.9361367125389395 0.10291706115462051 0.2983575889719593 1" class="collision"/>
+      <geom mesh="CU_In_collision_124" rgba="0.30557105118360983 0.47087228549453686 0.4751477406647924 1" class="collision"/>
+      <geom mesh="CU_In_collision_125" rgba="0.362577131700224 0.8281740378327797 0.5956383655872595 1" class="collision"/>
+      <geom mesh="CU_In_collision_126" rgba="0.10671821374562873 0.4691189422305734 0.8507357265233155 1" class="collision"/>
+      <geom mesh="CU_In_collision_127" rgba="0.7370100873943081 0.20470683768094466 0.7225019136151438 1" class="collision"/>
+      <geom mesh="CU_In_collision_128" rgba="0.09705498197450979 0.13065745947314344 0.17872599374156128 1" class="collision"/>
+      <geom mesh="CU_In_collision_129" rgba="0.6080107326216646 0.5989847022995803 0.7316046237404428 1" class="collision"/>
+      <geom mesh="CU_In_collision_130" rgba="0.1760918369613229 0.9124618272378142 0.7993633677261903 1" class="collision"/>
+      <geom mesh="CU_In_collision_131" rgba="0.5257891423806017 0.15286098594726605 0.8771068042466106 1" class="collision"/>
+      <geom mesh="CU_In_collision_132" rgba="0.30846440384689244 0.14174820342252736 0.8583980717226433 1" class="collision"/>
+      <geom mesh="CU_In_collision_133" rgba="0.24219917939678515 0.1848405482786264 0.8094832188640281 1" class="collision"/>
+      <geom mesh="CU_In_collision_134" rgba="0.15154781445512033 0.49769708708043736 0.9519461756144093 1" class="collision"/>
+      <geom mesh="CU_In_collision_135" rgba="0.07117316272621388 0.5008308530767975 0.9541329476082917 1" class="collision"/>
+      <geom mesh="CU_In_collision_136" rgba="0.8156034729177918 0.39863310887953873 0.6005380071783937 1" class="collision"/>
+      <geom mesh="CU_In_collision_137" rgba="0.7174718610321685 0.9328905335564046 0.29737255622074343 1" class="collision"/>
+      <geom mesh="CU_In_collision_138" rgba="0.2891467649236349 0.8029641121353421 0.5698795156685157 1" class="collision"/>
+      <geom mesh="CU_In_collision_139" rgba="0.021230599498892166 0.8654027525384037 0.4642808900800284 1" class="collision"/>
+      <geom mesh="CU_In_collision_140" rgba="0.3013148186394038 0.5130383435120744 0.19593413686909622 1" class="collision"/>
+      <geom mesh="CU_In_collision_141" rgba="0.6372348633871001 0.6451997040574718 0.38506309962897867 1" class="collision"/>
+      <geom mesh="CU_In_collision_142" rgba="0.8856093271399513 0.19654362046548512 0.4035394237337072 1" class="collision"/>
+      <geom mesh="CU_In_collision_143" rgba="0.49394992236179935 0.17873216378673373 0.08054863548962432 1" class="collision"/>
+      <geom mesh="CU_In_collision_144" rgba="0.10433899439156025 0.9336947818572607 0.0631914273884302 1" class="collision"/>
+      <geom mesh="CU_In_collision_145" rgba="0.8907575698260608 0.36090416033205164 0.7016158225278791 1" class="collision"/>
+      <geom mesh="CU_In_collision_146" rgba="0.9232095534741527 0.6733754511595259 0.04385207044109651 1" class="collision"/>
+      <geom mesh="CU_In_collision_147" rgba="0.9748604675296234 0.3209104997860369 0.5923744278388421 1" class="collision"/>
+      <geom mesh="CU_In_collision_148" rgba="0.9511735551601357 0.7755274929764194 0.31352568651620916 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

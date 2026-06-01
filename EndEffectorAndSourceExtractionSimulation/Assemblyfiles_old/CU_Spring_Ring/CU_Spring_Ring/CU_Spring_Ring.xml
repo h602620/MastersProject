@@ -1,0 +1,87 @@
+<mujoco model="CU_Spring_Ring">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="Opaque(221,124,15)" specular="0.5" shininess="0.5" rgba="0.866667 0.486275 0.058824 1.0"/>
+    <mesh file="CU_Spring_Ring.obj"/>
+    <mesh file="CU_Spring_Ring_collision_0.obj"/>
+    <mesh file="CU_Spring_Ring_collision_1.obj"/>
+    <mesh file="CU_Spring_Ring_collision_2.obj"/>
+    <mesh file="CU_Spring_Ring_collision_3.obj"/>
+    <mesh file="CU_Spring_Ring_collision_4.obj"/>
+    <mesh file="CU_Spring_Ring_collision_5.obj"/>
+    <mesh file="CU_Spring_Ring_collision_6.obj"/>
+    <mesh file="CU_Spring_Ring_collision_7.obj"/>
+    <mesh file="CU_Spring_Ring_collision_8.obj"/>
+    <mesh file="CU_Spring_Ring_collision_9.obj"/>
+    <mesh file="CU_Spring_Ring_collision_10.obj"/>
+    <mesh file="CU_Spring_Ring_collision_11.obj"/>
+    <mesh file="CU_Spring_Ring_collision_12.obj"/>
+    <mesh file="CU_Spring_Ring_collision_13.obj"/>
+    <mesh file="CU_Spring_Ring_collision_14.obj"/>
+    <mesh file="CU_Spring_Ring_collision_15.obj"/>
+    <mesh file="CU_Spring_Ring_collision_16.obj"/>
+    <mesh file="CU_Spring_Ring_collision_17.obj"/>
+    <mesh file="CU_Spring_Ring_collision_18.obj"/>
+    <mesh file="CU_Spring_Ring_collision_19.obj"/>
+    <mesh file="CU_Spring_Ring_collision_20.obj"/>
+    <mesh file="CU_Spring_Ring_collision_21.obj"/>
+    <mesh file="CU_Spring_Ring_collision_22.obj"/>
+    <mesh file="CU_Spring_Ring_collision_23.obj"/>
+    <mesh file="CU_Spring_Ring_collision_24.obj"/>
+    <mesh file="CU_Spring_Ring_collision_25.obj"/>
+    <mesh file="CU_Spring_Ring_collision_26.obj"/>
+    <mesh file="CU_Spring_Ring_collision_27.obj"/>
+    <mesh file="CU_Spring_Ring_collision_28.obj"/>
+    <mesh file="CU_Spring_Ring_collision_29.obj"/>
+    <mesh file="CU_Spring_Ring_collision_30.obj"/>
+    <mesh file="CU_Spring_Ring_collision_31.obj"/>
+    <mesh file="CU_Spring_Ring_collision_32.obj"/>
+    <mesh file="CU_Spring_Ring_collision_33.obj"/>
+  </asset>
+  <worldbody>
+    <body name="CU_Spring_Ring">
+      <geom material="Opaque(221,124,15)" mesh="CU_Spring_Ring" class="visual"/>
+      <geom mesh="CU_Spring_Ring_collision_0" rgba="0.7969176236727535 0.08518888126124158 0.9530493560083666 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_1" rgba="0.835602919879796 0.012380228741194044 0.6391505294721828 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_2" rgba="0.05965394885512165 0.9130810976720828 0.7351658605651483 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_3" rgba="0.5542073598590356 0.9164628166468801 0.21895971502200984 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_4" rgba="0.25149553867871 0.41896345209153807 0.21260570585403737 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_5" rgba="0.9160666454912532 0.22704617859702558 0.023566145398735583 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_6" rgba="0.6418638839354391 0.4884167593624462 0.1104409544137972 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_7" rgba="0.40839244265697716 0.47690494718673526 0.3720078922852693 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_8" rgba="0.26069488855912804 0.739673062794533 0.03540808846435883 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_9" rgba="0.4862536205987045 0.5325573631888324 0.8973902528461309 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_10" rgba="0.7192901997162953 0.5831824418823205 0.4445323097199074 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_11" rgba="0.8419913903059717 0.05344672237128123 0.08191458124734075 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_12" rgba="0.6460772920237495 0.2897556944512172 0.4093390099198675 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_13" rgba="0.95837694398195 0.47638825421395903 0.6628507622332596 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_14" rgba="0.05799932236876004 0.22674976903541244 0.023581670645909658 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_15" rgba="0.17418895866907103 0.7322497680973791 0.9440705028215696 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_16" rgba="0.48822961369770657 0.9424744247166712 0.23284915679960472 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_17" rgba="0.8961569162496594 0.9686639145213388 0.4099036584808109 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_18" rgba="0.40553116964395775 0.9347185089145313 0.4202291675616876 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_19" rgba="0.8298359497304183 0.5279654460259409 0.9253312199533658 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_20" rgba="0.5037275442529918 0.6127177019326275 0.263328441624195 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_21" rgba="0.38477306638142084 0.5834318016301463 0.6391649129849577 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_22" rgba="0.42379712923961954 0.015320092215824088 0.26807810301976553 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_23" rgba="0.059954605367371516 0.7873637102270249 0.2932075490241849 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_24" rgba="0.6310835210788924 0.28277314509298757 0.9639071662086943 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_25" rgba="0.3052550628578068 0.10533724978842385 0.6179838725249154 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_26" rgba="0.9225273737735917 0.7572465140234111 0.8546646182847458 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_27" rgba="0.9018156205550497 0.4116521013768094 0.9136167206344011 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_28" rgba="0.8264314985302448 0.9788288059439036 0.18604707538591359 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_29" rgba="0.7545438856417408 0.585262921352171 0.16106690315627603 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_30" rgba="0.02619885242828568 0.16507700660944313 0.25043398527634586 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_31" rgba="0.056345215813768834 0.7864315022723861 0.9000678222246076 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_32" rgba="0.6381267992320989 0.17825766262726117 0.15675742060537345 1" class="collision"/>
+      <geom mesh="CU_Spring_Ring_collision_33" rgba="0.6816899378414167 0.5048083959218038 0.14258048157008496 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

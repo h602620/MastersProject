@@ -1,0 +1,53 @@
+<body name="timArmLink3">
+  <geom mesh="timArmLink3_0" material="130,130,130" class="visual" />
+  <geom mesh="timArmLink3_1" material="128,128,128" class="visual" />
+  <geom mesh="timArmLink3_2" material="0,192,0" class="visual" />
+  <geom mesh="timArmLink3_3" material="30,30,30" class="visual" />
+  <geom mesh="timArmLink3_4" material="64,64,64" class="visual" />
+  <geom mesh="timArmLink3_5" material="191,191,191" class="visual" />
+  <geom mesh="timArmLink3_6" material="198,198,198" class="visual" />
+  <geom mesh="timArmLink3_7" material="102,102,102" class="visual" />
+  <geom mesh="timArmLink3_collision_0" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_1" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_2" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_3" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_4" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_5" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_6" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_7" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_8" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_9" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_10" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_11" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_12" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_13" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_14" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_15" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_16" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_17" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_18" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_19" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_20" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_21" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_22" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_23" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_24" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_25" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_26" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_27" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_28" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_29" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_30" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_31" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_32" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_33" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_34" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_35" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_36" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_37" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_38" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_39" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_40" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_41" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+  <geom mesh="timArmLink3_collision_42" rgba="0.25705557999821393 0.07814717916612202 0.6222013676249076 1" class="collision" />
+</body>

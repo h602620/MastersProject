@@ -1,0 +1,115 @@
+<mujoco model="timArm9DoF">
+  <default>
+    <joint limited="true" damping="0.01" armature="0.01" frictionloss="0.01" />
+    <geom condim="4" contype="1" conaffinity="15" friction="0.9 0.2 0.2" solref="0.001 2" />
+    <motor ctrllimited="true" />
+    <equality solref="0.001 2" />
+    <default class="visualgeom">
+      <geom material="visualgeom" condim="1" contype="0" conaffinity="0" />
+    </default>
+  </default>
+
+  <compiler angle="radian" meshdir="meshes" eulerseq="zyx" autolimits="true" />
+
+  <asset>
+    <texture name="texplane" type="2d" builtin="checker" rgb1=".0 .0 .0" rgb2=".8 .8 .8" width="100" height="100" />
+    <material name="matplane" reflectance="0." texture="texplane" texrepeat="1 1" texuniform="true" />
+    <material name="default_material" rgba="0.7 0.7 0.7 1" />
+    <mesh name="timRoboticWagon.obj" file="timRoboticWagon.obj" />
+    <mesh name="timArmLink1.obj" file="timArmLink1.obj" />
+    <mesh name="timArmLink2.obj" file="timArmLink2.obj" />
+    <mesh name="timArmLink3.obj" file="timArmLink3.obj" />
+    <mesh name="kinovaGen2BaseLink.obj" file="kinovaGen2BaseLink.obj" />
+    <mesh name="kinovaGen2Link1.obj" file="kinovaGen2Link1.obj" />
+    <mesh name="kinovaGen2Link2.obj" file="kinovaGen2Link2.obj" />
+    <mesh name="kinovaGen2Link3.obj" file="kinovaGen2Link3.obj" />
+    <mesh name="kinovaGen2Link4.obj" file="kinovaGen2Link4.obj" />
+    <mesh name="kinovaGen2Link5.obj" file="kinovaGen2Link5.obj" />
+    <mesh name="kinovaGen2Link6.obj" file="kinovaGen2Link6.obj" />
+  </asset>
+
+  <worldbody>
+    <light directional="true" diffuse="0.4 0.4 0.4" specular="0.1 0.1 0.1" pos="0 0 5.0" dir="0 0 -1" castshadow="false" />
+    <light directional="true" diffuse="0.6 0.6 0.6" specular="0.2 0.2 0.2" pos="0 0 4" dir="0 0 -1" />
+    <geom name="ground" type="plane" pos="0 0 0" size="10 10 0.001" quat="1 0 0 0" material="matplane" condim="3" conaffinity="15" />
+    <body name="root" pos="0 0 0.14670275601535118" quat="1 0 0 0">
+      <freejoint name="root" />
+      <site name="root_site" pos="0 0 0" quat="1 0 0 0" />
+      <body name="rootLink" pos="0 0 0" quat="1 0 0 0">
+        <body name="firsttimBaseLink" pos="0 0 0" quat="1.0 0.0 0.0 0.0">
+          <geom name="firsttimBaseLink_visual_0" pos="0 0 0" quat="1 0 0 0" material="default_material" type="mesh" mesh="timRoboticWagon.obj" />
+          <body name="firsttimLink1" pos="0 0 0" quat="2.3107961839248038e-07 0.707109018042759 0.7071045443231844 2.3107815640375483e-07">
+            <joint name="firsttimJoint1" type="hinge" axis="0 0 -1" />
+            <geom name="firsttimLink1_visual_0" pos="0 0 0" quat="1 0 0 0" material="default_material" type="mesh" mesh="timArmLink1.obj" />
+            <body name="firsttimLink2" pos="0.0745 0 0.109" quat="0.499997000001007 -0.49999983659251795 0.5000033267938362 -0.49999983659251795">
+              <joint name="firsttimJoint2" type="hinge" axis="0 0 1" />
+              <geom name="firsttimLink2_visual_0" pos="0 0 0" quat="1 0 0 0" material="default_material" type="mesh" mesh="timArmLink2.obj" />
+              <body name="firsttimLink3" pos="0.504213 -0.0267 0.022125 " quat="0.7071090180427968 0.0 0.7071045443232221 0.0">
+                <joint name="firsttimJoint3" type="slide" range="0 0.73" axis="0 0 1" />
+                <geom name="firsttimLink3_visual_0" pos="0 0 0" quat="1 0 0 0" material="default_material" type="mesh" mesh="timArmLink3.obj" />
+                <body name="firstflangeLink" pos="0.0965 0.0005 0.0" quat="1.0 0.0 0.0 0.0">
+                  <body name="secondkinovaGen2BaseLink" pos="0.0 0 0" quat="9.381886365338442e-07 0.7071090180421744 -0.7071045443225997 -9.381827008255434e-07">
+                    <inertial pos="0 0 0" quat="1.0 0.0 0.0 0.0" mass="1" diaginertia="1.0 1.0 1.0" />
+                    <geom name="secondkinovaGen2BaseLink_visual_0" pos="0 0 0" quat="1 0 0 0" material="default_material" type="mesh" mesh="kinovaGen2BaseLink.obj" />
+                    <body name="secondkinovaGen2Link1" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0">
+                      <joint name="secondkinovaGen2Joint1" type="hinge" axis="0 0 1" />
+                      <inertial pos="0 0 0" quat="1.0 0.0 0.0 0.0" mass="1" diaginertia="1.0 1.0 1.0" />
+                      <geom name="secondkinovaGen2Link1_visual_0" pos="0 0 0" quat="1 0 0 0" material="default_material" type="mesh" mesh="kinovaGen2Link1.obj" />
+                      <body name="secondkinovaGen2Link2" pos="0 0 -0.2755" quat="-3.673205103346574e-06 0.9999999999932537 0.0 -0.0">
+                        <joint name="secondkinovaGen2Joint2" type="hinge" axis="1 0 0" />
+                        <inertial pos="0 0 0" quat="1.0 0.0 0.0 0.0" mass="1" diaginertia="1.0 1.0 1.0" />
+                        <geom name="secondkinovaGen2Link2_visual_0" pos="0 0 0" quat="1 0 0 0" material="default_material" type="mesh" mesh="kinovaGen2Link2.obj" />
+                        <body name="secondkinovaGen2Link3" pos="0 0 -0.410" quat="-3.673205103346574e-06 -0.0 0.9999999999932537 -0.0">
+                          <joint name="secondkinovaGen2Joint3" type="hinge" axis="1 0 0" />
+                          <inertial pos="0 0 0" quat="1.0 0.0 0.0 0.0" mass="1" diaginertia="1.0 1.0 1.0" />
+                          <geom name="secondkinovaGen2Link3_visual_0" pos="0 0 0" quat="1 0 0 0" material="default_material" type="mesh" mesh="kinovaGen2Link3.obj" />
+                          <body name="secondkinovaGen2Link4" pos="-0.0115 0 -0.2073" quat="-3.673205103346574e-06 -0.0 0.0 0.9999999999932537">
+                            <joint name="secondkinovaGen2Joint4" type="hinge" axis="0 0 1" />
+                            <inertial pos="0 0 0" quat="1.0 0.0 0.0 0.0" mass="1" diaginertia="1.0 1.0 1.0" />
+                            <geom name="secondkinovaGen2Link4_visual_0" pos="0 0 0" quat="1 0 0 0" material="default_material" type="mesh" mesh="kinovaGen2Link4.obj" />
+                            <body name="secondkinovaGen2Link5" pos="0.0 0.0 -0.1038" quat="1.3492435731251315e-11 -0.9999999999865075 -3.6732051033217936e-06 -3.6732051033217936e-06">
+                              <joint name="secondkinovaGen2Joint5" type="hinge" axis="1 0 0" />
+                              <inertial pos="0 0 0" quat="1.0 0.0 0.0 0.0" mass="1" diaginertia="1.0 1.0 1.0" />
+                              <geom name="secondkinovaGen2Link5_visual_0" pos="0 0 0" quat="1 0 0 0" material="default_material" type="mesh" mesh="kinovaGen2Link5.obj" />
+                              <body name="secondkinovaGen2Link6" pos="0.0 0.0 -0.1038" quat="1.0 0.0 0.0 0.0">
+                                <joint name="secondkinovaGen2Joint6" type="hinge" axis="0 0 1" />
+                                <inertial pos="0 0 0" quat="1.0 0.0 0.0 0.0" mass="1" diaginertia="1.0 1.0 1.0" />
+                                <geom name="secondkinovaGen2Link6_visual_0" pos="0 0 0" quat="1 0 0 0" material="default_material" type="mesh" mesh="kinovaGen2Link6.obj" />
+                                <body name="secondflangeLink" pos="0 0 0" quat="1.0 0.0 0.0 0.0">
+                                  <body name="tcpLink" pos="0 0 0" quat="-3.673205103346574e-06 0.9999999999932537 0.0 -0.0" />
+                                </body>
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <position name="firsttimJoint1_ctrl" joint="firsttimJoint1" />
+    <position name="firsttimJoint2_ctrl" joint="firsttimJoint2" />
+    <position name="firsttimJoint3_ctrl" joint="firsttimJoint3" forcerange="-0.00000000 0.00000000" forcelimited="true" ctrlrange="0.0 0.73" ctrllimited="true" />
+    <position name="secondkinovaGen2Joint1_ctrl" joint="secondkinovaGen2Joint1" />
+    <position name="secondkinovaGen2Joint2_ctrl" joint="secondkinovaGen2Joint2" />
+    <position name="secondkinovaGen2Joint3_ctrl" joint="secondkinovaGen2Joint3" />
+    <position name="secondkinovaGen2Joint4_ctrl" joint="secondkinovaGen2Joint4" />
+    <position name="secondkinovaGen2Joint5_ctrl" joint="secondkinovaGen2Joint5" />
+    <position name="secondkinovaGen2Joint6_ctrl" joint="secondkinovaGen2Joint6" />
+  </actuator>
+
+  <sensor>
+    <framepos name="base_link_pos" objtype="site" objname="root_site" />
+    <framequat name="base_link_quat" objtype="site" objname="root_site" />
+    <framelinvel name="base_link_vel" objtype="site" objname="root_site" />
+    <frameangvel name="base_link_ang_vel" objtype="site" objname="root_site" />
+  </sensor>
+</mujoco>

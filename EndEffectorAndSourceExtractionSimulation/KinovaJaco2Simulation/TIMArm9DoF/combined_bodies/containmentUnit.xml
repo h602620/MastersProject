@@ -1,0 +1,28 @@
+
+<root>
+        <body pos="0 0 0.015" quat="-0.004363 0 0 0.999990"> 
+              <body name="CU_group" pos="1.499832 -0.014295 -0.101500" quat="1.000000 0.000000 0.000000 0.000000">
+            <body name="CU_In" pos="0.010986 -0.000802 -0.000000" quat="0.001805 0.707100 -0.001813 0.707109">
+              <inertial mass="0.163667" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" diaginertia="0.000027409 0.000028217 0.000037492"/>
+              <include file="output/Visuals/CU_In/CU_In_visual_geoms.xml"/>
+              <include file="output/CU_In/CU_In_collision_geoms.xml"/>
+            </body>
+            <body name="CU_Out" pos="0.054145 -0.000514 0.001374" quat="0.729593 0.002032 -0.683873 0.002916">
+              <inertial mass="17.197063" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" diaginertia="0.026212167 0.028115145 0.029216766"/>
+              <include file="output/Visuals/CU_Out/CU_Out_visual_geoms.xml"/>
+              <include file="output/CU_Out/CU_Out_collision_geoms.xml"/>
+            </body>
+            <body name="CU_Source_Holder" pos="0.013677 -0.000129 -0.000134" quat="0.710677 -0.703259 -0.016386 -0.009787">
+              <inertial mass="0.005179" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" diaginertia="0.000000204 0.000000295 0.000000312"/>
+              <include file="output/Visuals/CU_Source_Holder/CU_Source_Holder_visual_geoms.xml"/>
+              <include file="output/CU_Source_Holder/CU_Source_Holder_collision_geoms.xml"/>
+            </body>
+            <body name="CU_Spring_Ring" pos="0.005388 -0.000051 -0.000000" quat="-0.005571 0.707106 0.001168 0.707085">
+              <inertial mass="0.002140" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" diaginertia="0.000000087 0.000000087 0.000000166"/>
+              <joint name="CU_Spring_Ring_Y_Slide" type="slide" limited="true" pos="0.000000 0.000000 0.000000" axis="-0.006226 -0.999935 0.009530" stiffness="300.0" springref="0.001" damping="0.1" range="-0.0007 0.00056"/>
+              <include file="output/Visuals/CU_Spring_Ring/CU_Spring_Ring_visual_geoms.xml"/>
+              <include file="output/CU_Spring_Ring/CU_Spring_Ring_collision_geoms.xml"/>
+            </body> 
+          </body>
+        </body>
+</root>

@@ -1,0 +1,160 @@
+<?xml version="1.0" ?>
+<robot name="ur10e">
+  <!-- ****************************  PROPERTIES  **************************** -->
+  <!-- Empty -->
+  <!-- *************************** MUJOCO COMPILER ARGS *************************** -->
+  <mujoco>
+    <compiler balanceinertia="true" discardvisual="false" inertiafromgeom="auto" meshdir="" strippath="false"/>
+  </mujoco>
+  <link name="rootLink"/>
+  <!-- ********************************** UR10E  ******************************* -->
+  <!-- Mounting -->
+  <joint name="ur10eBaseJoint" type="fixed">
+    <parent link="rootLink"/>
+    <child link="ur10eBaseLink"/>
+    <axis xyz="0 0 0"/>
+    <origin rpy="0 0 0" xyz="0 0 0"/>
+  </joint>
+  <link name="ur10eBaseLink">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/ur10e/ur10eBaseLink.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- J1 -->
+  <joint name="ur10eJoint1" type="continuous">
+    <parent link="ur10eBaseLink"/>
+    <child link="ur10eLink1"/>
+    <axis xyz="0 0 1"/>
+    <origin rpy="0 0 0" xyz="0 0 0"/>
+  </joint>
+  <link name="ur10eLink1">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/ur10e/ur10eLink1.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- J2 -->
+  <joint name="ur10eJoint2" type="continuous">
+    <parent link="ur10eLink1"/>
+    <child link="ur10eLink2"/>
+    <axis xyz="1 0 0"/>
+    <origin rpy="1.570796 0 0" xyz="0.176 0 0.181"/>
+  </joint>
+  <link name="ur10eLink2">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/ur10e/ur10eLink2.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- J3 -->
+  <joint name="ur10eJoint3" type="continuous">
+    <parent link="ur10eLink2"/>
+    <child link="ur10eLink3"/>
+    <axis xyz="1 0 0"/>
+    <origin rpy="0 0 0" xyz="-0.137 0 0.613"/>
+  </joint>
+  <link name="ur10eLink3">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/ur10e/ur10eLink3.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- J4 -->
+  <joint name="ur10eJoint4" type="continuous">
+    <parent link="ur10eLink3"/>
+    <child link="ur10eLink4"/>
+    <axis xyz="1 0 0"/>
+    <origin rpy="1.570796 0 0" xyz="0.135 0 0.571"/>
+  </joint>
+  <link name="ur10eLink4">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/ur10e/ur10eLink4.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- J5 -->
+  <joint name="ur10eJoint5" type="continuous">
+    <parent link="ur10eLink4"/>
+    <child link="ur10eLink5"/>
+    <axis xyz="0 0 1"/>
+    <origin rpy="0 0 0" xyz="0 0 0.120"/>
+  </joint>
+  <link name="ur10eLink5">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/ur10e/ur10eLink5.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- J6 -->
+  <joint name="ur10eJoint6" type="continuous">
+    <parent link="ur10eLink5"/>
+    <child link="ur10eLink6"/>
+    <axis xyz="1 0 0"/>
+    <origin rpy="0 0 0" xyz="0.117 0 0"/>
+  </joint>
+  <link name="ur10eLink6">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/ur10e/ur10eLink6.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- Flange -->
+  <joint name="flangeJoint" type="fixed">
+    <parent link="ur10eLink6"/>
+    <child link="flangeLink"/>
+    <axis xyz="0 0 0"/>
+    <origin rpy="0 0 0" xyz="0 0 0"/>
+  </joint>
+  <link name="flangeLink"/>
+  <!-- *************************** TCP *************************** -->
+  <joint name="tcpJoint" type="fixed">
+    <parent link="flangeLink"/>
+    <child link="tcpLink"/>
+    <axis xyz="0 0 0"/>
+    <origin rpy="0 1.5708 0" xyz="0 0 0"/>
+  </joint>
+  <link name="tcpLink"/>
+</robot>

@@ -1,0 +1,122 @@
+<mujoco model="TIMArm_tunnel scene">
+  <compiler angle="radian" meshdir="" eulerseq="zyx" autolimits="false" />
+  <include file="kinnova_source_gripper_position_offset_visual.xml"/>
+  <!--  tim_mujoco_source_gripper   tim_mujoco_chris -->
+  <statistic center="0.4 0 0.4" extent="1"/>
+
+  <option gravity="0 0 0"/>
+
+  <visual>
+    <headlight diffuse="0.8 0.8 0.8" ambient="0.3 0.3 0.3" specular="0.1 0.1 0.1"/>
+    <rgba haze="0.15 0.25 0.35 1"/>
+    <global azimuth="120" elevation="-20" offwidth="1920" offheight="1080"/>
+    <quality shadowsize="8192" offsamples="8"/>
+    <map znear="0.01" shadowclip="0.5" shadowscale="0.5"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072"/>
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3"
+      markrgb="0.8 0.8 0.8" width="300" height="300"/>
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.2"/>
+    <material name="tunnel_mat" rgba="1 1 1 1"/>
+    <material name="beam_mat" rgba="0 0 1 1"/>
+    <material name="blm_mat" rgba="1 1 0 1"/>
+  </asset>
+
+  <worldbody>
+    <light name="main_light" pos="1.5 1.5 3" dir="-0.5 -0.5 -1"
+       diffuse="0.9 0.9 0.9" specular="0.3 0.3 0.3"
+       castshadow="true"/>
+    <light name="fill_light" pos="-2 1 2" dir="0.5 -0.3 -1"
+       diffuse="0.35 0.35 0.35" specular="0.0 0.0 0.0"
+       castshadow="false"/>
+    <light name="ambient_light" pos="0 -2 2" dir="0 0.5 -1"
+       diffuse="0.2 0.2 0.2" specular="0.0 0.0 0.0"
+       castshadow="false"/>
+
+    <geom name="floor" size="0 0 0.05" pos="0 0 -0.05" type="plane" material="groundplane"/>
+    <!-- <body name="tunnel_body" pos="0 0 0" euler="1.57 0 1.57">
+      <geom type="mesh" mesh="tunnel" material="tunnel_mat"/>
+    </body>
+    <body name="beam_body" pos="-1.65 -0.35 0.9" euler="0 1.57 0">
+      <geom type="mesh" mesh="beam" material="beam_mat"/>
+    </body>
+    <body name="blm1_body" pos="4 0.15 0.9" euler="1.57 0 0">
+      <geom type="mesh" mesh="blm" material="blm_mat"/>
+    </body>
+    <body name="blm2_body" pos="3 -0.86 0.75" euler="0 0 1.57">
+      <geom type="mesh" mesh="blm" material="blm_mat"/>
+    </body>
+        <body name="blm3_body" pos="0.5 0.15 0.9" euler="1.57 0 0">
+      <geom type="mesh" mesh="blm" material="blm_mat"/>
+    </body>
+    <body name="blm4_body" pos="-0.5 -0.86 0.75" euler="0 0 1.57">
+      <geom type="mesh" mesh="blm" material="blm_mat"/>
+    </body>
+    <body name="column_body" pos="0.5 1.8 -0.9" euler="0 0 1.57">
+      <geom type="mesh" mesh="column"/>
+    </body>
+    <body name="obstacle_body" pos="-0.5 -0.9 1.7" euler="1.57 0 1.57">
+      <geom type="mesh" mesh="obstacle"/>
+    </body> -->
+
+    <!-- Visual ground plane — always visible (group 1) -->
+    <geom name="floor_visual" size="0 0 0.05" pos="0 0 -0.05" type="plane" 
+          material="groundplane" group="1"
+          contype="0" conaffinity="0"/>
+
+    <!-- Collision ground plane — invisible, handles contacts -->
+    <geom name="floor_collision" size="0 0 0.05" pos="0 0 -0.05" type="plane"
+          group="2"
+          contype="1" conaffinity="1"
+          rgba="0 0 0 0"/>
+
+    <!-- Camera pointing at the Kinova Jaco2 -->
+  
+    <!-- Side view camera -->
+    <camera name="kinova_side_cam"
+            pos="-0.4 -1.9 0.5"
+            xyaxes="1 0 0  0 0.3 0.95"
+            fovy="45"/>
+
+    <!-- Isometric-style top-front view -->
+    <camera name="kinova_top_cam"
+            pos="-0.2 -1.5 1.4"
+            xyaxes="1 0 0  0 0.7 0.7"
+            fovy="55"/>
+
+    <!-- Close-up on EE and containment unit -->
+    <camera name="kinova_ee_cam"
+            pos="-0.5 -0.9 0.15"
+            xyaxes="1 0 0  0 0.2 0.98"
+            fovy="40"/>
+
+
+          <!-- CU Front — from +LocalX side, looking toward CU -->
+    <camera name="cu_back_cam"
+            pos="-1.087 -0.135 0.066"
+            xyaxes="-0.200 -0.979 0  0.050 -0.010 0.998"
+            fovy="40"/>
+
+    <!-- CU Back — from -LocalX side, looking toward CU -->
+    <camera name="cu_front_cam"
+            pos="-0.402 -0.275 0.030"
+            xyaxes="0.200 0.979 0  0.050 -0.010 0.998"
+            fovy="40"/>
+
+    <!-- CU Right — from -LocalY side, looking toward CU -->
+    <camera name="cu_right_cam"
+            pos="-0.78 -0.4 0.046"
+            xyaxes="0.980 -0.200 0  -0.001 -0.007 1.000"
+            fovy="40"/>
+
+    <!-- CU Left — from +LocalY side, looking toward CU -->
+    <camera name="cu_left_cam"
+            pos="-0.72 0.138 0.051"
+            xyaxes="-0.980 0.200 0  -0.001 -0.007 1.000"
+            fovy="40"/>
+  </worldbody>
+
+
+</mujoco>

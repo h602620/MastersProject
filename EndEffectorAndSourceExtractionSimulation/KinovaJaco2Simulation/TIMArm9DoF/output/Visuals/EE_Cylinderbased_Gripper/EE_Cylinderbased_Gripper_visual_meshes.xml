@@ -1,0 +1,4 @@
+<?xml version="1.0" ?>
+<asset>
+  <mesh name="EE_Cylinderbased_Gripper_Visual" file="Assemblyfiles/Visuals/EE_Cylinderbased_Gripper/EE_Cylinderbased_Gripper_Visual/EE_Cylinderbased_Gripper_Visual.obj" scale="1.0 1.0 1.0"/>
+</asset>

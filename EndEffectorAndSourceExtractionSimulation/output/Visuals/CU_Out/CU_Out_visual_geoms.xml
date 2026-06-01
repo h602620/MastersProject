@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<root>
+  <geom name="CU_Out_0_visual" type="mesh" mesh="CU_Out_Visual_0" mass="0.0" class="CU_Out_visual_class" material="Opaque(192,192,192)"/>
+  <geom name="CU_Out_1_visual" type="mesh" mesh="CU_Out_Visual_1" mass="0.0" class="CU_Out_visual_class" material="Opaque(175,175,175)"/>
+  <geom name="CU_Out_2_visual" type="mesh" mesh="CU_Out_Visual_10" mass="0.0" class="CU_Out_visual_class" material="Opaque(179,141,1)"/>
+  <geom name="CU_Out_3_visual" type="mesh" mesh="CU_Out_Visual_2" mass="0.0" class="CU_Out_visual_class" material="Opaque(191,191,191)"/>
+  <geom name="CU_Out_4_visual" type="mesh" mesh="CU_Out_Visual_3" mass="0.0" class="CU_Out_visual_class" material="Opaque(204,87,28)"/>
+  <geom name="CU_Out_5_visual" type="mesh" mesh="CU_Out_Visual_4" mass="0.0" class="CU_Out_visual_class" material="Opaque(48,135,227)"/>
+  <geom name="CU_Out_6_visual" type="mesh" mesh="CU_Out_Visual_5" mass="0.0" class="CU_Out_visual_class" material="Opaque(188,80,47)"/>
+  <geom name="CU_Out_7_visual" type="mesh" mesh="CU_Out_Visual_6" mass="0.0" class="CU_Out_visual_class" material="Opaque(110,120,80)"/>
+  <geom name="CU_Out_8_visual" type="mesh" mesh="CU_Out_Visual_7" mass="0.0" class="CU_Out_visual_class" material="Opaque(115,130,63)"/>
+  <geom name="CU_Out_9_visual" type="mesh" mesh="CU_Out_Visual_8" mass="0.0" class="CU_Out_visual_class" material="Opaque(115,148,64)"/>
+  <geom name="CU_Out_10_visual" type="mesh" mesh="CU_Out_Visual_9" mass="0.0" class="CU_Out_visual_class" material="Opaque(212,219,66)"/>
+</root>

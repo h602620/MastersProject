@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<root>
+  <geom name="EE_Inner_Components_0_visual" type="mesh" mesh="EE_Inner_Components_Visual_0" mass="0.0" class="visual_class" material="Opaque(178,0,0)"/>
+  <geom name="EE_Inner_Components_1_visual" type="mesh" mesh="EE_Inner_Components_Visual_1" mass="0.0" class="visual_class" material="Opaque(176,176,176)"/>
+  <geom name="EE_Inner_Components_2_visual" type="mesh" mesh="EE_Inner_Components_Visual_10" mass="0.0" class="visual_class" material="Opaque(202,209,238)"/>
+  <geom name="EE_Inner_Components_3_visual" type="mesh" mesh="EE_Inner_Components_Visual_11" mass="0.0" class="visual_class" material="Opaque(0,255,0)"/>
+  <geom name="EE_Inner_Components_4_visual" type="mesh" mesh="EE_Inner_Components_Visual_12" mass="0.0" class="visual_class" material="Opaque(255,0,0)"/>
+  <geom name="EE_Inner_Components_5_visual" type="mesh" mesh="EE_Inner_Components_Visual_13" mass="0.0" class="visual_class" material="Opaque(198,193,188)"/>
+  <geom name="EE_Inner_Components_6_visual" type="mesh" mesh="EE_Inner_Components_Visual_14" mass="0.0" class="visual_class" material="Opaque(63,63,63)"/>
+  <geom name="EE_Inner_Components_7_visual" type="mesh" mesh="EE_Inner_Components_Visual_15" mass="0.0" class="visual_class" material="Opaque(199,194,189)"/>
+  <geom name="EE_Inner_Components_8_visual" type="mesh" mesh="EE_Inner_Components_Visual_16" mass="0.0" class="visual_class" material="Opaque(229,234,237)"/>
+  <geom name="EE_Inner_Components_9_visual" type="mesh" mesh="EE_Inner_Components_Visual_17" mass="0.0" class="visual_class" material="Opaque(255,255,255)"/>
+  <geom name="EE_Inner_Components_10_visual" type="mesh" mesh="EE_Inner_Components_Visual_18" mass="0.0" class="visual_class" material="Opaque(255,128,128)"/>
+  <geom name="EE_Inner_Components_11_visual" type="mesh" mesh="EE_Inner_Components_Visual_19" mass="0.0" class="visual_class" material="Opaque(244,244,244)"/>
+  <geom name="EE_Inner_Components_12_visual" type="mesh" mesh="EE_Inner_Components_Visual_2" mass="0.0" class="visual_class" material="Opaque(158,165,229)"/>
+  <geom name="EE_Inner_Components_13_visual" type="mesh" mesh="EE_Inner_Components_Visual_20" mass="0.0" class="visual_class" material="Opaque(191,191,191)"/>
+  <geom name="EE_Inner_Components_14_visual" type="mesh" mesh="EE_Inner_Components_Visual_3" mass="0.0" class="visual_class" material="Opaque(192,204,20)"/>
+  <geom name="EE_Inner_Components_15_visual" type="mesh" mesh="EE_Inner_Components_Visual_4" mass="0.0" class="visual_class" material="Opaque(27,37,135)"/>
+  <geom name="EE_Inner_Components_16_visual" type="mesh" mesh="EE_Inner_Components_Visual_5" mass="0.0" class="visual_class" material="Opaque(254,254,255)"/>
+  <geom name="EE_Inner_Components_17_visual" type="mesh" mesh="EE_Inner_Components_Visual_6" mass="0.0" class="visual_class" material="Opaque(255,120,80)"/>
+  <geom name="EE_Inner_Components_18_visual" type="mesh" mesh="EE_Inner_Components_Visual_7" mass="0.0" class="visual_class" material="Opaque(80,179,194)"/>
+  <geom name="EE_Inner_Components_19_visual" type="mesh" mesh="EE_Inner_Components_Visual_8" mass="0.0" class="visual_class" material="Opaque(228,233,237)"/>
+  <geom name="EE_Inner_Components_20_visual" type="mesh" mesh="EE_Inner_Components_Visual_9" mass="0.0" class="visual_class" material="Opaque(176,156,135)"/>
+</root>

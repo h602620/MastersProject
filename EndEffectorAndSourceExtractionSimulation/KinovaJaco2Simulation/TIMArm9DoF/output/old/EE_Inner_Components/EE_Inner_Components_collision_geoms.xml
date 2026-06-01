@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<root>
+  <geom name="EE_Inner_Components_collision_0" type="mesh" mesh="EE_Inner_Components_collision_0" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_1" type="mesh" mesh="EE_Inner_Components_collision_1" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_2" type="mesh" mesh="EE_Inner_Components_collision_10" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_3" type="mesh" mesh="EE_Inner_Components_collision_11" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_4" type="mesh" mesh="EE_Inner_Components_collision_12" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_5" type="mesh" mesh="EE_Inner_Components_collision_13" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_6" type="mesh" mesh="EE_Inner_Components_collision_14" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_7" type="mesh" mesh="EE_Inner_Components_collision_15" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_8" type="mesh" mesh="EE_Inner_Components_collision_16" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_9" type="mesh" mesh="EE_Inner_Components_collision_17" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_10" type="mesh" mesh="EE_Inner_Components_collision_18" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_11" type="mesh" mesh="EE_Inner_Components_collision_19" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_12" type="mesh" mesh="EE_Inner_Components_collision_2" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_13" type="mesh" mesh="EE_Inner_Components_collision_20" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_14" type="mesh" mesh="EE_Inner_Components_collision_21" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_15" type="mesh" mesh="EE_Inner_Components_collision_22" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_16" type="mesh" mesh="EE_Inner_Components_collision_23" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_17" type="mesh" mesh="EE_Inner_Components_collision_24" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_18" type="mesh" mesh="EE_Inner_Components_collision_25" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_19" type="mesh" mesh="EE_Inner_Components_collision_26" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_20" type="mesh" mesh="EE_Inner_Components_collision_27" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_21" type="mesh" mesh="EE_Inner_Components_collision_28" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_22" type="mesh" mesh="EE_Inner_Components_collision_29" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_23" type="mesh" mesh="EE_Inner_Components_collision_3" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_24" type="mesh" mesh="EE_Inner_Components_collision_4" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_25" type="mesh" mesh="EE_Inner_Components_collision_5" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_26" type="mesh" mesh="EE_Inner_Components_collision_6" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_27" type="mesh" mesh="EE_Inner_Components_collision_7" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_28" type="mesh" mesh="EE_Inner_Components_collision_8" mass="0.0" class="collision_class"/>
+  <geom name="EE_Inner_Components_collision_29" type="mesh" mesh="EE_Inner_Components_collision_9" mass="0.0" class="collision_class"/>
+</root>

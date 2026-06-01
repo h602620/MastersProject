@@ -1,0 +1,4 @@
+<body name="kinovaGen2Link6">
+  <geom material="245,245,245" mesh="kinovaGen2Link6" class="visual" />
+  <geom mesh="kinovaGen2Link6_collision_0" rgba="0.8626543319634137 0.5620408930465887 0.48947168420371656 1" class="collision" />
+</body>

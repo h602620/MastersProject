@@ -1,0 +1,20 @@
+<root>
+  <body pos="0 0 0" quat="1 0 0 0">
+  
+    <freejoint name="Source_freejoint"/>
+    <inertial mass="0.00000000000001" pos="0 0 0" diaginertia="0.00000000000001 0.00000000000001 0.00000000000001"/>
+    <body name="Source_group" pos="-0.7331 -0.2047 0.0501" quat="0.000000 0.000000 1.000000 0.000000">
+      <body name="Source" pos="0.000835 -0.000008 0.000000" quat="-0.097611 0.701235 -0.090933 0.700337">
+        <inertial mass="0.003506" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" diaginertia="0.000000122 0.000000122 0.000000180"/>
+        <geom name="Source_cylinder_0" type="cylinder" mass="0.0" class="Source_cylinder_class" rgba="0.8 0.2 0.2 0.5" pos="-0.006744 0.001877 -0.000835" quat="0.707065 -0.191117 -0.680833 0.000000" size="0.0015000000000000011 0.002999999932700006"/>
+        <geom name="Source_cylinder_1" type="cylinder" mass="0.0" class="Source_cylinder_class" rgba="0.8 0.2 0.2 0.5" pos="0.005004 0.004874 -0.000950" quat="0.701268 -0.498036 0.510082 0.000000" size="0.0015000000000000011 0.0029999999327000016"/>
+        <geom name="Source_cylinder_2" type="cylinder" mass="0.0" class="Source_cylinder_class" rgba="0.8 0.2 0.2 0.5" pos="0.001727 -0.006797 -0.000719" quat="0.712939 0.679425 0.173492 -0.000000" size="0.0014999999999999987 0.002999999932699998"/>
+        <geom name="Source_cylinder_3" type="cylinder" mass="0.0" class="Source_cylinder_class" rgba="0.8 0.2 0.2 0.5" pos="-0.009873 0.002755 -0.000836" quat="0.707065 -0.191117 -0.680833 0.000000" size="0.002200000000000002 0.00024999999999999795"/>
+        <geom name="Source_cylinder_4" type="cylinder" mass="0.0" class="Source_cylinder_class" rgba="0.8 0.2 0.2 0.5" pos="0.002531 -0.009945 -0.000665" quat="0.712939 0.679425 0.173492 -0.000000" size="0.002200000000000002 0.00025000000000000125"/>
+        <geom name="Source_cylinder_5" type="cylinder" mass="0.0" class="Source_cylinder_class" rgba="0.8 0.2 0.2 0.5" pos="0.007329 0.007144 -0.001003" quat="0.701268 -0.498036 0.510082 0.000000" size="0.002199999999999997 0.00025000000000000174"/>
+        <include file="output/Visuals/Source/Source_visual_geoms.xml"/>
+        <include file="output/Source/Source_collision_geoms.xml"/>
+      </body>
+    </body>
+  </body>
+</root>

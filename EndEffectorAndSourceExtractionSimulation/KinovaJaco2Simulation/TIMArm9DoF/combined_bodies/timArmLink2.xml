@@ -1,0 +1,17 @@
+<body name="timArmLink2">
+  <geom mesh="timArmLink2_0" material="130,130,130" class="visual" />
+  <geom mesh="timArmLink2_1" material="128,128,128" class="visual" />
+  <geom mesh="timArmLink2_2" material="192,192,192" class="visual" />
+  <geom mesh="timArmLink2_3" material="175,175,175" class="visual" />
+  <geom mesh="timArmLink2_4" material="191,191,191_1" class="visual" />
+  <geom mesh="timArmLink2_5" material="112,112,112" class="visual" />
+  <geom mesh="timArmLink2_6" material="255,255,255" class="visual" />
+  <geom mesh="timArmLink2_7" material="191,191,191" class="visual" />
+  <geom name="timArmLink2_collision_0" mesh="timArmLink2_collision_0" rgba="0.27403759069528966 0.1631850355326524 0.699819247865766 1" class="collision" />
+  <geom name="timArmLink2_collision_1" mesh="timArmLink2_collision_1" rgba="0.27403759069528966 0.1631850355326524 0.699819247865766 1" class="collision" />
+  <geom name="timArmLink2_collision_2" mesh="timArmLink2_collision_2" rgba="0.27403759069528966 0.1631850355326524 0.699819247865766 1" class="collision" />
+  <geom name="timArmLink2_collision_3" mesh="timArmLink2_collision_3" rgba="0.27403759069528966 0.1631850355326524 0.699819247865766 1" class="collision" />
+  <geom name="timArmLink2_collision_4" mesh="timArmLink2_collision_4" rgba="0.27403759069528966 0.1631850355326524 0.699819247865766 1" class="collision" />
+  <geom name="timArmLink2_collision_5" mesh="timArmLink2_collision_5" rgba="0.27403759069528966 0.1631850355326524 0.699819247865766 1" class="collision" />
+  <geom name="timArmLink2_collision_6" mesh="timArmLink2_collision_6" rgba="0.27403759069528966 0.1631850355326524 0.699819247865766 1" class="collision" />
+</body>

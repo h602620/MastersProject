@@ -1,0 +1,23 @@
+# Simulation Data - Ignore entire folders
+EndEffectorAndSourceExtractionSimulation/csv/
+EndEffectorAndSourceExtractionSimulation/Camera_Data/
+EndEffectorAndSourceExtractionSimulation/Decomposition/
+__pycache__/
+*.pyc
+*.pyo
+*.obj
+EndEffectorAndSourceExtractionSimulation/SimulationData/
+*.mp4
+*.obj 
+*.stp 
+*.step
+*.bak
+*.mtl
+*.mkv
+*.json
+*.csv
+ScrewSimulation/
+SpringTest/
+SystemSimulation/
+*.tar.gz
+*.tar

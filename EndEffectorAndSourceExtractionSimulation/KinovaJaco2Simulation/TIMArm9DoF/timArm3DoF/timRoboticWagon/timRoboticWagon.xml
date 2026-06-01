@@ -1,0 +1,299 @@
+<mujoco model="timRoboticWagon">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="254,254,255" specular="0.9973853333333333" shininess="1.0" rgba="0.996078 0.996078 1.000000 1.000000"/>
+    <material name="130,130,150" specular="1.0" shininess="0.2" rgba="0.509804 0.509804 0.588235 1.000000"/>
+    <material name="65,158,103" specular="0.0" shininess="0.3" rgba="0.254902 0.619608 0.403922 1.000000"/>
+    <material name="105,77,59" specular="0.31503299999999995" shininess="1.0" rgba="0.411765 0.301961 0.231373 1.000000"/>
+    <material name="244,244,244" specular="0.9568629999999999" shininess="1.0" rgba="0.956863 0.956863 0.956863 1.000000"/>
+    <material name="192,192,192" specular="0.0" shininess="0.5" rgba="0.752941 0.752941 0.752941 1.000000"/>
+    <material name="175,175,175" specular="0.0" shininess="0.5" rgba="0.686275 0.686275 0.686275 1.000000"/>
+    <material name="234,234,234" specular="0.0" shininess="0.5" rgba="0.917647 0.917647 0.917647 1.000000"/>
+    <material name="254,223,168" specular="0.0" shininess="0.3" rgba="0.996078 0.874510 0.658824 1.000000"/>
+    <material name="244,244,244_1" specular="0.9568629999999999" shininess="1.0" rgba="0.956863 0.956863 0.956863 1.000000"/>
+    <material name="192,192,192_1" specular="1.0" shininess="0.2" rgba="0.752941 0.752941 0.752941 1.000000"/>
+    <material name="244,244,244_2" specular="0.9568629999999999" shininess="1.0" rgba="0.956863 0.956863 0.956863 1.000000"/>
+    <material name="33,138,33" specular="1.0" shininess="1.0" rgba="0.129412 0.541176 0.129412 1.000000"/>
+    <material name="242,235,207" specular="1.0" shininess="0.2" rgba="0.949020 0.921569 0.811765 1.000000"/>
+    <material name="202,216,223" specular="1.0" shininess="0.2" rgba="0.792157 0.847059 0.874510 1.000000"/>
+    <material name="0,0,0" specular="0.0" shininess="0.3" rgba="0.000000 0.000000 0.000000 1.000000"/>
+    <material name="191,191,191" specular="0.0" shininess="0.3" rgba="0.749020 0.749020 0.749020 1.000000"/>
+    <material name="244,244,244_3" specular="0.9568629999999999" shininess="1.0" rgba="0.956863 0.956863 0.956863 1.000000"/>
+    <material name="255,249,175" specular="0.0" shininess="0.5" rgba="1.000000 0.976471 0.686275 1.000000"/>
+    <material name="242,242,229" specular="1.0" shininess="1.0" rgba="0.949020 0.949020 0.898039 1.000000"/>
+    <material name="64,64,64" specular="1.0" shininess="1.0" rgba="0.250980 0.250980 0.250980 1.000000"/>
+    <material name="63,63,63" specular="1.0" shininess="0.2" rgba="0.247059 0.247059 0.247059 1.000000"/>
+    <material name="255,0,0" specular="1.0" shininess="0.2" rgba="1.000000 0.000000 0.000000 1.000000"/>
+    <material name="230,201,157" specular="1.0" shininess="0.2" rgba="0.901961 0.788235 0.615686 1.000000"/>
+    <material name="140,140,144" specular="1.0" shininess="0.2" rgba="0.549020 0.549020 0.564706 1.000000"/>
+    <material name="66,66,66" specular="1.0" shininess="0.2" rgba="0.258824 0.258824 0.258824 1.000000"/>
+    <material name="178,0,0" specular="1.0" shininess="0.2" rgba="0.698039 0.000000 0.000000 1.000000"/>
+    <material name="91,98,106" specular="1.0" shininess="0.2" rgba="0.356863 0.384314 0.415686 1.000000"/>
+    <material name="41,41,41" specular="1.0" shininess="0.2" rgba="0.160784 0.160784 0.160784 1.000000"/>
+    <material name="178,178,0" specular="0.0" shininess="0.2" rgba="0.698039 0.698039 0.000000 1.000000"/>
+    <material name="102,102,102" specular="0.0" shininess="0.2" rgba="0.400000 0.400000 0.400000 1.000000"/>
+    <material name="153,0,0" specular="0.0" shininess="0.2" rgba="0.600000 0.000000 0.000000 1.000000"/>
+    <material name="204,204,204" specular="0.0" shininess="0.2" rgba="0.800000 0.800000 0.800000 1.000000"/>
+    <material name="230,233,236" specular="0.0" shininess="0.0" rgba="0.901961 0.913725 0.925490 1.000000"/>
+    <material name="244,244,244_4" specular="0.9568629999999999" shininess="1.0" rgba="0.956863 0.956863 0.956863 1.000000"/>
+    <material name="131,88,197" specular="0.0" shininess="0.300000019" rgba="0.513725 0.345098 0.772549 1.000000"/>
+    <material name="163,170,173" specular="1.0" shininess="0.2" rgba="0.639216 0.666667 0.678431 1.000000"/>
+    <material name="24,37,248" specular="1.0" shininess="1.0" rgba="0.094118 0.145098 0.972549 1.000000"/>
+    <material name="76,255,55" specular="1.0" shininess="0.2" rgba="0.298039 1.000000 0.215686 1.000000"/>
+    <material name="64,64,64_1" specular="1.0" shininess="0.2" rgba="0.250980 0.250980 0.250980 1.000000"/>
+    <material name="225,225,225" specular="1.0" shininess="0.2" rgba="0.882353 0.882353 0.882353 1.000000"/>
+    <material name="202,209,238" specular="1.0" shininess="0.2" rgba="0.792157 0.819608 0.933333 1.000000"/>
+    <material name="63,63,63_1" specular="0.0" shininess="0.5" rgba="0.247059 0.247059 0.247059 1.000000"/>
+    <material name="191,191,191_1" specular="0.0" shininess="0.5" rgba="0.749020 0.749020 0.749020 1.000000"/>
+    <material name="229,31,31" specular="1.0" shininess="1.0" rgba="0.898039 0.121569 0.121569 1.000000"/>
+    <material name="168,168,168" specular="0.0" shininess="0.3" rgba="0.658824 0.658824 0.658824 1.000000"/>
+    <material name="0,191,255" specular="0.0" shininess="0.3" rgba="0.000000 0.749020 1.000000 1.000000"/>
+    <material name="112,112,112" specular="0.0" shininess="0.3" rgba="0.439216 0.439216 0.439216 1.000000"/>
+    <material name="175,133,82" specular="1.0" shininess="0.2" rgba="0.686275 0.521569 0.321569 1.000000"/>
+    <material name="186,91,6" specular="1.0" shininess="0.2" rgba="0.729412 0.356863 0.023529 1.000000"/>
+    <material name="0,0,255" specular="1.0" shininess="0.2" rgba="0.000000 0.000000 1.000000 1.000000"/>
+    <material name="0,0,0_1" specular="1.0" shininess="0.2" rgba="0.000000 0.000000 0.000000 1.000000"/>
+    <material name="255,255,255" specular="1.0" shininess="0.2" rgba="1.000000 1.000000 1.000000 1.000000"/>
+    <material name="255,255,0" specular="1.0" shininess="0.2" rgba="1.000000 1.000000 0.000000 1.000000"/>
+    <material name="76,76,76" specular="0.298039" shininess="1.0" rgba="0.298039 0.298039 0.298039 1.000000"/>
+    <material name="24,150,178" specular="0.0" shininess="0.3" rgba="0.094118 0.588235 0.698039 1.000000"/>
+    <material name="30,0,0" specular="0.0" shininess="0.3" rgba="0.117647 0.000000 0.000000 1.000000"/>
+    <material name="163,163,163" specular="0.0" shininess="0.3" rgba="0.639216 0.639216 0.639216 1.000000"/>
+    <material name="137,137,137" specular="0.0" shininess="0.3" rgba="0.537255 0.537255 0.537255 1.000000"/>
+    <mesh file="timRoboticWagon_0.obj"/>
+    <mesh file="timRoboticWagon_1.obj"/>
+    <mesh file="timRoboticWagon_2.obj"/>
+    <mesh file="timRoboticWagon_3.obj"/>
+    <mesh file="timRoboticWagon_4.obj"/>
+    <mesh file="timRoboticWagon_5.obj"/>
+    <mesh file="timRoboticWagon_6.obj"/>
+    <mesh file="timRoboticWagon_7.obj"/>
+    <mesh file="timRoboticWagon_8.obj"/>
+    <mesh file="timRoboticWagon_9.obj"/>
+    <mesh file="timRoboticWagon_10.obj"/>
+    <mesh file="timRoboticWagon_11.obj"/>
+    <mesh file="timRoboticWagon_12.obj"/>
+    <mesh file="timRoboticWagon_13.obj"/>
+    <mesh file="timRoboticWagon_14.obj"/>
+    <mesh file="timRoboticWagon_15.obj"/>
+    <mesh file="timRoboticWagon_16.obj"/>
+    <mesh file="timRoboticWagon_17.obj"/>
+    <mesh file="timRoboticWagon_18.obj"/>
+    <mesh file="timRoboticWagon_19.obj"/>
+    <mesh file="timRoboticWagon_20.obj"/>
+    <mesh file="timRoboticWagon_21.obj"/>
+    <mesh file="timRoboticWagon_22.obj"/>
+    <mesh file="timRoboticWagon_23.obj"/>
+    <mesh file="timRoboticWagon_24.obj"/>
+    <mesh file="timRoboticWagon_25.obj"/>
+    <mesh file="timRoboticWagon_26.obj"/>
+    <mesh file="timRoboticWagon_27.obj"/>
+    <mesh file="timRoboticWagon_28.obj"/>
+    <mesh file="timRoboticWagon_29.obj"/>
+    <mesh file="timRoboticWagon_30.obj"/>
+    <mesh file="timRoboticWagon_31.obj"/>
+    <mesh file="timRoboticWagon_32.obj"/>
+    <mesh file="timRoboticWagon_33.obj"/>
+    <mesh file="timRoboticWagon_34.obj"/>
+    <mesh file="timRoboticWagon_35.obj"/>
+    <mesh file="timRoboticWagon_36.obj"/>
+    <mesh file="timRoboticWagon_37.obj"/>
+    <mesh file="timRoboticWagon_38.obj"/>
+    <mesh file="timRoboticWagon_39.obj"/>
+    <mesh file="timRoboticWagon_40.obj"/>
+    <mesh file="timRoboticWagon_41.obj"/>
+    <mesh file="timRoboticWagon_42.obj"/>
+    <mesh file="timRoboticWagon_43.obj"/>
+    <mesh file="timRoboticWagon_44.obj"/>
+    <mesh file="timRoboticWagon_45.obj"/>
+    <mesh file="timRoboticWagon_46.obj"/>
+    <mesh file="timRoboticWagon_47.obj"/>
+    <mesh file="timRoboticWagon_48.obj"/>
+    <mesh file="timRoboticWagon_49.obj"/>
+    <mesh file="timRoboticWagon_50.obj"/>
+    <mesh file="timRoboticWagon_51.obj"/>
+    <mesh file="timRoboticWagon_52.obj"/>
+    <mesh file="timRoboticWagon_53.obj"/>
+    <mesh file="timRoboticWagon_54.obj"/>
+    <mesh file="timRoboticWagon_55.obj"/>
+    <mesh file="timRoboticWagon_56.obj"/>
+    <mesh file="timRoboticWagon_57.obj"/>
+    <mesh file="timRoboticWagon_58.obj"/>
+    <mesh file="timRoboticWagon_collision_0.obj"/>
+    <mesh file="timRoboticWagon_collision_1.obj"/>
+    <mesh file="timRoboticWagon_collision_2.obj"/>
+    <mesh file="timRoboticWagon_collision_3.obj"/>
+    <mesh file="timRoboticWagon_collision_4.obj"/>
+    <mesh file="timRoboticWagon_collision_5.obj"/>
+    <mesh file="timRoboticWagon_collision_6.obj"/>
+    <mesh file="timRoboticWagon_collision_7.obj"/>
+    <mesh file="timRoboticWagon_collision_8.obj"/>
+    <mesh file="timRoboticWagon_collision_9.obj"/>
+    <mesh file="timRoboticWagon_collision_10.obj"/>
+    <mesh file="timRoboticWagon_collision_11.obj"/>
+    <mesh file="timRoboticWagon_collision_12.obj"/>
+    <mesh file="timRoboticWagon_collision_13.obj"/>
+    <mesh file="timRoboticWagon_collision_14.obj"/>
+    <mesh file="timRoboticWagon_collision_15.obj"/>
+    <mesh file="timRoboticWagon_collision_16.obj"/>
+    <mesh file="timRoboticWagon_collision_17.obj"/>
+    <mesh file="timRoboticWagon_collision_18.obj"/>
+    <mesh file="timRoboticWagon_collision_19.obj"/>
+    <mesh file="timRoboticWagon_collision_20.obj"/>
+    <mesh file="timRoboticWagon_collision_21.obj"/>
+    <mesh file="timRoboticWagon_collision_22.obj"/>
+    <mesh file="timRoboticWagon_collision_23.obj"/>
+    <mesh file="timRoboticWagon_collision_24.obj"/>
+    <mesh file="timRoboticWagon_collision_25.obj"/>
+    <mesh file="timRoboticWagon_collision_26.obj"/>
+    <mesh file="timRoboticWagon_collision_27.obj"/>
+    <mesh file="timRoboticWagon_collision_28.obj"/>
+    <mesh file="timRoboticWagon_collision_29.obj"/>
+    <mesh file="timRoboticWagon_collision_30.obj"/>
+    <mesh file="timRoboticWagon_collision_31.obj"/>
+    <mesh file="timRoboticWagon_collision_32.obj"/>
+    <mesh file="timRoboticWagon_collision_33.obj"/>
+    <mesh file="timRoboticWagon_collision_34.obj"/>
+    <mesh file="timRoboticWagon_collision_35.obj"/>
+    <mesh file="timRoboticWagon_collision_36.obj"/>
+    <mesh file="timRoboticWagon_collision_37.obj"/>
+    <mesh file="timRoboticWagon_collision_38.obj"/>
+    <mesh file="timRoboticWagon_collision_39.obj"/>
+    <mesh file="timRoboticWagon_collision_40.obj"/>
+    <mesh file="timRoboticWagon_collision_41.obj"/>
+    <mesh file="timRoboticWagon_collision_42.obj"/>
+    <mesh file="timRoboticWagon_collision_43.obj"/>
+    <mesh file="timRoboticWagon_collision_44.obj"/>
+    <mesh file="timRoboticWagon_collision_45.obj"/>
+    <mesh file="timRoboticWagon_collision_46.obj"/>
+    <mesh file="timRoboticWagon_collision_47.obj"/>
+    <mesh file="timRoboticWagon_collision_48.obj"/>
+    <mesh file="timRoboticWagon_collision_49.obj"/>
+    <mesh file="timRoboticWagon_collision_50.obj"/>
+    <mesh file="timRoboticWagon_collision_51.obj"/>
+    <mesh file="timRoboticWagon_collision_52.obj"/>
+  </asset>
+  <worldbody>
+    <body name="timRoboticWagon">
+      <geom mesh="timRoboticWagon_0" material="137,137,137" class="visual"/>
+      <geom mesh="timRoboticWagon_1" material="163,163,163" class="visual"/>
+      <geom mesh="timRoboticWagon_2" material="30,0,0" class="visual"/>
+      <geom mesh="timRoboticWagon_3" material="24,150,178" class="visual"/>
+      <geom mesh="timRoboticWagon_4" material="76,76,76" class="visual"/>
+      <geom mesh="timRoboticWagon_5" material="255,255,0" class="visual"/>
+      <geom mesh="timRoboticWagon_6" material="255,255,255" class="visual"/>
+      <geom mesh="timRoboticWagon_7" material="0,0,0_1" class="visual"/>
+      <geom mesh="timRoboticWagon_8" material="0,0,255" class="visual"/>
+      <geom mesh="timRoboticWagon_9" material="186,91,6" class="visual"/>
+      <geom mesh="timRoboticWagon_10" material="175,133,82" class="visual"/>
+      <geom mesh="timRoboticWagon_11" material="112,112,112" class="visual"/>
+      <geom mesh="timRoboticWagon_12" material="0,191,255" class="visual"/>
+      <geom mesh="timRoboticWagon_13" material="168,168,168" class="visual"/>
+      <geom mesh="timRoboticWagon_14" material="229,31,31" class="visual"/>
+      <geom mesh="timRoboticWagon_15" material="191,191,191_1" class="visual"/>
+      <geom mesh="timRoboticWagon_16" material="63,63,63_1" class="visual"/>
+      <geom mesh="timRoboticWagon_17" material="202,209,238" class="visual"/>
+      <geom mesh="timRoboticWagon_18" material="225,225,225" class="visual"/>
+      <geom mesh="timRoboticWagon_19" material="64,64,64_1" class="visual"/>
+      <geom mesh="timRoboticWagon_20" material="76,255,55" class="visual"/>
+      <geom mesh="timRoboticWagon_21" material="24,37,248" class="visual"/>
+      <geom mesh="timRoboticWagon_22" material="163,170,173" class="visual"/>
+      <geom mesh="timRoboticWagon_23" material="131,88,197" class="visual"/>
+      <geom mesh="timRoboticWagon_24" material="244,244,244_4" class="visual"/>
+      <geom mesh="timRoboticWagon_25" material="230,233,236" class="visual"/>
+      <geom mesh="timRoboticWagon_26" material="204,204,204" class="visual"/>
+      <geom mesh="timRoboticWagon_27" material="153,0,0" class="visual"/>
+      <geom mesh="timRoboticWagon_28" material="102,102,102" class="visual"/>
+      <geom mesh="timRoboticWagon_29" material="178,178,0" class="visual"/>
+      <geom mesh="timRoboticWagon_30" material="41,41,41" class="visual"/>
+      <geom mesh="timRoboticWagon_31" material="91,98,106" class="visual"/>
+      <geom mesh="timRoboticWagon_32" material="178,0,0" class="visual"/>
+      <geom mesh="timRoboticWagon_33" material="66,66,66" class="visual"/>
+      <geom mesh="timRoboticWagon_34" material="140,140,144" class="visual"/>
+      <geom mesh="timRoboticWagon_35" material="230,201,157" class="visual"/>
+      <geom mesh="timRoboticWagon_36" material="255,0,0" class="visual"/>
+      <geom mesh="timRoboticWagon_37" material="63,63,63" class="visual"/>
+      <geom mesh="timRoboticWagon_38" material="64,64,64" class="visual"/>
+      <geom mesh="timRoboticWagon_39" material="242,242,229" class="visual"/>
+      <geom mesh="timRoboticWagon_40" material="255,249,175" class="visual"/>
+      <geom mesh="timRoboticWagon_41" material="244,244,244_3" class="visual"/>
+      <geom mesh="timRoboticWagon_42" material="191,191,191" class="visual"/>
+      <geom mesh="timRoboticWagon_43" material="0,0,0" class="visual"/>
+      <geom mesh="timRoboticWagon_44" material="202,216,223" class="visual"/>
+      <geom mesh="timRoboticWagon_45" material="242,235,207" class="visual"/>
+      <geom mesh="timRoboticWagon_46" material="33,138,33" class="visual"/>
+      <geom mesh="timRoboticWagon_47" material="244,244,244_2" class="visual"/>
+      <geom mesh="timRoboticWagon_48" material="192,192,192_1" class="visual"/>
+      <geom mesh="timRoboticWagon_49" material="244,244,244_1" class="visual"/>
+      <geom mesh="timRoboticWagon_50" material="254,223,168" class="visual"/>
+      <geom mesh="timRoboticWagon_51" material="234,234,234" class="visual"/>
+      <geom mesh="timRoboticWagon_52" material="175,175,175" class="visual"/>
+      <geom mesh="timRoboticWagon_53" material="192,192,192" class="visual"/>
+      <geom mesh="timRoboticWagon_54" material="244,244,244" class="visual"/>
+      <geom mesh="timRoboticWagon_55" material="105,77,59" class="visual"/>
+      <geom mesh="timRoboticWagon_56" material="65,158,103" class="visual"/>
+      <geom mesh="timRoboticWagon_57" material="130,130,150" class="visual"/>
+      <geom mesh="timRoboticWagon_58" material="254,254,255" class="visual"/>
+      <geom mesh="timRoboticWagon_collision_0" rgba="0.6163849555687763 0.31470911737117213 0.8706145821278758 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_1" rgba="0.6365602341257299 0.2688452301941906 0.4319887477031733 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_2" rgba="0.9653561373326878 0.4871057514155267 0.38821776579644407 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_3" rgba="0.20360867072500333 0.5388262299147772 0.9329669941642424 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_4" rgba="0.5572607967852836 0.09986487034643388 0.8284896139618465 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_5" rgba="0.22687033094405984 0.5343729524085155 0.7764215715563582 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_6" rgba="0.3247285666750076 0.9922410545946684 0.14987729702529873 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_7" rgba="0.37529632586853057 0.9691173462403128 0.5595602833027853 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_8" rgba="0.5004704909148968 0.14027327065093553 0.009814097521710363 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_9" rgba="0.12293767499583252 0.032591176717693626 0.5118751464436814 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_10" rgba="0.17554287310788375 0.19271216309929795 0.6211103102725193 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_11" rgba="0.5547816344565923 0.47565422017028003 0.14652736462451055 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_12" rgba="0.9124772743384427 0.12540808226499323 0.5852930503358501 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_13" rgba="0.9314550220185008 0.845809381446033 0.0005641372403872857 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_14" rgba="0.2731161815819708 0.8867560284983156 0.9907989770785707 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_15" rgba="0.8519987595898177 0.7569618245377333 0.723309723583507 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_16" rgba="0.20525573121445462 0.490250989863371 0.16996238533262076 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_17" rgba="0.05084674187144533 0.14897771929069215 0.388260719549241 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_18" rgba="0.03741563930253877 0.39424059634385 0.4568611171808816 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_19" rgba="0.5338884509534385 0.9877310048898514 0.22255913810246797 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_20" rgba="0.9220486154563058 0.12089147545324319 0.34474106858815057 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_21" rgba="0.23156175445899008 0.545215131511419 0.330164167704632 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_22" rgba="0.8070320730463306 0.34167235396341966 0.9988164361584041 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_23" rgba="0.46170356347800423 0.9336146004343417 0.16254633394184326 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_24" rgba="0.5609307855122336 0.8060507452636682 0.27381953692942695 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_25" rgba="0.01439685184398598 0.641678475007833 0.561034916039354 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_26" rgba="0.7695805842045959 0.7217982187680713 0.21147681564142173 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_27" rgba="0.8323458974004294 0.40099992871404266 0.06421785122124779 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_28" rgba="0.22228486462190877 0.39950039861871134 0.211184596830996 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_29" rgba="0.9584121432349128 0.7654924373535636 0.33629322833781494 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_30" rgba="0.10777057843343396 0.9884873345667718 0.5513115358029823 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_31" rgba="0.4619809270500995 0.012908086989318779 0.0756094934720648 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_32" rgba="0.40282640737765474 0.568293652384362 0.4469328723479341 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_33" rgba="0.8425396220478711 0.09401345984440701 0.07665144600305496 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_34" rgba="0.48167160889937954 0.23170893872404585 0.1755337083212244 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_35" rgba="0.07985953964134074 0.4004012417103885 0.7710166429267848 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_36" rgba="0.8100355135621121 0.008504999741397179 0.5667258999740546 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_37" rgba="0.1922708925885489 0.6181181312232292 0.6618681010517425 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_38" rgba="0.07509672735823458 0.5467960958956712 0.6444044892217552 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_39" rgba="0.27738165226428735 0.43164677038067834 0.16639071260611993 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_40" rgba="0.051280259317173726 0.9142626637987681 0.5454959336934169 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_41" rgba="0.1232211027341279 0.6859923550056826 0.7327134097760485 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_42" rgba="0.8053111251925632 0.22462684756410423 0.14066526031307602 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_43" rgba="0.5854094430936686 0.20149211997386296 0.42439743898916593 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_44" rgba="0.8352324975677564 0.0908561089282216 0.0799657094860512 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_45" rgba="0.9399450085109954 0.8928880376807601 0.983940048231145 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_46" rgba="0.46658622162476315 0.051723268817638 0.7309496544233799 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_47" rgba="0.0358444507895076 0.7346855556149289 0.7073899540340206 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_48" rgba="0.7576414469231239 0.07148297389947 0.681892429670607 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_49" rgba="0.977244049291006 0.2985994495587285 0.3715518310608974 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_50" rgba="0.7440973717440234 0.6167154216489781 0.8703949582142911 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_51" rgba="0.8985741206215633 0.6326276876508101 0.10639445590499719 1" class="collision"/>
+      <geom mesh="timRoboticWagon_collision_52" rgba="0.13330021653560475 0.22546500065174802 0.9186847143562371 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

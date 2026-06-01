@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "end-effector-sim"
+version = "0.0.0"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-xdist"]
+cuda = ["jax[cuda12_local]"]
+
+[tool.setuptools.packages.find]
+include = ["Models", "Helpers", "Services", "Constants"]

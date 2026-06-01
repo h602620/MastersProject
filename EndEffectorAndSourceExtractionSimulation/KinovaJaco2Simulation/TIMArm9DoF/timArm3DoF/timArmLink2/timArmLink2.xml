@@ -1,0 +1,54 @@
+<mujoco model="timArmLink2">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="191,191,191" specular="0.0" shininess="0.3" rgba="0.749020 0.749020 0.749020 1.000000"/>
+    <material name="255,255,255" specular="1.0" shininess="1.0" rgba="1.000000 1.000000 1.000000 1.000000"/>
+    <material name="112,112,112" specular="0.0" shininess="0.3" rgba="0.439216 0.439216 0.439216 1.000000"/>
+    <material name="191,191,191_1" specular="0.0" shininess="0.3" rgba="0.749020 0.749020 0.749020 1.000000"/>
+    <material name="175,175,175" specular="0.0" shininess="0.5" rgba="0.686275 0.686275 0.686275 1.000000"/>
+    <material name="192,192,192" specular="1.0" shininess="0.2" rgba="0.752941 0.752941 0.752941 1.000000"/>
+    <material name="128,128,128" specular="1.0" shininess="0.2" rgba="0.501961 0.501961 0.501961 1.000000"/>
+    <material name="130,130,130" specular="1.0" shininess="0.2" rgba="0.509804 0.509804 0.509804 1.000000"/>
+    <mesh file="timArmLink2_0.obj"/>
+    <mesh file="timArmLink2_1.obj"/>
+    <mesh file="timArmLink2_2.obj"/>
+    <mesh file="timArmLink2_3.obj"/>
+    <mesh file="timArmLink2_4.obj"/>
+    <mesh file="timArmLink2_5.obj"/>
+    <mesh file="timArmLink2_6.obj"/>
+    <mesh file="timArmLink2_7.obj"/>
+    <mesh file="timArmLink2_collision_0.obj"/>
+    <mesh file="timArmLink2_collision_1.obj"/>
+    <mesh file="timArmLink2_collision_2.obj"/>
+    <mesh file="timArmLink2_collision_3.obj"/>
+    <mesh file="timArmLink2_collision_4.obj"/>
+    <mesh file="timArmLink2_collision_5.obj"/>
+    <mesh file="timArmLink2_collision_6.obj"/>
+  </asset>
+  <worldbody>
+    <body name="timArmLink2">
+      <geom mesh="timArmLink2_0" material="130,130,130" class="visual"/>
+      <geom mesh="timArmLink2_1" material="128,128,128" class="visual"/>
+      <geom mesh="timArmLink2_2" material="192,192,192" class="visual"/>
+      <geom mesh="timArmLink2_3" material="175,175,175" class="visual"/>
+      <geom mesh="timArmLink2_4" material="191,191,191_1" class="visual"/>
+      <geom mesh="timArmLink2_5" material="112,112,112" class="visual"/>
+      <geom mesh="timArmLink2_6" material="255,255,255" class="visual"/>
+      <geom mesh="timArmLink2_7" material="191,191,191" class="visual"/>
+      <geom mesh="timArmLink2_collision_0" rgba="0.27403759069528966 0.1631850355326524 0.699819247865766 1" class="collision"/>
+      <geom mesh="timArmLink2_collision_1" rgba="0.2131547399389787 0.1204344535673797 0.8771206511759305 1" class="collision"/>
+      <geom mesh="timArmLink2_collision_2" rgba="0.19894444977435655 0.9617826465443406 0.6581860579904923 1" class="collision"/>
+      <geom mesh="timArmLink2_collision_3" rgba="0.39813757007616224 0.23768110391260489 0.1898964900844644 1" class="collision"/>
+      <geom mesh="timArmLink2_collision_4" rgba="0.6567758277710961 0.7043679944145248 0.4586240948667065 1" class="collision"/>
+      <geom mesh="timArmLink2_collision_5" rgba="0.9784972874492228 0.47713974509888557 0.16561062767374635 1" class="collision"/>
+      <geom mesh="timArmLink2_collision_6" rgba="0.40096224715870565 0.6572386320682938 0.13959937137338074 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

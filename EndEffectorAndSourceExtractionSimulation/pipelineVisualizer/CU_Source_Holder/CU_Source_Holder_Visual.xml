@@ -1,0 +1,16 @@
+<mujoco model="CU_Source_Holder_Visual">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+   
+  </asset>
+  <worldbody>
+   
+  </worldbody>
+</mujoco>

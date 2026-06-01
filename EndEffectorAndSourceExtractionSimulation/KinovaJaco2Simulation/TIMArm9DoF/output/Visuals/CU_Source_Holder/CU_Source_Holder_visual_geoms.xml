@@ -1,0 +1,7 @@
+<?xml version="1.0" ?>
+<root>
+  <geom name="CU_Source_Holder_0_visual" type="mesh" mesh="CU_Source_Holder_Visual_3" mass="0.0" class="CU_Source_Holder_visual_class" material="Opaque(191,191,191)"/>
+  <geom name="CU_Source_Holder_1_visual" type="mesh" mesh="CU_Source_Holder_Visual_0" mass="0.0" class="CU_Source_Holder_visual_class" material="Opaque(176,176,176)"/>
+  <geom name="CU_Source_Holder_2_visual" type="mesh" mesh="CU_Source_Holder_Visual_2" mass="0.0" class="CU_Source_Holder_visual_class" material="Opaque(0,125,168)"/>
+  <geom name="CU_Source_Holder_3_visual" type="mesh" mesh="CU_Source_Holder_Visual_1" mass="0.0" class="CU_Source_Holder_visual_class" material="Opaque(179,141,1)"/>
+</root>

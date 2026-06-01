@@ -1,0 +1,12 @@
+{
+  "folders": [
+    {
+      "name": "SimulationCode",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "cmake.sourceDirectory": "C:/Users/oleau/Documents/CERN/SimulationCode/CoACD/CoACD",
+    "git.ignoreLimitWarning": true
+  }
+}

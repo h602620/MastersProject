@@ -1,0 +1,4 @@
+<?xml version="1.0" ?>
+<root>
+  <geom name="CU_In_0_visual" type="mesh" mesh="CU_In_Visual" mass="0.0" class="CU_In_visual_class" material="Opaque(33,138,33)"/>
+</root>

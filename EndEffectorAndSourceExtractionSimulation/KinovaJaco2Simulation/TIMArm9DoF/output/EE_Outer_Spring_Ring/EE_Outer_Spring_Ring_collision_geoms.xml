@@ -1,0 +1,47 @@
+<?xml version="1.0" ?>
+<root>
+  <geom name="EE_Outer_Spring_Ring_collision_0" type="mesh" mesh="EE_Outer_Spring_Ring_collision_0" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_1" type="mesh" mesh="EE_Outer_Spring_Ring_collision_1" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_2" type="mesh" mesh="EE_Outer_Spring_Ring_collision_10" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_3" type="mesh" mesh="EE_Outer_Spring_Ring_collision_11" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_4" type="mesh" mesh="EE_Outer_Spring_Ring_collision_12" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_5" type="mesh" mesh="EE_Outer_Spring_Ring_collision_13" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_6" type="mesh" mesh="EE_Outer_Spring_Ring_collision_14" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_7" type="mesh" mesh="EE_Outer_Spring_Ring_collision_15" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_8" type="mesh" mesh="EE_Outer_Spring_Ring_collision_16" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_9" type="mesh" mesh="EE_Outer_Spring_Ring_collision_17" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_10" type="mesh" mesh="EE_Outer_Spring_Ring_collision_18" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_11" type="mesh" mesh="EE_Outer_Spring_Ring_collision_19" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_12" type="mesh" mesh="EE_Outer_Spring_Ring_collision_2" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_13" type="mesh" mesh="EE_Outer_Spring_Ring_collision_20" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_14" type="mesh" mesh="EE_Outer_Spring_Ring_collision_21" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_15" type="mesh" mesh="EE_Outer_Spring_Ring_collision_22" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_16" type="mesh" mesh="EE_Outer_Spring_Ring_collision_23" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_17" type="mesh" mesh="EE_Outer_Spring_Ring_collision_24" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_18" type="mesh" mesh="EE_Outer_Spring_Ring_collision_25" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_19" type="mesh" mesh="EE_Outer_Spring_Ring_collision_26" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_20" type="mesh" mesh="EE_Outer_Spring_Ring_collision_27" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_21" type="mesh" mesh="EE_Outer_Spring_Ring_collision_28" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_22" type="mesh" mesh="EE_Outer_Spring_Ring_collision_29" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_23" type="mesh" mesh="EE_Outer_Spring_Ring_collision_3" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_24" type="mesh" mesh="EE_Outer_Spring_Ring_collision_30" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_25" type="mesh" mesh="EE_Outer_Spring_Ring_collision_31" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_26" type="mesh" mesh="EE_Outer_Spring_Ring_collision_32" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_27" type="mesh" mesh="EE_Outer_Spring_Ring_collision_33" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_28" type="mesh" mesh="EE_Outer_Spring_Ring_collision_34" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_29" type="mesh" mesh="EE_Outer_Spring_Ring_collision_35" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_30" type="mesh" mesh="EE_Outer_Spring_Ring_collision_36" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_31" type="mesh" mesh="EE_Outer_Spring_Ring_collision_37" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_32" type="mesh" mesh="EE_Outer_Spring_Ring_collision_38" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_33" type="mesh" mesh="EE_Outer_Spring_Ring_collision_39" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_34" type="mesh" mesh="EE_Outer_Spring_Ring_collision_4" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_35" type="mesh" mesh="EE_Outer_Spring_Ring_collision_40" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_36" type="mesh" mesh="EE_Outer_Spring_Ring_collision_41" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_37" type="mesh" mesh="EE_Outer_Spring_Ring_collision_42" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_38" type="mesh" mesh="EE_Outer_Spring_Ring_collision_43" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_39" type="mesh" mesh="EE_Outer_Spring_Ring_collision_5" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_40" type="mesh" mesh="EE_Outer_Spring_Ring_collision_6" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_41" type="mesh" mesh="EE_Outer_Spring_Ring_collision_7" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_42" type="mesh" mesh="EE_Outer_Spring_Ring_collision_8" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+  <geom name="EE_Outer_Spring_Ring_collision_43" type="mesh" mesh="EE_Outer_Spring_Ring_collision_9" mass="0.0" density="0.0" class="EE_Outer_Spring_Ring_collision_class"/>
+</root>

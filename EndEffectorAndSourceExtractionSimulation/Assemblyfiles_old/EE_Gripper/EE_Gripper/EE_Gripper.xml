@@ -1,0 +1,143 @@
+<mujoco model="EE_Gripper">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="Opaque(178,0,0)" specular="0.5" shininess="0.5" rgba="0.698039 0.000000 0.000000 1.0"/>
+    <mesh file="EE_Gripper.obj"/>
+    <mesh file="EE_Gripper_collision_0.obj"/>
+    <mesh file="EE_Gripper_collision_1.obj"/>
+    <mesh file="EE_Gripper_collision_2.obj"/>
+    <mesh file="EE_Gripper_collision_3.obj"/>
+    <mesh file="EE_Gripper_collision_4.obj"/>
+    <mesh file="EE_Gripper_collision_5.obj"/>
+    <mesh file="EE_Gripper_collision_6.obj"/>
+    <mesh file="EE_Gripper_collision_7.obj"/>
+    <mesh file="EE_Gripper_collision_8.obj"/>
+    <mesh file="EE_Gripper_collision_9.obj"/>
+    <mesh file="EE_Gripper_collision_10.obj"/>
+    <mesh file="EE_Gripper_collision_11.obj"/>
+    <mesh file="EE_Gripper_collision_12.obj"/>
+    <mesh file="EE_Gripper_collision_13.obj"/>
+    <mesh file="EE_Gripper_collision_14.obj"/>
+    <mesh file="EE_Gripper_collision_15.obj"/>
+    <mesh file="EE_Gripper_collision_16.obj"/>
+    <mesh file="EE_Gripper_collision_17.obj"/>
+    <mesh file="EE_Gripper_collision_18.obj"/>
+    <mesh file="EE_Gripper_collision_19.obj"/>
+    <mesh file="EE_Gripper_collision_20.obj"/>
+    <mesh file="EE_Gripper_collision_21.obj"/>
+    <mesh file="EE_Gripper_collision_22.obj"/>
+    <mesh file="EE_Gripper_collision_23.obj"/>
+    <mesh file="EE_Gripper_collision_24.obj"/>
+    <mesh file="EE_Gripper_collision_25.obj"/>
+    <mesh file="EE_Gripper_collision_26.obj"/>
+    <mesh file="EE_Gripper_collision_27.obj"/>
+    <mesh file="EE_Gripper_collision_28.obj"/>
+    <mesh file="EE_Gripper_collision_29.obj"/>
+    <mesh file="EE_Gripper_collision_30.obj"/>
+    <mesh file="EE_Gripper_collision_31.obj"/>
+    <mesh file="EE_Gripper_collision_32.obj"/>
+    <mesh file="EE_Gripper_collision_33.obj"/>
+    <mesh file="EE_Gripper_collision_34.obj"/>
+    <mesh file="EE_Gripper_collision_35.obj"/>
+    <mesh file="EE_Gripper_collision_36.obj"/>
+    <mesh file="EE_Gripper_collision_37.obj"/>
+    <mesh file="EE_Gripper_collision_38.obj"/>
+    <mesh file="EE_Gripper_collision_39.obj"/>
+    <mesh file="EE_Gripper_collision_40.obj"/>
+    <mesh file="EE_Gripper_collision_41.obj"/>
+    <mesh file="EE_Gripper_collision_42.obj"/>
+    <mesh file="EE_Gripper_collision_43.obj"/>
+    <mesh file="EE_Gripper_collision_44.obj"/>
+    <mesh file="EE_Gripper_collision_45.obj"/>
+    <mesh file="EE_Gripper_collision_46.obj"/>
+    <mesh file="EE_Gripper_collision_47.obj"/>
+    <mesh file="EE_Gripper_collision_48.obj"/>
+    <mesh file="EE_Gripper_collision_49.obj"/>
+    <mesh file="EE_Gripper_collision_50.obj"/>
+    <mesh file="EE_Gripper_collision_51.obj"/>
+    <mesh file="EE_Gripper_collision_52.obj"/>
+    <mesh file="EE_Gripper_collision_53.obj"/>
+    <mesh file="EE_Gripper_collision_54.obj"/>
+    <mesh file="EE_Gripper_collision_55.obj"/>
+    <mesh file="EE_Gripper_collision_56.obj"/>
+    <mesh file="EE_Gripper_collision_57.obj"/>
+    <mesh file="EE_Gripper_collision_58.obj"/>
+    <mesh file="EE_Gripper_collision_59.obj"/>
+    <mesh file="EE_Gripper_collision_60.obj"/>
+    <mesh file="EE_Gripper_collision_61.obj"/>
+  </asset>
+  <worldbody>
+    <body name="EE_Gripper">
+      <geom material="Opaque(178,0,0)" mesh="EE_Gripper" class="visual"/>
+      <geom mesh="EE_Gripper_collision_0" rgba="0.46718519635773126 0.9899650171948781 0.03575369409865581 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_1" rgba="0.2909136215374698 0.34685147523135607 0.4192019893907475 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_2" rgba="0.740634594120165 0.8103959168491521 0.6453152579514858 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_3" rgba="0.9043243970770691 0.1786980025508168 0.41726370286331815 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_4" rgba="0.8857636332075304 0.896879967565399 0.08284833795764479 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_5" rgba="0.08086895053586873 0.8046063490036425 0.6771551342908019 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_6" rgba="0.0008538906395502144 0.7247625817247255 0.6743649890026141 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_7" rgba="0.06534099660285142 0.5160789986511384 0.602512795488432 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_8" rgba="0.49415654876761506 0.3428311762971914 0.5270562934059657 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_9" rgba="0.9367636082452899 0.5578311238052255 0.8157685749071536 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_10" rgba="0.6867828379056168 0.9845524480548816 0.07254285505100577 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_11" rgba="0.26496211279253057 0.9345516601597089 0.8047386136767573 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_12" rgba="0.15126432095137288 0.48573524851010574 0.14700058289268536 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_13" rgba="0.39768256367448995 0.16367096281996418 0.07466780590557298 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_14" rgba="0.651534134763758 0.6846572068026606 0.0923326111368099 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_15" rgba="0.011019881381266972 0.357669687163057 0.3901932857620376 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_16" rgba="0.973678402502232 0.8359760838648044 0.12337187207568268 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_17" rgba="0.22421922027408925 0.03495656577528117 0.8731355807468786 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_18" rgba="0.5125957768961726 0.7349361981755295 0.29303214899693597 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_19" rgba="0.047590746209691726 0.645047719196311 0.2635072742692204 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_20" rgba="0.6349583037257086 0.3468634753222788 0.5251599254614642 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_21" rgba="0.3826830451089287 0.639351740905802 0.0955970614222087 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_22" rgba="0.18704164448672256 0.7846215164138405 0.7673399907105589 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_23" rgba="0.009056302382073556 0.5094140147327095 0.6784295873957157 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_24" rgba="0.4433320416375255 0.22259539834784614 0.24840724846614148 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_25" rgba="0.8216133673386924 0.030360674645305785 0.8818329184400953 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_26" rgba="0.6049643570559196 0.13546904244436275 0.632131689348767 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_27" rgba="0.950798463831545 0.23636360273886414 0.4674513052686946 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_28" rgba="0.17154008179117786 0.9304782388247647 0.16458877319136356 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_29" rgba="0.920953714487951 0.8324153265107167 0.9419926375492575 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_30" rgba="0.9847572924778318 0.5535125981072038 0.34776236342830813 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_31" rgba="0.03399377940881987 0.44364152777976995 0.056849131823208165 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_32" rgba="0.7936240522742177 0.005789610343016172 0.8014417151388229 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_33" rgba="0.7298345408073428 0.4130079663483216 0.9244283065109721 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_34" rgba="0.5038090817693095 0.49983861665009055 0.6972002231666692 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_35" rgba="0.2110931714951494 0.8300682139996323 0.7193244900869328 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_36" rgba="0.7863429326609828 0.7762903809016665 0.7758695125337989 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_37" rgba="0.1941716671092668 0.5663547773145262 0.4635923020257352 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_38" rgba="0.4522858860394372 0.6801224543739897 0.86814062216186 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_39" rgba="0.9808213820069008 0.4675856186200765 0.8151297216628599 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_40" rgba="0.13320522085434894 0.6703646357649367 0.05764553613844137 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_41" rgba="0.6272155553490967 0.5092133629651195 0.35898531282675705 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_42" rgba="0.11702116740455026 0.29013047912874146 0.5719304716728972 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_43" rgba="0.23982066320359607 0.6101552631001537 0.602173066387264 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_44" rgba="0.8353112642444925 0.0729143308035074 0.7661710952591182 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_45" rgba="0.9529945538881082 0.4764296251389033 0.5798041943370118 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_46" rgba="0.9777741825057017 0.5268886874402232 0.6709822302150675 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_47" rgba="0.3737707160886128 0.9290690410306757 0.3878286990581694 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_48" rgba="0.051188299429778206 0.42605960718444247 0.9903039835665624 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_49" rgba="0.9095806461086678 0.9182453968180003 0.89882321420679 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_50" rgba="0.9323852407334108 0.2758093132045971 0.5046312095184219 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_51" rgba="0.7462080420435513 0.2599170077949521 0.8998200376272364 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_52" rgba="0.6696396902762611 0.6856145850954342 0.2835976867402912 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_53" rgba="0.6942844634488212 0.07303953080382763 0.16769427085631428 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_54" rgba="0.15949668470311673 0.37762712474224247 0.48912981286583057 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_55" rgba="0.8613741224894655 0.17541279643167584 0.6506818523135686 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_56" rgba="0.4610818380725812 0.012492106710770612 0.18009655821506154 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_57" rgba="0.7638041244634008 0.9401696412169518 0.11797416482177825 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_58" rgba="0.9018171500009936 0.2531394316089076 0.4012725736969667 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_59" rgba="0.708732149640761 0.36942158479380716 0.1760736657834201 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_60" rgba="0.2630882590278498 0.30714721050808624 0.6474850842342226 1" class="collision"/>
+      <geom mesh="EE_Gripper_collision_61" rgba="0.094095766355484 0.7372521795934357 0.6520381008567073 1" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

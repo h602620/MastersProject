@@ -1,0 +1,28 @@
+<mujoco model="Source_Visual">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh"/>
+    </default>
+  </default>
+  <asset>
+    <material name="Opaque(191,191,191)" specular="0.5" shininess="0.5" rgba="0.749020 0.749020 0.749020 1.0"/>
+    <material name="Opaque(254,254,255)" specular="0.5" shininess="0.5" rgba="0.996078 0.996078 1.000000 1.0"/>
+    <material name="Opaque(175,175,175)" specular="0.5" shininess="0.5" rgba="0.686275 0.686275 0.686275 1.0"/>
+    <mesh file="Source_Visual_0.obj"/>
+    <mesh file="Source_Visual_1.obj"/>
+    <mesh file="Source_Visual_2.obj"/>
+  </asset>
+  <worldbody>
+    <body name="Source_Visual">
+      <geom mesh="Source_Visual_0" material="Opaque(175,175,175)" class="visual"/>
+      <geom mesh="Source_Visual_1" material="Opaque(254,254,255)" class="visual"/>
+      <geom mesh="Source_Visual_2" material="Opaque(191,191,191)" class="visual"/>
+      <geom mesh="Source_Visual_0" class="collision"/>
+      <geom mesh="Source_Visual_1" class="collision"/>
+      <geom mesh="Source_Visual_2" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>

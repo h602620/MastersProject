@@ -1,0 +1,160 @@
+<?xml version="1.0" ?>
+<robot name="kinovaGen2SW">
+  <!-- ****************************  PROPERTIES  **************************** -->
+  <!-- Empty -->
+  <!-- *************************** MUJOCO COMPILER ARGS *************************** -->
+  <mujoco>
+    <compiler balanceinertia="true" discardvisual="false" inertiafromgeom="auto" meshdir="" strippath="false"/>
+  </mujoco>
+  <link name="rootLink"/>
+  <!-- ********************************** KINOVA ******************************* -->
+  <!-- Mounting -->
+  <joint name="kinovaGen2BaseJoint" type="fixed">
+    <parent link="rootLink"/>
+    <child link="kinovaGen2BaseLink"/>
+    <axis xyz="0 0 0"/>
+    <origin rpy="3.14159 0 0" xyz="0 0 0"/>
+  </joint>
+  <link name="kinovaGen2BaseLink">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/kinovaGen2/kinovaGen2BaseLink.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- J1 -->
+  <joint name="kinovaGen2Joint1" type="continuous">
+    <parent link="kinovaGen2BaseLink"/>
+    <child link="kinovaGen2Link1"/>
+    <axis xyz="0 0 1"/>
+    <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
+  </joint>
+  <link name="kinovaGen2Link1">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/kinovaGen2/kinovaGen2Link1.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- J2 -->
+  <joint name="kinovaGen2Joint2" type="continuous">
+    <parent link="kinovaGen2Link1"/>
+    <child link="kinovaGen2Link2"/>
+    <axis xyz="1 0 0"/>
+    <origin rpy="3.1416 0.0 0.0" xyz="0 0 -0.2755"/>
+  </joint>
+  <link name="kinovaGen2Link2">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/kinovaGen2/kinovaGen2Link2.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- J3 -->
+  <joint name="kinovaGen2Joint3" type="continuous">
+    <parent link="kinovaGen2Link2"/>
+    <child link="kinovaGen2Link3"/>
+    <axis xyz="1 0 0"/>
+    <origin rpy="0.0 3.1416 0.0" xyz="0 0 -0.410"/>
+  </joint>
+  <link name="kinovaGen2Link3">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/kinovaGen2/kinovaGen2Link3.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- J4 -->
+  <joint name="kinovaGen2Joint4" type="continuous">
+    <parent link="kinovaGen2Link3"/>
+    <child link="kinovaGen2Link4"/>
+    <axis xyz="0 0 1"/>
+    <origin rpy="0.0 0 3.1416" xyz="-0.0115 0 -0.2073"/>
+  </joint>
+  <link name="kinovaGen2Link4">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/kinovaGen2/kinovaGen2Link4.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- J5 -->
+  <joint name="kinovaGen2Joint5" type="continuous">
+    <parent link="kinovaGen2Link4"/>
+    <child link="kinovaGen2Link5"/>
+    <axis xyz="1 0 0"/>
+    <origin rpy="0.0 3.1416 3.1416" xyz="0.0 0.0 -0.1038"/>
+  </joint>
+  <link name="kinovaGen2Link5">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/kinovaGen2/kinovaGen2Link5.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- J6 -->
+  <joint name="kinovaGen2Joint6" type="continuous">
+    <parent link="kinovaGen2Link5"/>
+    <child link="kinovaGen2Link6"/>
+    <axis xyz="0 0 1"/>
+    <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 -0.1038"/>
+  </joint>
+  <link name="kinovaGen2Link6">
+    <visual>
+      <geometry>
+        <mesh filename="../../../meshes/arms/kinovaGen2/kinovaGen2Link6.obj"/>
+      </geometry>
+    </visual>
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+  </link>
+  <!-- Flange -->
+  <joint name="flangeJoint" type="fixed">
+    <parent link="kinovaGen2Link6"/>
+    <child link="flangeLink"/>
+    <axis xyz="0 0 0"/>
+    <origin rpy="0 0 0" xyz="0 0 0"/>
+  </joint>
+  <link name="flangeLink"/>
+  <!-- *************************** TCP *************************** -->
+  <joint name="tcpJoint" type="fixed">
+    <parent link="flangeLink"/>
+    <child link="tcpLink"/>
+    <axis xyz="0 0 0"/>
+    <origin rpy="3.1416 0 0" xyz="0 0 0"/>
+  </joint>
+  <link name="tcpLink"/>
+</robot>
